@@ -1,0 +1,1972 @@
+{
+  "source": "github",
+  "collected_at": "2026-11-28T05:56:35.699563Z",
+  "analyzed_at": "2026-11-28T05:57:33.094205+00:00",
+  "count": 50,
+  "items": [
+    {
+      "id": "EL4CTEO/fast-anything",
+      "title": "fast-anything",
+      "description": "Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave the same. Python, JS/TS, Ruby, Java, Kotlin, Go, PHP, C/C++, C#, R.",
+      "url": "https://github.com/EL4CTEO/fast-anything",
+      "stars": 4521,
+      "language": "Rust",
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "claude-code",
+        "claude-code-plugin",
+        "codex",
+        "developer-tools",
+        "ffi",
+        "mcp",
+        "mcp-server",
+        "napi-rs",
+        "nodejs",
+        "optimization",
+        "performance",
+        "profiler",
+        "pyo3",
+        "python",
+        "rewrite-it-in-rust",
+        "ruby",
+        "rust",
+        "typescript"
+      ],
+      "created_at": "2026-11-21T14:40:27Z",
+      "updated_at": "2026-11-27T19:01:24Z",
+      "forks": 324,
+      "open_issues": 2,
+      "relevance_score": 0.3,
+      "summary": "这是一个关于 fast-anything 的技术项目。Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave the same. Python, JS/TS, Ruby, Java, Kotlin, Go, PHP, C/C++, C#",
+      "tags": [
+        "developer-tools",
+        "typescript",
+        "codex",
+        "napi-rs",
+        "rewrite-it-in-rust"
+      ],
+      "analyzed_at": "2026-11-28T05:57:02.356993+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": "nexu-io/opengame",
+      "title": "opengame",
+      "description": "The Super Game Agent — the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude Code, Codex, DeepSeek, etc.) into a full-stack AI game studio. Build and publish 3D & mini-games to WeChat, Douyin, TikTok, Telegram, itch.io, and more.",
+      "url": "https://github.com/nexu-io/opengame",
+      "stars": 2440,
+      "language": "TypeScript",
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "ai-game-generator",
+        "claude-code",
+        "codex",
+        "deepseek",
+        "deepseek-harness",
+        "dsh",
+        "dsh-plugin",
+        "game-development",
+        "game-engine",
+        "indie-game",
+        "local-first",
+        "mcp",
+        "mini-games",
+        "threejs",
+        "unity",
+        "unreal-engine",
+        "vibe-coding",
+        "wechat-minigame"
+      ],
+      "created_at": "2026-11-25T10:35:45Z",
+      "updated_at": "2026-11-27T21:15:04Z",
+      "forks": 390,
+      "open_issues": 77,
+      "relevance_score": 0.3,
+      "summary": "这是一个关于 opengame 的技术项目。The Super Game Agent — the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude Code, Codex, DeepSeek, etc.) into a full-stack AI game studio. Build and publish",
+      "tags": [
+        "indie-game",
+        "game-development",
+        "codex",
+        "ai-game-generator",
+        "mini-games"
+      ],
+      "analyzed_at": "2026-11-28T05:57:02.959157+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": "alesha-pro/llm.asm",
+      "title": "llm.asm",
+      "description": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
+      "url": "https://github.com/alesha-pro/llm.asm",
+      "stars": 2336,
+      "language": "Assembly",
+      "topics": [
+        "assembly",
+        "avx2",
+        "bare-metal",
+        "llm",
+        "machine-learning",
+        "nasm",
+        "osdev",
+        "qwen",
+        "transformer",
+        "x86-64"
+      ],
+      "created_at": "2026-11-25T07:28:51Z",
+      "updated_at": "2026-11-27T20:40:20Z",
+      "forks": 359,
+      "open_issues": 26,
+      "relevance_score": 0.5,
+      "summary": "这是一个关于 llm.asm 的技术项目。Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
+      "tags": [
+        "assembly",
+        "transformer",
+        "osdev",
+        "x86-64",
+        "llm"
+      ],
+      "analyzed_at": "2026-11-28T05:57:03.572213+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": "qianyiai/KuroCat",
+      "title": "KuroCat",
+      "description": "KuroCat — Free open-source 3D/2D desktop typing cat & AI coding companion (Bongo Cat alternative · Tauri v2 + Rust + MCP · Claude/Codex/DeepSeek/OBS · Win/Mac/Linux/Android)｜开源3D桌面打字小黑猫与AI伴侣",
+      "url": "https://github.com/qianyiai/KuroCat",
+      "stars": 1806,
+      "language": "TypeScript",
+      "topics": [
+        "3d",
+        "ai-companion",
+        "android",
+        "bongo-cat",
+        "bongocat",
+        "claude-code",
+        "codex",
+        "cross-platform",
+        "desktop-pet",
+        "keyboard-visualizer",
+        "kurocat",
+        "linux",
+        "macos",
+        "mcp",
+        "obs-studio",
+        "open-source",
+        "rust",
+        "tauri",
+        "typing-cat",
+        "windows"
+      ],
+      "created_at": "2026-11-21T15:49:31Z",
+      "updated_at": "2026-11-28T04:22:59Z",
+      "forks": 256,
+      "open_issues": 74,
+      "relevance_score": 0.3,
+      "summary": "这是一个关于 KuroCat 的技术项目。KuroCat — Free open-source 3D/2D desktop typing cat & AI coding companion (Bongo Cat alternative · Tauri v2 + Rust + MCP · Claude/Codex/DeepSeek/OBS · Win/Mac/Linux/Android)｜开源3D桌面打字小黑猫与AI伴侣",
+      "tags": [
+        "cross-platform",
+        "codex",
+        "desktop-pet",
+        "keyboard-visualizer",
+        "android"
+      ],
+      "analyzed_at": "2026-11-28T05:57:04.171525+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": "xikhar/papercraft",
+      "title": "papercraft",
+      "description": "Agent skill to build games, interactive scenes, web pages and animations in a handcrafted pop-up papercraft style",
+      "url": "https://github.com/xikhar/papercraft",
+      "stars": 998,
+      "language": "JavaScript",
+      "topics": [],
+      "created_at": "2026-11-21T00:29:56Z",
+      "updated_at": "2026-11-28T00:04:30Z",
+      "forks": 108,
+      "open_issues": 2,
+      "relevance_score": 0.3,
+      "summary": "这是一个关于 papercraft 的技术项目。Agent skill to build games, interactive scenes, web pages and animations in a handcrafted pop-up papercraft style",
+      "tags": [
+        "ai"
+      ],
+      "analyzed_at": "2026-11-28T05:57:04.781624+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": "erkamyaman/safe-anything",
+      "title": "safe-anything",
+      "description": "Find the holes before someone else does. A fast, 100% Rust vulnerability scanner: XSS, SQL injection, leaked secrets, dependency CVEs and AI agent setups.",
+      "url": "https://github.com/erkamyaman/safe-anything",
+      "stars": 839,
+      "language": "Rust",
+      "topics": [
+        "ai-agents",
+        "claude-code",
+        "claude-code-plugin",
+        "cli",
+        "codex",
+        "cursor",
+        "devsecops",
+        "mcp",
+        "osv",
+        "owasp",
+        "rust",
+        "sast",
+        "secret-scanning",
+        "secrets",
+        "security",
+        "security-scanner",
+        "sql-injection",
+        "vulnerability",
+        "vulnerability-scanner",
+        "xss"
+      ],
+      "created_at": "2026-11-22T16:44:10Z",
+      "updated_at": "2026-11-27T18:29:53Z",
+      "forks": 96,
+      "open_issues": 25,
+      "relevance_score": 0.3,
+      "summary": "这是一个关于 safe-anything 的技术项目。Find the holes before someone else does. A fast, 100% Rust vulnerability scanner: XSS, SQL injection, leaked secrets, dependency CVEs and AI agent setups.",
+      "tags": [
+        "cursor",
+        "security",
+        "codex",
+        "vulnerability-scanner",
+        "secrets"
+      ],
+      "analyzed_at": "2026-11-28T05:57:05.393480+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": "Red2076-arch/waifu2x-image-upscaler-windows",
+      "title": "waifu2x-image-upscaler-windows",
+      "description": "Free AI image upscaler and photo denoiser for Windows powered by Vulkan GPU acceleration and ncnn neural networks.",
+      "url": "https://github.com/Red2076-arch/waifu2x-image-upscaler-windows",
+      "stars": 815,
+      "language": "C++",
+      "topics": [
+        "amd",
+        "artificial-intelligence",
+        "computer-vision",
+        "deep-learning",
+        "denoising",
+        "gpu",
+        "image-enhancement",
+        "image-processing",
+        "image-upscaling",
+        "intel",
+        "linux",
+        "machine-learning",
+        "macos",
+        "ncnn",
+        "nvidia",
+        "super-resolution",
+        "vulkan",
+        "waifu2x",
+        "windows"
+      ],
+      "created_at": "2026-11-27T15:17:56Z",
+      "updated_at": "2026-11-27T15:19:42Z",
+      "forks": 0,
+      "open_issues": 0,
+      "relevance_score": 0.5,
+      "summary": "这是一个关于 waifu2x-image-upscaler-windows 的技术项目。Free AI image upscaler and photo denoiser for Windows powered by Vulkan GPU acceleration and ncnn neural networks.",
+      "tags": [
+        "gpu",
+        "ncnn",
+        "artificial-intelligence",
+        "ai",
+        "windows"
+      ],
+      "analyzed_at": "2026-11-28T05:57:05.997008+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": "w01fb0ss/PiBot",
+      "title": "PiBot",
+      "description": "Open-source, local-first AI agent team for your desktop: multi-agent group chats, computer use, browser, MCP, routines and approvals. macOS, Windows, Linux + Android. Built on pi.",
+      "url": "https://github.com/w01fb0ss/PiBot",
+      "stars": 685,
+      "language": "TypeScript",
+      "topics": [
+        "agent",
+        "ai-agent",
+        "ai-agents",
+        "ai-assistant",
+        "android",
+        "automation",
+        "chatgpt",
+        "coding-agent",
+        "computer-use",
+        "desktop-app",
+        "electron",
+        "llm",
+        "local-first",
+        "mcp",
+        "multi-agent",
+        "ollama",
+        "openai",
+        "privacy",
+        "self-hosted",
+        "typescript"
+      ],
+      "created_at": "2026-11-21T06:54:24Z",
+      "updated_at": "2026-11-27T08:05:04Z",
+      "forks": 101,
+      "open_issues": 7,
+      "relevance_score": 0.3,
+      "summary": "这是一个关于 PiBot 的技术项目。Open-source, local-first AI agent team for your desktop: multi-agent group chats, computer use, browser, MCP, routines and approvals. macOS, Windows, Linux + Android. Built on pi.",
+      "tags": [
+        "typescript",
+        "ai-agent",
+        "multi-agent",
+        "computer-use",
+        "android"
+      ],
+      "analyzed_at": "2026-11-28T05:57:06.602003+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": "Developing-Gamer/agent-sim",
+      "title": "agent-sim",
+      "description": "iOS simulators for AI agents, on Linux. The agent layer for x86Sim.",
+      "url": "https://github.com/Developing-Gamer/agent-sim",
+      "stars": 631,
+      "language": "Rust",
+      "topics": [
+        "ai-agents",
+        "claude-code",
+        "ios",
+        "ios-simulator",
+        "linux",
+        "mcp",
+        "mobile-testing",
+        "testing"
+      ],
+      "created_at": "2026-11-21T20:26:12Z",
+      "updated_at": "2026-11-28T05:17:37Z",
+      "forks": 65,
+      "open_issues": 4,
+      "relevance_score": 0.5,
+      "summary": "这是一个关于 agent-sim 的技术项目。iOS simulators for AI agents, on Linux. The agent layer for x86Sim.",
+      "tags": [
+        "claude-code",
+        "ai-agents",
+        "ios",
+        "agent",
+        "ios-simulator"
+      ],
+      "analyzed_at": "2026-11-28T05:57:07.220557+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": "Moh4696/inkworks-skill",
+      "title": "inkworks-skill",
+      "description": "Inkworks: an agent skill for interactive 3D how-it-works pages drawn like an engineering sheet.",
+      "url": "https://github.com/Moh4696/inkworks-skill",
+      "stars": 546,
+      "language": "JavaScript",
+      "topics": [
+        "3d",
+        "agent-skills",
+        "claude-code",
+        "education",
+        "explainer",
+        "threejs"
+      ],
+      "created_at": "2026-11-25T09:26:33Z",
+      "updated_at": "2026-11-25T13:53:35Z",
+      "forks": 56,
+      "open_issues": 0,
+      "relevance_score": 0.3,
+      "summary": "这是一个关于 inkworks-skill 的技术项目。Inkworks: an agent skill for interactive 3D how-it-works pages drawn like an engineering sheet.",
+      "tags": [
+        "threejs",
+        "claude-code",
+        "education",
+        "agent-skills",
+        "explainer"
+      ],
+      "analyzed_at": "2026-11-28T05:57:07.871753+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": "youssefco1999-hash/aiseesoft-launch-pro",
+      "title": "aiseesoft-launch-pro",
+      "description": "Aiseesoft Launch Pro: Desktop Utility for Aiseesoft Unlocker Operations",
+      "url": "https://github.com/youssefco1999-hash/aiseesoft-launch-pro",
+      "stars": 338,
+      "language": "HTML",
+      "topics": [
+        "aiseesoft-fonelab-for-ios",
+        "aiseesoft-fonelab-for-whatsapp-recovery",
+        "automation",
+        "desktop",
+        "detector-de-silencio-en-radioboss",
+        "developer-tools",
+        "glarysoft-malware-hunter-recommendations",
+        "open-source",
+        "python",
+        "scripts",
+        "software-engineering",
+        "system",
+        "utility",
+        "windows-app"
+      ],
+      "created_at": "2026-11-21T12:59:33Z",
+      "updated_at": "2026-11-28T05:15:30Z",
+      "forks": 0,
+      "open_issues": 0,
+      "relevance_score": 0.5,
+      "summary": "这是一个关于 aiseesoft-launch-pro 的技术项目。Aiseesoft Launch Pro: Desktop Utility for Aiseesoft Unlocker Operations",
+      "tags": [
+        "python",
+        "developer-tools",
+        "open-source",
+        "windows-app",
+        "desktop"
+      ],
+      "analyzed_at": "2026-11-28T05:57:08.474813+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": "praseesh369/youtube-ai-video-editing-system",
+      "title": "youtube-ai-video-editing-system",
+      "description": "Storyboard, capture, and animate: an AI editing workflow for YouTube",
+      "url": "https://github.com/praseesh369/youtube-ai-video-editing-system",
+      "stars": 338,
+      "language": "HTML",
+      "topics": [
+        "ai-agents",
+        "ai-video-editing",
+        "animation",
+        "claude-design",
+        "design",
+        "motion-graphics",
+        "open-source",
+        "teleprompter",
+        "video-editing",
+        "workflow",
+        "youtube"
+      ],
+      "created_at": "2026-11-21T17:21:17Z",
+      "updated_at": "2026-11-27T23:15:55Z",
+      "forks": 0,
+      "open_issues": 0,
+      "relevance_score": 0.5,
+      "summary": "这是一个关于 youtube-ai-video-editing-system 的技术项目。Storyboard, capture, and animate: an AI editing workflow for YouTube",
+      "tags": [
+        "teleprompter",
+        "ai-video-editing",
+        "open-source",
+        "workflow",
+        "ai-agents"
+      ],
+      "analyzed_at": "2026-11-28T05:57:09.097791+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": "lebrowndnasty-hash/ai-app-builder",
+      "title": "ai-app-builder",
+      "description": "AI App Builder: Prompt to Full-Stack Next.js Apps with Hosting, Database, Auth, and Multitenancy",
+      "url": "https://github.com/lebrowndnasty-hash/ai-app-builder",
+      "stars": 336,
+      "language": "HTML",
+      "topics": [
+        "ai-app-builder",
+        "ai-code-generation",
+        "ai-web-app-builder",
+        "ai-web-builder",
+        "app-builder",
+        "auth",
+        "bolt-alternative",
+        "database",
+        "domain",
+        "fullstack",
+        "hosting",
+        "lovable-alternative",
+        "nextjs",
+        "no-code",
+        "sandbox",
+        "self-hosted",
+        "typescript",
+        "v0-alternative",
+        "vibe-coding"
+      ],
+      "created_at": "2026-11-21T13:01:04Z",
+      "updated_at": "2026-11-28T01:51:25Z",
+      "forks": 0,
+      "open_issues": 0,
+      "relevance_score": 0.5,
+      "summary": "这是一个关于 ai-app-builder 的技术项目。AI App Builder: Prompt to Full-Stack Next.js Apps with Hosting, Database, Auth, and Multitenancy",
+      "tags": [
+        "ai-web-builder",
+        "typescript",
+        "ai-web-app-builder",
+        "lovable-alternative",
+        "sandbox"
+      ],
+      "analyzed_at": "2026-11-28T05:57:09.713170+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": "ali7080/adobe-air-sdk",
+      "title": "adobe-air-sdk",
+      "description": "Adobe AIR SDK: Cross-Platform Desktop App Development with AJAX, HTML, and Flash",
+      "url": "https://github.com/ali7080/adobe-air-sdk",
+      "stars": 336,
+      "language": "HTML",
+      "topics": [
+        "adobe-air-installer",
+        "adobe-air-setup",
+        "adobe-air-windows",
+        "ajax",
+        "download-adobe-air",
+        "flash",
+        "tools",
+        "windows"
+      ],
+      "created_at": "2026-11-21T12:50:59Z",
+      "updated_at": "2026-11-28T01:02:36Z",
+      "forks": 0,
+      "open_issues": 0,
+      "relevance_score": 0.5,
+      "summary": "这是一个关于 adobe-air-sdk 的技术项目。Adobe AIR SDK: Cross-Platform Desktop App Development with AJAX, HTML, and Flash",
+      "tags": [
+        "adobe-air-setup",
+        "windows",
+        "ai",
+        "download-adobe-air",
+        "ajax"
+      ],
+      "analyzed_at": "2026-11-28T05:57:10.338350+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": "rafiiiakmall-cpu/aida-64-extreme",
+      "title": "aida-64-extreme",
+      "description": "Aida 64 Extreme: Desktop Hardware Diagnostics and System Profiling Suite",
+      "url": "https://github.com/rafiiiakmall-cpu/aida-64-extreme",
+      "stars": 336,
+      "language": "HTML",
+      "topics": [
+        "aida64",
+        "aida64-extreme-compatibility-check",
+        "aida64-extreme-detailed-reporting",
+        "aida64-extreme-hardware-diagnostics",
+        "aida64-extreme-setup",
+        "aida64-extreme-system-information",
+        "aida64-free-setup",
+        "automation",
+        "desktop",
+        "developer-tools",
+        "open-source",
+        "pc-diagnostics-windows-platform",
+        "python",
+        "scripts",
+        "software-engineering",
+        "system",
+        "utility",
+        "windows-app",
+        "windows-cpu-gpu-status-check",
+        "windows-performance-benchmarking"
+      ],
+      "created_at": "2026-11-21T12:56:30Z",
+      "updated_at": "2026-11-28T04:34:45Z",
+      "forks": 0,
+      "open_issues": 0,
+      "relevance_score": 0.5,
+      "summary": "这是一个关于 aida-64-extreme 的技术项目。Aida 64 Extreme: Desktop Hardware Diagnostics and System Profiling Suite",
+      "tags": [
+        "aida64",
+        "developer-tools",
+        "windows-performance-benchmarking",
+        "pc-diagnostics-windows-platform",
+        "aida64-extreme-detailed-reporting"
+      ],
+      "analyzed_at": "2026-11-28T05:57:10.942666+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": "rcgaming265-afk/claude-prompt-studio",
+      "title": "claude-prompt-studio",
+      "description": "Claude Prompt Studio: Desktop Environment for Structured AI Prompt Engineering",
+      "url": "https://github.com/rcgaming265-afk/claude-prompt-studio",
+      "stars": 335,
+      "language": "HTML",
+      "topics": [
+        "automation",
+        "claude-jailbreak-2026",
+        "claude-jailbreak-3-5-sonnet",
+        "claude-jailbreak-opus",
+        "claude-jailbreak-sonnet",
+        "desktop",
+        "developer-tools",
+        "get-claude-jailbreak-free",
+        "jailbreak-claude-ai",
+        "jailbreak-testing",
+        "open-source",
+        "python",
+        "scripts",
+        "software-engineering",
+        "system",
+        "utility",
+        "windows-app"
+      ],
+      "created_at": "2026-11-21T13:18:28Z",
+      "updated_at": "2026-11-28T01:06:24Z",
+      "forks": 0,
+      "open_issues": 0,
+      "relevance_score": 0.3,
+      "summary": "这是一个关于 claude-prompt-studio 的技术项目。Claude Prompt Studio: Desktop Environment for Structured AI Prompt Engineering",
+      "tags": [
+        "claude-jailbreak-2026",
+        "developer-tools",
+        "open-source",
+        "python",
+        "windows-app"
+      ],
+      "analyzed_at": "2026-11-28T05:57:11.563764+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": "pusparajpaudel155/aion-2-trainer-tool",
+      "title": "aion-2-trainer-tool",
+      "description": "Aion 2 Trainer Tool: Ready-to-Run AI Prompt Engineering Setup",
+      "url": "https://github.com/pusparajpaudel155/aion-2-trainer-tool",
+      "stars": 334,
+      "language": "HTML",
+      "topics": [
+        "aion-2",
+        "aion-2-2026",
+        "aion-2-game",
+        "aion-2-optimizer",
+        "aion-2-trainer",
+        "aion-2-trainer-tool",
+        "aion2-combat-analysis",
+        "aion2-meter",
+        "automation",
+        "desktop",
+        "developer-tools",
+        "open-source",
+        "python",
+        "scripts",
+        "software-engineering",
+        "system",
+        "utility",
+        "windows-app"
+      ],
+      "created_at": "2026-11-21T12:58:06Z",
+      "updated_at": "2026-11-28T01:51:32Z",
+      "forks": 0,
+      "open_issues": 0,
+      "relevance_score": 0.5,
+      "summary": "这是一个关于 aion-2-trainer-tool 的技术项目。Aion 2 Trainer Tool: Ready-to-Run AI Prompt Engineering Setup",
+      "tags": [
+        "developer-tools",
+        "aion-2-trainer-tool",
+        "desktop",
+        "ai",
+        "aion-2-trainer"
+      ],
+      "analyzed_at": "2026-11-28T05:57:12.167604+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": "younggeelyfmichael-dev/claude-ai-prompt-utility",
+      "title": "claude-ai-prompt-utility",
+      "description": "Claude AI Prompt Utility: Technical Alternative Access Framework",
+      "url": "https://github.com/younggeelyfmichael-dev/claude-ai-prompt-utility",
+      "stars": 334,
+      "language": "HTML",
+      "topics": [
+        "automation",
+        "claude-jailbreak-2026",
+        "claude-jailbreak-3-5-sonnet",
+        "claude-jailbreak-opus",
+        "claude-jailbreak-sonnet",
+        "desktop",
+        "developer-tools",
+        "get-claude-jailbreak-free",
+        "jailbreak-claude-ai",
+        "jailbreak-testing",
+        "open-source",
+        "python",
+        "scripts",
+        "software-engineering",
+        "system",
+        "utility",
+        "windows-app"
+      ],
+      "created_at": "2026-11-21T13:19:58Z",
+      "updated_at": "2026-11-28T00:56:14Z",
+      "forks": 0,
+      "open_issues": 0,
+      "relevance_score": 0.5,
+      "summary": "这是一个关于 claude-ai-prompt-utility 的技术项目。Claude AI Prompt Utility: Technical Alternative Access Framework",
+      "tags": [
+        "claude-jailbreak-2026",
+        "developer-tools",
+        "open-source",
+        "python",
+        "windows-app"
+      ],
+      "analyzed_at": "2026-11-28T05:57:12.796402+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": "crobyskigh/izotope-ozone-11-mastering-suite",
+      "title": "izotope-ozone-11-mastering-suite",
+      "description": "AI-Assisted Mastering Workflow with Spectral Shaping and Codec Preview",
+      "url": "https://github.com/crobyskigh/izotope-ozone-11-mastering-suite",
+      "stars": 334,
+      "language": "HTML",
+      "topics": [
+        "audio-mastering",
+        "audio-plugin",
+        "izotope",
+        "izotope-ozone",
+        "loudness",
+        "mastering",
+        "mastering-suite",
+        "mastering-tools",
+        "mixing",
+        "music-production",
+        "ozone",
+        "ozone-11",
+        "spectral-shaping",
+        "studio-master",
+        "vst-mastering"
+      ],
+      "created_at": "2026-11-21T14:42:17Z",
+      "updated_at": "2026-11-28T05:18:20Z",
+      "forks": 0,
+      "open_issues": 0,
+      "relevance_score": 0.3,
+      "summary": "这是一个关于 izotope-ozone-11-mastering-suite 的技术项目。AI-Assisted Mastering Workflow with Spectral Shaping and Codec Preview",
+      "tags": [
+        "mixing",
+        "ozone",
+        "spectral-shaping",
+        "mastering",
+        "audio-plugin"
+      ],
+      "analyzed_at": "2026-11-28T05:57:13.423644+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": "RaphGames/aion-2-enhancer",
+      "title": "aion-2-enhancer",
+      "description": "AION 2 Enhancer: Prompt Engineering for Desktop",
+      "url": "https://github.com/RaphGames/aion-2-enhancer",
+      "stars": 330,
+      "language": "HTML",
+      "topics": [
+        "aion-2",
+        "aion-2-2026",
+        "aion-2-cheats",
+        "aion-2-game",
+        "aion-2-optimizer",
+        "aion-2-trainer",
+        "aion2-combat-analysis",
+        "aion2-meter",
+        "automation",
+        "desktop",
+        "developer-tools",
+        "open-source",
+        "python",
+        "scripts",
+        "software-engineering",
+        "system",
+        "utility",
+        "windows-app"
+      ],
+      "created_at": "2026-11-21T12:57:58Z",
+      "updated_at": "2026-11-28T00:56:31Z",
+      "forks": 0,
+      "open_issues": 0,
+      "relevance_score": 0.5,
+      "summary": "这是一个关于 aion-2-enhancer 的技术项目。AION 2 Enhancer: Prompt Engineering for Desktop",
+      "tags": [
+        "aion-2-cheats",
+        "developer-tools",
+        "desktop",
+        "ai",
+        "aion-2-trainer"
+      ],
+      "analyzed_at": "2026-11-28T05:57:14.054204+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": "MoritzPindorek/Five-Laws-of-AI-Agents",
+      "title": "Five-Laws-of-AI-Agents",
+      "description": "Independent philosophical research on the Five Laws of AI Agents, delegated authority, non-entitlement and corrigibility. Zenodo DOI: 10.5281/zenodo.24417028",
+      "url": "https://github.com/MoritzPindorek/Five-Laws-of-AI-Agents",
+      "stars": 320,
+      "language": "HTML",
+      "topics": [],
+      "created_at": "2026-11-21T13:23:05Z",
+      "updated_at": "2026-11-21T13:54:53Z",
+      "forks": 3,
+      "open_issues": 0,
+      "relevance_score": 0.7,
+      "summary": "这是一个关于 Five-Laws-of-AI-Agents 的技术项目。Independent philosophical research on the Five Laws of AI Agents, delegated authority, non-entitlement and corrigibility. Zenodo DOI: 10.5281/zenodo.24417028",
+      "tags": [
+        "ai",
+        "agent"
+      ],
+      "analyzed_at": "2026-11-28T05:57:14.660111+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": "open-goat/pequalnp-proofs",
+      "title": "pequalnp-proofs",
+      "description": "Lean 4 proofs from the public AI attempt at P vs NP (pequalnp.com). Open gaps welcome pull requests.",
+      "url": "https://github.com/open-goat/pequalnp-proofs",
+      "stars": 298,
+      "language": "Lean",
+      "topics": [],
+      "created_at": "2026-11-22T21:56:30Z",
+      "updated_at": "2026-11-28T05:56:26Z",
+      "forks": 4388,
+      "open_issues": 1782,
+      "relevance_score": 0.3,
+      "summary": "这是一个关于 pequalnp-proofs 的技术项目。Lean 4 proofs from the public AI attempt at P vs NP (pequalnp.com). Open gaps welcome pull requests.",
+      "tags": [
+        "ai"
+      ],
+      "analyzed_at": "2026-11-28T05:57:15.277187+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": "pritamux/gridlines",
+      "title": "gridlines",
+      "description": "An agent skill for alignment passes: draw guide lines down an interface, find every item that misses its line, fix the padding.",
+      "url": "https://github.com/pritamux/gridlines",
+      "stars": 258,
+      "language": "JavaScript",
+      "topics": [
+        "agent-skills",
+        "claude-code",
+        "design-engineering",
+        "ui"
+      ],
+      "created_at": "2026-11-21T11:44:09Z",
+      "updated_at": "2026-11-22T12:02:57Z",
+      "forks": 10,
+      "open_issues": 2,
+      "relevance_score": 0.3,
+      "summary": "这是一个关于 gridlines 的技术项目。An agent skill for alignment passes: draw guide lines down an interface, find every item that misses its line, fix the padding.",
+      "tags": [
+        "design-engineering",
+        "agent-skills",
+        "ui",
+        "claude-code"
+      ],
+      "analyzed_at": "2026-11-28T05:57:15.879643+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": "jaredfreellm/FREELLM_INSTALL",
+      "title": "FREELLM_INSTALL",
+      "description": "One OpenAI-compatible endpoint for many free LLM tiers. Add your own provider keys, and the router picks a healthy model for each request, fails over when one is rate-limited, and tracks usage per key so you stay under every quota. Self-hosted, keys encrypted at rest. For personal experimentation.",
+      "url": "https://github.com/jaredfreellm/FREELLM_INSTALL",
+      "stars": 253,
+      "language": null,
+      "topics": [],
+      "created_at": "2026-11-22T19:44:33Z",
+      "updated_at": "2026-11-22T20:13:06Z",
+      "forks": 35,
+      "open_issues": 0,
+      "relevance_score": 0.5,
+      "summary": "这是一个关于 FREELLM_INSTALL 的技术项目。One OpenAI-compatible endpoint for many free LLM tiers. Add your own provider keys, and the router picks a healthy model for each request, fails over when one is rate-limited, and tracks usage per key",
+      "tags": [
+        "llm"
+      ],
+      "analyzed_at": "2026-11-28T05:57:16.482758+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": "Henris73/dify-ai-pro-patcher-installer",
+      "title": "dify-ai-pro-patcher-installer",
+      "description": "SillyTavern Extras & KoboldCPP CUDA Bundle — SillyTavern Extras & KoboldCPP CUDA Bundle Portable & Windows Setup",
+      "url": "https://github.com/Henris73/dify-ai-pro-patcher-installer",
+      "stars": 244,
+      "language": "Go",
+      "topics": [
+        "sillytavern-extras-koboldc",
+        "sillytavern-extras-koboldc-portable",
+        "sillytavern-extras-koboldc-windows",
+        "windows-10",
+        "windows-11"
+      ],
+      "created_at": "2026-11-27T22:39:38Z",
+      "updated_at": "2026-11-28T04:52:47Z",
+      "forks": 16,
+      "open_issues": 0,
+      "relevance_score": 0.5,
+      "summary": "这是一个关于 dify-ai-pro-patcher-installer 的技术项目。SillyTavern Extras & KoboldCPP CUDA Bundle — SillyTavern Extras & KoboldCPP CUDA Bundle Portable & Windows Setup",
+      "tags": [
+        "windows-11",
+        "ai",
+        "sillytavern-extras-koboldc",
+        "sillytavern-extras-koboldc-portable",
+        "sillytavern-extras-koboldc-windows"
+      ],
+      "analyzed_at": "2026-11-28T05:57:17.102197+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": "VofotiBego3/liveportrait-ai-face-animator-portable",
+      "title": "liveportrait-ai-face-animator-portable",
+      "description": "LivePortrait AI Face Animator Portable — LivePortrait AI Face Animator Portable Portable & Windows Setup",
+      "url": "https://github.com/VofotiBego3/liveportrait-ai-face-animator-portable",
+      "stars": 244,
+      "language": "Go",
+      "topics": [
+        "liveportrait-ai-face-anima",
+        "liveportrait-ai-face-anima-portable",
+        "liveportrait-ai-face-anima-windows",
+        "windows-10",
+        "windows-11"
+      ],
+      "created_at": "2026-11-28T00:28:02Z",
+      "updated_at": "2026-11-28T04:52:46Z",
+      "forks": 15,
+      "open_issues": 0,
+      "relevance_score": 0.5,
+      "summary": "这是一个关于 liveportrait-ai-face-animator-portable 的技术项目。LivePortrait AI Face Animator Portable — LivePortrait AI Face Animator Portable Portable & Windows Setup",
+      "tags": [
+        "liveportrait-ai-face-anima",
+        "liveportrait-ai-face-anima-windows",
+        "windows-11",
+        "liveportrait-ai-face-anima-portable",
+        "ai"
+      ],
+      "analyzed_at": "2026-11-28T05:57:17.722581+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": "aLima89/topaz-gigapixel-ai-8-pro-desktop-suite",
+      "title": "topaz-gigapixel-ai-8-pro-desktop-suite",
+      "description": "Topaz Gigapixel AI 8 Pro Patcher — Topaz Gigapixel AI 8 Pro Portable & Windows Setup",
+      "url": "https://github.com/aLima89/topaz-gigapixel-ai-8-pro-desktop-suite",
+      "stars": 244,
+      "language": "Go",
+      "topics": [
+        "topaz-gigapixel-ai-8-pro",
+        "topaz-gigapixel-ai-8-pro-portable",
+        "topaz-gigapixel-ai-8-pro-windows",
+        "windows-10",
+        "windows-11"
+      ],
+      "created_at": "2026-11-28T02:17:15Z",
+      "updated_at": "2026-11-28T04:52:36Z",
+      "forks": 16,
+      "open_issues": 0,
+      "relevance_score": 0.5,
+      "summary": "这是一个关于 topaz-gigapixel-ai-8-pro-desktop-suite 的技术项目。Topaz Gigapixel AI 8 Pro Patcher — Topaz Gigapixel AI 8 Pro Portable & Windows Setup",
+      "tags": [
+        "topaz-gigapixel-ai-8-pro-windows",
+        "windows-11",
+        "topaz-gigapixel-ai-8-pro",
+        "ai",
+        "windows-10"
+      ],
+      "analyzed_at": "2026-11-28T05:57:18.329571+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": "roux71442/bluestacks-5-pro-patcher-installer",
+      "title": "bluestacks-5-pro-patcher-installer",
+      "description": "Topaz Photo AI 3 Pro Full Suite — Topaz Photo AI 3 Pro Portable & Windows Setup",
+      "url": "https://github.com/roux71442/bluestacks-5-pro-patcher-installer",
+      "stars": 244,
+      "language": "Go",
+      "topics": [
+        "topaz-photo-ai-3-pro",
+        "topaz-photo-ai-3-pro-portable",
+        "topaz-photo-ai-3-pro-windows",
+        "windows-10",
+        "windows-11"
+      ],
+      "created_at": "2026-11-27T22:39:17Z",
+      "updated_at": "2026-11-28T04:52:34Z",
+      "forks": 16,
+      "open_issues": 0,
+      "relevance_score": 0.3,
+      "summary": "这是一个关于 bluestacks-5-pro-patcher-installer 的技术项目。Topaz Photo AI 3 Pro Full Suite — Topaz Photo AI 3 Pro Portable & Windows Setup",
+      "tags": [
+        "topaz-photo-ai-3-pro",
+        "windows-11",
+        "topaz-photo-ai-3-pro-windows",
+        "windows-10",
+        "topaz-photo-ai-3-pro-portable"
+      ],
+      "analyzed_at": "2026-11-28T05:57:18.935781+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": "andrea57211/wan-2-1-video-ai-local-comfyui-i-desktop-suite",
+      "title": "wan-2-1-video-ai-local-comfyui-i-desktop-suite",
+      "description": "Wan 2.1 Video AI Local ComfyUI Installer — Wan 2.1 Video AI Local ComfyUI Portable & Windows Setup",
+      "url": "https://github.com/andrea57211/wan-2-1-video-ai-local-comfyui-i-desktop-suite",
+      "stars": 244,
+      "language": "Go",
+      "topics": [
+        "wan-2-1-video-ai-local-com",
+        "wan-2-1-video-ai-local-com-portable",
+        "wan-2-1-video-ai-local-com-windows",
+        "windows-10",
+        "windows-11"
+      ],
+      "created_at": "2026-11-28T02:17:13Z",
+      "updated_at": "2026-11-28T04:52:38Z",
+      "forks": 16,
+      "open_issues": 0,
+      "relevance_score": 0.5,
+      "summary": "这是一个关于 wan-2-1-video-ai-local-comfyui-i-desktop-suite 的技术项目。Wan 2.1 Video AI Local ComfyUI Installer — Wan 2.1 Video AI Local ComfyUI Portable & Windows Setup",
+      "tags": [
+        "windows-11",
+        "wan-2-1-video-ai-local-com-portable",
+        "ai",
+        "wan-2-1-video-ai-local-com-windows",
+        "wan-2-1-video-ai-local-com"
+      ],
+      "analyzed_at": "2026-11-28T05:57:19.537882+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": "Reyes1126/topaz-video-ai",
+      "title": "topaz-video-ai",
+      "description": "Topaz Video AI — Topaz Video AI 6 Windows",
+      "url": "https://github.com/Reyes1126/topaz-video-ai",
+      "stars": 241,
+      "language": "Go",
+      "topics": [
+        "topaz-video",
+        "topaz-video-ai",
+        "video-upscaler",
+        "windows-11"
+      ],
+      "created_at": "2026-11-28T02:46:42Z",
+      "updated_at": "2026-11-28T04:52:34Z",
+      "forks": 48,
+      "open_issues": 0,
+      "relevance_score": 0.5,
+      "summary": "这是一个关于 topaz-video-ai 的技术项目。Topaz Video AI — Topaz Video AI 6 Windows",
+      "tags": [
+        "topaz-video-ai",
+        "video-upscaler",
+        "windows-11",
+        "ai",
+        "topaz-video"
+      ],
+      "analyzed_at": "2026-11-28T05:57:20.157899+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": "matheusmongarde/garimpo",
+      "title": "garimpo",
+      "description": "Prospecção open source do Google Maps ao Pix: acha negócios no Maps, gera um site-prévia com o nome de cada um, conversa no WhatsApp e cobra por Pix, Mercado Pago ou Stripe. Pagou, fecha sozinho. Roda no seu PC, VPS ou Vercel, com API para agentes (Claude Code, Codex, n8n).",
+      "url": "https://github.com/matheusmongarde/garimpo",
+      "stars": 239,
+      "language": "TypeScript",
+      "topics": [
+        "ai-agents",
+        "brasil",
+        "claude-code",
+        "google-maps",
+        "google-maps-scraper",
+        "lead-generation",
+        "open-source",
+        "prospecting",
+        "whatsapp"
+      ],
+      "created_at": "2026-11-24T23:58:18Z",
+      "updated_at": "2026-11-25T00:22:01Z",
+      "forks": 74,
+      "open_issues": 2,
+      "relevance_score": 0.3,
+      "summary": "这是一个关于 garimpo 的技术项目。Prospecção open source do Google Maps ao Pix: acha negócios no Maps, gera um site-prévia com o nome de cada um, conversa no WhatsApp e cobra por Pix, Mercado Pago ou Stripe. Pagou, fecha sozinho. Roda",
+      "tags": [
+        "brasil",
+        "whatsapp",
+        "open-source",
+        "claude-code",
+        "prospecting"
+      ],
+      "analyzed_at": "2026-11-28T05:57:20.760663+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": "animede/h3-creator-studio",
+      "title": "h3-creator-studio",
+      "description": "Local AI creator studio for video, images, music, music videos and short videos — MiniMax-H3 / H3-Image, ACE-Step, AivisSpeech, with VRAM and RAM management for 8–96GB GPUs",
+      "url": "https://github.com/animede/h3-creator-studio",
+      "stars": 231,
+      "language": "Python",
+      "topics": [
+        "ace-step",
+        "local-ai",
+        "lowvram",
+        "minimax-h3",
+        "music-video",
+        "text-to-video-generation",
+        "windows"
+      ],
+      "created_at": "2026-11-22T03:09:51Z",
+      "updated_at": "2026-11-27T18:28:54Z",
+      "forks": 28,
+      "open_issues": 0,
+      "relevance_score": 0.3,
+      "summary": "这是一个关于 h3-creator-studio 的技术项目。Local AI creator studio for video, images, music, music videos and short videos — MiniMax-H3 / H3-Image, ACE-Step, AivisSpeech, with VRAM and RAM management for 8–96GB GPUs",
+      "tags": [
+        "lowvram",
+        "windows",
+        "music-video",
+        "ace-step",
+        "minimax-h3"
+      ],
+      "analyzed_at": "2026-11-28T05:57:21.361426+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": "castillo272/gpt4all-desktop-desktop-suite",
+      "title": "gpt4all-desktop-desktop-suite",
+      "description": "GPT4All Desktop — GPT4All Desktop Portable & Windows Setup",
+      "url": "https://github.com/castillo272/gpt4all-desktop-desktop-suite",
+      "stars": 230,
+      "language": "Go",
+      "topics": [
+        "gpt4all-desktop",
+        "gpt4all-desktop-portable",
+        "gpt4all-desktop-windows",
+        "windows-10",
+        "windows-11"
+      ],
+      "created_at": "2026-11-28T02:17:31Z",
+      "updated_at": "2026-11-28T04:53:45Z",
+      "forks": 5,
+      "open_issues": 0,
+      "relevance_score": 0.5,
+      "summary": "这是一个关于 gpt4all-desktop-desktop-suite 的技术项目。GPT4All Desktop — GPT4All Desktop Portable & Windows Setup",
+      "tags": [
+        "windows-11",
+        "gpt4all-desktop-portable",
+        "gpt",
+        "gpt4all-desktop-windows",
+        "gpt4all-desktop"
+      ],
+      "analyzed_at": "2026-11-28T05:57:21.967255+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": "tariqm067/cherry-studio-llm",
+      "title": "cherry-studio-llm",
+      "description": "Cherry Studio LLM — Cherry Studio LLM Portable & Windows Setup",
+      "url": "https://github.com/tariqm067/cherry-studio-llm",
+      "stars": 230,
+      "language": "Go",
+      "topics": [
+        "cherry-studio-llm",
+        "cherry-studio-llm-portable",
+        "cherry-studio-llm-windows",
+        "windows-10",
+        "windows-11"
+      ],
+      "created_at": "2026-11-28T00:28:47Z",
+      "updated_at": "2026-11-28T04:53:47Z",
+      "forks": 5,
+      "open_issues": 0,
+      "relevance_score": 0.5,
+      "summary": "这是一个关于 cherry-studio-llm 的技术项目。Cherry Studio LLM — Cherry Studio LLM Portable & Windows Setup",
+      "tags": [
+        "windows-11",
+        "cherry-studio-llm",
+        "llm",
+        "cherry-studio-llm-windows",
+        "windows-10"
+      ],
+      "analyzed_at": "2026-11-28T05:57:22.579824+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": "timothyfernandez5522/jan-ai-pro-patcher-installer",
+      "title": "jan-ai-pro-patcher-installer",
+      "description": "Jan AI — Jan AI Portable & Windows Setup",
+      "url": "https://github.com/timothyfernandez5522/jan-ai-pro-patcher-installer",
+      "stars": 230,
+      "language": "Go",
+      "topics": [
+        "jan-ai",
+        "jan-ai-portable",
+        "jan-ai-windows",
+        "windows-10",
+        "windows-11"
+      ],
+      "created_at": "2026-11-28T00:28:46Z",
+      "updated_at": "2026-11-28T04:53:39Z",
+      "forks": 6,
+      "open_issues": 0,
+      "relevance_score": 0.5,
+      "summary": "这是一个关于 jan-ai-pro-patcher-installer 的技术项目。Jan AI — Jan AI Portable & Windows Setup",
+      "tags": [
+        "jan-ai",
+        "windows-11",
+        "jan-ai-windows",
+        "ai",
+        "windows-10"
+      ],
+      "analyzed_at": "2026-11-28T05:57:23.194124+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": "Cattaneo57485/fooocus-ai-desktop-suite",
+      "title": "fooocus-ai-desktop-suite",
+      "description": "Fooocus AI — Fooocus AI Portable & Windows Setup",
+      "url": "https://github.com/Cattaneo57485/fooocus-ai-desktop-suite",
+      "stars": 230,
+      "language": "Go",
+      "topics": [
+        "fooocus-ai",
+        "fooocus-ai-portable",
+        "fooocus-ai-windows",
+        "windows-10",
+        "windows-11"
+      ],
+      "created_at": "2026-11-28T02:17:43Z",
+      "updated_at": "2026-11-28T04:53:55Z",
+      "forks": 5,
+      "open_issues": 0,
+      "relevance_score": 0.5,
+      "summary": "这是一个关于 fooocus-ai-desktop-suite 的技术项目。Fooocus AI — Fooocus AI Portable & Windows Setup",
+      "tags": [
+        "windows-11",
+        "fooocus-ai-windows",
+        "ai",
+        "fooocus-ai-portable",
+        "fooocus-ai"
+      ],
+      "analyzed_at": "2026-11-28T05:57:23.799137+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": "thu5617/trae-ai-ide-pro-patcher-installer",
+      "title": "trae-ai-ide-pro-patcher-installer",
+      "description": "Trae AI IDE — Trae  IDE Pro Trial Reset & Machine ID",
+      "url": "https://github.com/thu5617/trae-ai-ide-pro-patcher-installer",
+      "stars": 230,
+      "language": "Go",
+      "topics": [
+        "trae-ide",
+        "trae-ide-pro",
+        "trae-ide-reset",
+        "trae-ide-trial-reset"
+      ],
+      "created_at": "2026-11-28T00:28:52Z",
+      "updated_at": "2026-11-28T04:53:34Z",
+      "forks": 8,
+      "open_issues": 0,
+      "relevance_score": 0.5,
+      "summary": "这是一个关于 trae-ai-ide-pro-patcher-installer 的技术项目。Trae AI IDE — Trae  IDE Pro Trial Reset & Machine ID",
+      "tags": [
+        "trae-ide-reset",
+        "ai",
+        "trae-ide-trial-reset",
+        "trae-ide-pro",
+        "trae-ide"
+      ],
+      "analyzed_at": "2026-11-28T05:57:24.421069+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": "tCastro22828/msty-ai-studio",
+      "title": "msty-ai-studio",
+      "description": "Msty AI Studio — Msty AI Studio Portable & Windows Setup",
+      "url": "https://github.com/tCastro22828/msty-ai-studio",
+      "stars": 230,
+      "language": "Go",
+      "topics": [
+        "msty-ai-studio",
+        "msty-ai-studio-portable",
+        "msty-ai-studio-windows",
+        "windows-10",
+        "windows-11"
+      ],
+      "created_at": "2026-11-28T00:28:57Z",
+      "updated_at": "2026-11-28T04:53:47Z",
+      "forks": 4,
+      "open_issues": 0,
+      "relevance_score": 0.5,
+      "summary": "这是一个关于 msty-ai-studio 的技术项目。Msty AI Studio — Msty AI Studio Portable & Windows Setup",
+      "tags": [
+        "windows-11",
+        "msty-ai-studio",
+        "msty-ai-studio-windows",
+        "ai",
+        "windows-10"
+      ],
+      "analyzed_at": "2026-11-28T05:57:25.026452+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": "TemafiYato79/wan-2-1-video-ai-pro-patcher-installer",
+      "title": "wan-2-1-video-ai-pro-patcher-installer",
+      "description": "Wan 2.1 Video AI — Wan 2.1 Video AI Portable & Windows Setup",
+      "url": "https://github.com/TemafiYato79/wan-2-1-video-ai-pro-patcher-installer",
+      "stars": 230,
+      "language": "Go",
+      "topics": [
+        "wan-2-1-video-ai",
+        "wan-2-1-video-ai-portable",
+        "wan-2-1-video-ai-windows",
+        "windows-10",
+        "windows-11"
+      ],
+      "created_at": "2026-11-28T00:28:50Z",
+      "updated_at": "2026-11-28T04:53:52Z",
+      "forks": 5,
+      "open_issues": 0,
+      "relevance_score": 0.5,
+      "summary": "这是一个关于 wan-2-1-video-ai-pro-patcher-installer 的技术项目。Wan 2.1 Video AI — Wan 2.1 Video AI Portable & Windows Setup",
+      "tags": [
+        "wan-2-1-video-ai-portable",
+        "wan-2-1-video-ai",
+        "windows-11",
+        "ai",
+        "wan-2-1-video-ai-windows"
+      ],
+      "analyzed_at": "2026-11-28T05:57:25.624809+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": "Christopherl22/pinokio-ai-browser-desktop-suite",
+      "title": "pinokio-ai-browser-desktop-suite",
+      "description": "Pinokio AI Browser — Pinokio AI Browser Portable & Windows Setup",
+      "url": "https://github.com/Christopherl22/pinokio-ai-browser-desktop-suite",
+      "stars": 227,
+      "language": "Go",
+      "topics": [
+        "pinokio-ai-browser",
+        "pinokio-ai-browser-portable",
+        "pinokio-ai-browser-windows",
+        "windows-10",
+        "windows-11"
+      ],
+      "created_at": "2026-11-28T02:17:48Z",
+      "updated_at": "2026-11-28T04:54:09Z",
+      "forks": 13,
+      "open_issues": 0,
+      "relevance_score": 0.5,
+      "summary": "这是一个关于 pinokio-ai-browser-desktop-suite 的技术项目。Pinokio AI Browser — Pinokio AI Browser Portable & Windows Setup",
+      "tags": [
+        "pinokio-ai-browser-windows",
+        "windows-11",
+        "pinokio-ai-browser-portable",
+        "ai",
+        "windows-10"
+      ],
+      "analyzed_at": "2026-11-28T05:57:26.233918+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": "christopherwang157/krita-ai-diffusion-desktop-suite",
+      "title": "krita-ai-diffusion-desktop-suite",
+      "description": "Krita AI Diffusion — Krita AI Diffusion Portable & Windows Setup",
+      "url": "https://github.com/christopherwang157/krita-ai-diffusion-desktop-suite",
+      "stars": 227,
+      "language": "Go",
+      "topics": [
+        "krita-ai-diffusion",
+        "krita-ai-diffusion-portable",
+        "krita-ai-diffusion-windows",
+        "windows-10",
+        "windows-11"
+      ],
+      "created_at": "2026-11-28T02:17:50Z",
+      "updated_at": "2026-11-28T04:54:09Z",
+      "forks": 8,
+      "open_issues": 0,
+      "relevance_score": 0.5,
+      "summary": "这是一个关于 krita-ai-diffusion-desktop-suite 的技术项目。Krita AI Diffusion — Krita AI Diffusion Portable & Windows Setup",
+      "tags": [
+        "windows-11",
+        "krita-ai-diffusion-portable",
+        "ai",
+        "krita-ai-diffusion",
+        "diffusion"
+      ],
+      "analyzed_at": "2026-11-28T05:57:26.852739+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": "chenlelin7988/topaz-photo-ai-3-desktop-suite",
+      "title": "topaz-photo-ai-3-desktop-suite",
+      "description": "Topaz Photo AI 3 — Topaz Photo AI 3 Portable & Windows Setup",
+      "url": "https://github.com/chenlelin7988/topaz-photo-ai-3-desktop-suite",
+      "stars": 227,
+      "language": "Go",
+      "topics": [
+        "topaz-photo-ai-3",
+        "topaz-photo-ai-3-portable",
+        "topaz-photo-ai-3-windows",
+        "windows-10",
+        "windows-11"
+      ],
+      "created_at": "2026-11-28T02:17:46Z",
+      "updated_at": "2026-11-28T04:54:06Z",
+      "forks": 9,
+      "open_issues": 0,
+      "relevance_score": 0.5,
+      "summary": "这是一个关于 topaz-photo-ai-3-desktop-suite 的技术项目。Topaz Photo AI 3 — Topaz Photo AI 3 Portable & Windows Setup",
+      "tags": [
+        "topaz-photo-ai-3-windows",
+        "windows-11",
+        "ai",
+        "windows-10",
+        "topaz-photo-ai-3"
+      ],
+      "analyzed_at": "2026-11-28T05:57:27.455771+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": "chenlejuncker/topaz-video-ai-6-desktop-suite",
+      "title": "topaz-video-ai-6-desktop-suite",
+      "description": "Topaz Video AI 6 — Topaz Video AI 6 Portable & Windows Setup",
+      "url": "https://github.com/chenlejuncker/topaz-video-ai-6-desktop-suite",
+      "stars": 227,
+      "language": "Go",
+      "topics": [
+        "topaz-video-ai-6",
+        "topaz-video-ai-6-portable",
+        "topaz-video-ai-6-windows",
+        "windows-10",
+        "windows-11"
+      ],
+      "created_at": "2026-11-28T02:17:46Z",
+      "updated_at": "2026-11-28T04:54:06Z",
+      "forks": 8,
+      "open_issues": 0,
+      "relevance_score": 0.5,
+      "summary": "这是一个关于 topaz-video-ai-6-desktop-suite 的技术项目。Topaz Video AI 6 — Topaz Video AI 6 Portable & Windows Setup",
+      "tags": [
+        "topaz-video-ai-6-portable",
+        "windows-11",
+        "topaz-video-ai-6",
+        "ai",
+        "windows-10"
+      ],
+      "analyzed_at": "2026-11-28T05:57:28.060467+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": "Chevalier955/topaz-gigapixel-ai-8-desktop-suite",
+      "title": "topaz-gigapixel-ai-8-desktop-suite",
+      "description": "Topaz Gigapixel AI 8 — Topaz Gigapixel AI 8 Portable & Windows Setup",
+      "url": "https://github.com/Chevalier955/topaz-gigapixel-ai-8-desktop-suite",
+      "stars": 227,
+      "language": "Go",
+      "topics": [
+        "topaz-gigapixel-ai-8",
+        "topaz-gigapixel-ai-8-portable",
+        "topaz-gigapixel-ai-8-windows",
+        "windows-10",
+        "windows-11"
+      ],
+      "created_at": "2026-11-28T02:17:49Z",
+      "updated_at": "2026-11-28T04:54:09Z",
+      "forks": 8,
+      "open_issues": 0,
+      "relevance_score": 0.5,
+      "summary": "这是一个关于 topaz-gigapixel-ai-8-desktop-suite 的技术项目。Topaz Gigapixel AI 8 — Topaz Gigapixel AI 8 Portable & Windows Setup",
+      "tags": [
+        "topaz-gigapixel-ai-8-portable",
+        "windows-11",
+        "topaz-gigapixel-ai-8",
+        "ai",
+        "windows-10"
+      ],
+      "analyzed_at": "2026-11-28T05:57:28.668281+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": "AI-FanGe/A-MicroRobot-that-can-Rollerskate",
+      "title": "A-MicroRobot-that-can-Rollerskate",
+      "description": "A small desktop robot with LLM-based interactions and reinforcement learning capabilities that you can train to act as you want. And it can remember you！",
+      "url": "https://github.com/AI-FanGe/A-MicroRobot-that-can-Rollerskate",
+      "stars": 221,
+      "language": "Python",
+      "topics": [],
+      "created_at": "2026-11-25T10:29:04Z",
+      "updated_at": "2026-11-27T03:39:10Z",
+      "forks": 42,
+      "open_issues": 0,
+      "relevance_score": 0.3,
+      "summary": "这是一个关于 A-MicroRobot-that-can-Rollerskate 的技术项目。A small desktop robot with LLM-based interactions and reinforcement learning capabilities that you can train to act as you want. And it can remember you！",
+      "tags": [
+        "ai"
+      ],
+      "analyzed_at": "2026-11-28T05:57:29.389932+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": "tnikolaidis28395/aider-ai-coding-pro-patcher-installer",
+      "title": "aider-ai-coding-pro-patcher-installer",
+      "description": "Aider AI Coding — Aider  Coding Pro Trial Reset & Machine ID",
+      "url": "https://github.com/tnikolaidis28395/aider-ai-coding-pro-patcher-installer",
+      "stars": 215,
+      "language": "Go",
+      "topics": [
+        "aider-coding",
+        "aider-coding-pro",
+        "aider-coding-reset",
+        "aider-coding-trial-reset"
+      ],
+      "created_at": "2026-11-28T00:28:33Z",
+      "updated_at": "2026-11-28T04:53:31Z",
+      "forks": 0,
+      "open_issues": 0,
+      "relevance_score": 0.5,
+      "summary": "这是一个关于 aider-ai-coding-pro-patcher-installer 的技术项目。Aider AI Coding — Aider  Coding Pro Trial Reset & Machine ID",
+      "tags": [
+        "aider-coding-trial-reset",
+        "aider-coding-pro",
+        "ai",
+        "aider-coding",
+        "aider-coding-reset"
+      ],
+      "analyzed_at": "2026-11-28T05:57:30.032399+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": "Tolga6946/devin-ai-local-pro-patcher-installer",
+      "title": "devin-ai-local-pro-patcher-installer",
+      "description": "Devin AI Local — Devin  Local Pro Trial Reset & Machine ID",
+      "url": "https://github.com/Tolga6946/devin-ai-local-pro-patcher-installer",
+      "stars": 215,
+      "language": "Go",
+      "topics": [
+        "devin-local",
+        "devin-local-pro",
+        "devin-local-reset",
+        "devin-local-trial-reset"
+      ],
+      "created_at": "2026-11-28T00:28:48Z",
+      "updated_at": "2026-11-28T04:53:31Z",
+      "forks": 0,
+      "open_issues": 0,
+      "relevance_score": 0.5,
+      "summary": "这是一个关于 devin-ai-local-pro-patcher-installer 的技术项目。Devin AI Local — Devin  Local Pro Trial Reset & Machine ID",
+      "tags": [
+        "devin-local-pro",
+        "ai",
+        "devin-local-reset",
+        "devin-local",
+        "devin-local-trial-reset"
+      ],
+      "analyzed_at": "2026-11-28T05:57:30.656029+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": "TomokoBertrand/gmgn-ai-bullx-neo-fast-trench-sniper-cli",
+      "title": "gmgn-ai-bullx-neo-fast-trench-sniper-cli",
+      "description": "GMGN.ai & BullX Neo Fast Trench Sniper CLI — GMGN.ai & BullX Neo Fast Trench Sniper CLI Portable & Windows Setup",
+      "url": "https://github.com/TomokoBertrand/gmgn-ai-bullx-neo-fast-trench-sniper-cli",
+      "stars": 215,
+      "language": "Go",
+      "topics": [
+        "gmgn-ai-bullx-neo-fast-tre",
+        "gmgn-ai-bullx-neo-fast-tre-portable",
+        "gmgn-ai-bullx-neo-fast-tre-windows",
+        "windows-10",
+        "windows-11"
+      ],
+      "created_at": "2026-11-28T00:28:29Z",
+      "updated_at": "2026-11-28T04:53:21Z",
+      "forks": 0,
+      "open_issues": 0,
+      "relevance_score": 0.5,
+      "summary": "这是一个关于 gmgn-ai-bullx-neo-fast-trench-sniper-cli 的技术项目。GMGN.ai & BullX Neo Fast Trench Sniper CLI — GMGN.ai & BullX Neo Fast Trench Sniper CLI Portable & Windows Setup",
+      "tags": [
+        "windows-11",
+        "gmgn-ai-bullx-neo-fast-tre",
+        "ai",
+        "gmgn-ai-bullx-neo-fast-tre-windows",
+        "gmgn-ai-bullx-neo-fast-tre-portable"
+      ],
+      "analyzed_at": "2026-11-28T05:57:31.310590+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": "blotato/contentskills",
+      "title": "contentskills",
+      "description": "Content Skills for AI Agents: create videos, edit videos, full video editor, write scripts, 100+ themes & effects, post to social media, and create DM automations to turn views into sales.",
+      "url": "https://github.com/blotato/contentskills",
+      "stars": 213,
+      "language": "JavaScript",
+      "topics": [
+        "agent-skills",
+        "ai-video-editing",
+        "claude-code",
+        "claude-skills",
+        "codex",
+        "video-editor"
+      ],
+      "created_at": "2026-11-21T17:15:13Z",
+      "updated_at": "2026-11-25T01:08:46Z",
+      "forks": 41,
+      "open_issues": 6,
+      "relevance_score": 0.3,
+      "summary": "这是一个关于 contentskills 的技术项目。Content Skills for AI Agents: create videos, edit videos, full video editor, write scripts, 100+ themes & effects, post to social media, and create DM automations to turn views into sales.",
+      "tags": [
+        "claude-skills",
+        "claude-code",
+        "codex",
+        "agent-skills",
+        "video-editor"
+      ],
+      "analyzed_at": "2026-11-28T05:57:31.931114+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": "brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning",
+      "title": "BioSignal-Guided-LLM-Reinforcement-Learning",
+      "description": "Biosignal-guided reinforcement learning for LLM agents: offline organoid neural recordings as policy inputs in a Godot survival game, with paired evaluation.",
+      "url": "https://github.com/brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning",
+      "stars": 212,
+      "language": "Python",
+      "topics": [
+        "biosignals",
+        "electrophysiology",
+        "godot",
+        "language-models",
+        "llm",
+        "llm-agents",
+        "microelectrode-arrays",
+        "neural-signals",
+        "organoid",
+        "reinforcement-learning",
+        "reproducible-research",
+        "survival-game"
+      ],
+      "created_at": "2026-11-24T02:39:01Z",
+      "updated_at": "2026-11-24T11:13:51Z",
+      "forks": 41,
+      "open_issues": 0,
+      "relevance_score": 0.5,
+      "summary": "这是一个关于 BioSignal-Guided-LLM-Reinforcement-Learning 的技术项目。Biosignal-guided reinforcement learning for LLM agents: offline organoid neural recordings as policy inputs in a Godot survival game, with paired evaluation.",
+      "tags": [
+        "reinforcement-learning",
+        "reproducible-research",
+        "godot",
+        "llm",
+        "survival-game"
+      ],
+      "analyzed_at": "2026-11-28T05:57:32.593253+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    }
+  ]
+}
