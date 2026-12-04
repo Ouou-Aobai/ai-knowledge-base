@@ -1,0 +1,512 @@
+{
+  "source": "hackernews",
+  "collected_at": "2026-12-04T12:34:14.419755Z",
+  "analyzed_at": "2026-12-04T12:38:23.112569+00:00",
+  "count": 21,
+  "items": [
+    {
+      "id": 50758376,
+      "title": "How I almost found the eMudhra d=4 Private Key",
+      "url": "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html",
+      "score": 149,
+      "comments": 29,
+      "author": "hannob",
+      "time": 1796375731,
+      "hn_url": "https://news.ycombinator.com/item?id=50758376",
+      "text": "",
+      "relevance_score": 0.8999999999999999,
+      "summary": "On October 17, 2026, a researcher named Wayne found that the P-384 private keys of eight eMudhra intermediate CAs were integers below 256 - one of them was literally `4`. The researcher used Google’s open-source `paranoid_crypto` to find this flaw, which flagged eMudhra out of the box. Scott Helme recovered all eight keys on a laptop in under a second, and Mozilla dropped the emSign ECC Root CA - G3. The keys were recoverable since April 2025, and browsers blocked them within hours. The incident highlighted the importance of checking for known-weak values in private keys.",
+      "tags": [
+        "ai"
+      ],
+      "analyzed_at": "2026-12-04T12:37:24.033418+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": 50754860,
+      "title": "I quit big tech to build with AI",
+      "url": "https://drawsolve.com/blog/building-with-ai",
+      "score": 658,
+      "comments": 322,
+      "author": "James_Stryker_D",
+      "time": 1796345748,
+      "hn_url": "https://news.ycombinator.com/item?id=50754860",
+      "text": "Author here. I’m a career mechanical&#x2F;product-design engineer (23 years in hardware, first real software build) who left Big Tech in April to build a first-principles engineering physics engine solo with coding agents (LLMs formulate symbolic residual equations R(x) = 0), and an independent deterministic solver handles all the math and goal-seeking.<p>Across 1,000+ sessions, ~300k LOC, and a test suite ~75% the size of the product, the most surprising part was Week 2: newer frontier models o",
+      "relevance_score": 0.8999999999999999,
+      "summary": "The sources indicate that at least one individual quit Meta to build an AI startup focused on financial planning. This person, identified as Jason White, left his job at Meta to start Bear Financial, a venture aimed at helping households with their finances using AI. The sources also mention that he had a positive experience at Meta, working in a high-resource environment and focusing fully on AI products. However, halfway through 2025, he decided to resign to pursue his startup idea. The sources do not provide a definitive answer regarding other individuals quitting big tech to build with AI.",
+      "tags": [
+        "ai"
+      ],
+      "analyzed_at": "2026-12-04T12:37:26.538952+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": 50748168,
+      "title": "How far behind are open-weight models?",
+      "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+      "score": 696,
+      "comments": 557,
+      "author": "ModelForge",
+      "time": 1796314977,
+      "hn_url": "https://news.ycombinator.com/item?id=50748168",
+      "text": "",
+      "relevance_score": 0.8999999999999999,
+      "summary": "As of December 3, 2026, open-weight models were behind proprietary models by varying lags. Kimi K3.1 Pro was 93 days behind, while Amazon Ergo was 177 days behind. On the same date, Kimi K3.1 Pro led open-weight models with a score of 337, which was 64 days behind the best proprietary model. Amazon Ergo led US open-weight models with a score of 323, which was 175 days behind the best proprietary model. The gap between the top open-weight model and the top proprietary model was 18 points on December 1, 2026.",
+      "tags": [
+        "ai"
+      ],
+      "analyzed_at": "2026-12-04T12:37:29.225801+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": 50749139,
+      "title": "Rex is now available to everyone",
+      "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
+      "score": 916,
+      "comments": 309,
+      "author": "kylebarron",
+      "time": 1796318453,
+      "hn_url": "https://news.ycombinator.com/item?id=50749139",
+      "text": "",
+      "relevance_score": 0.8999999999999999,
+      "summary": "Rex is now available to everyone with no waitlist, no invite, and no account. It's free, can be self-hosted, and has no telemetry. Sessions run on a Rex server, so they survive disconnects and any device can pick them up. Clients exist for macOS, iPhone, and iPad, and the server runs on Linux, Windows, and FreeBSD. Rex for Windows is still in alpha and expected to move towards beta and a public release early in 2027. Rex is free and always will be, and you don't need an account to use it.",
+      "tags": [
+        "ai"
+      ],
+      "analyzed_at": "2026-12-04T12:37:33.226193+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": 50757517,
+      "title": "Intellectual Debt After Generative AI",
+      "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+      "score": 214,
+      "comments": 191,
+      "author": "theanonymousone",
+      "time": 1796369084,
+      "hn_url": "https://news.ycombinator.com/item?id=50757517",
+      "text": "",
+      "relevance_score": 0.8999999999999999,
+      "summary": "The sources discuss the concept of intellectual debt in the age of generative AI, emphasizing that intellectual debt is the reliance on outputs produced by large language models without true understanding. They highlight that unlike technical debt, which can be repaid through improved code, intellectual debt lacks a clear method of repayment. The sources also note that intellectual debt extends beyond technical fields to cultural consumption and production, and that it risks skill atrophy and shallow understanding when AI replaces critical thinking processes. While there is agreement on the risks, there is disagreement on whether 'AI proficiency' is a durable skill worth worrying about.",
+      "tags": [
+        "ai"
+      ],
+      "analyzed_at": "2026-12-04T12:37:36.036682+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": 50750276,
+      "title": "Post-quantum key exchange in Tailscale v1.106",
+      "url": "https://tailscale.com/blog/pqc-key-exchange",
+      "score": 451,
+      "comments": 83,
+      "author": "tatersolid",
+      "time": 1796322542,
+      "hn_url": "https://news.ycombinator.com/item?id=50750276",
+      "text": "",
+      "relevance_score": 0.8999999999999999,
+      "summary": "Tailscale v1.106 introduces a hybrid handshake combining standard WireGuard operations with ML-KEM-768 to protect user traffic against post-quantum threats. Two devices running version 1.106 or later automatically use a hybrid handshake when establishing a tunnel between them, adding an ephemeral ML-KEM-768 key agreement step. This approach protects traffic as long as either WireGuard or ML-KEM-768 remains secure. If either device runs an earlier version, the connection falls back to the standard WireGuard handshake. The goal is to protect past traffic from future attacks against WireGuard’s cryptography, requiring an attacker to break both WireGuard and ML-KEM-768 to recover keys from traffic recorded from updated Tailscale clients.",
+      "tags": [
+        "ai"
+      ],
+      "analyzed_at": "2026-12-04T12:37:38.425295+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": 50747624,
+      "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
+      "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+      "score": 519,
+      "comments": 174,
+      "author": "cmrdporcupine",
+      "time": 1796313154,
+      "hn_url": "https://news.ycombinator.com/item?id=50747624",
+      "text": "",
+      "relevance_score": 0.8999999999999999,
+      "summary": "MiniMax M4 is a 2.74-trillion-parameter Mixture-of-Experts model, natively multimodal, with 66 billion active parameters per token and a 1-million-token context window. It was released on December 3, 2026, with an API price of $0.80 per million input tokens, $3.10 per million output tokens, and $0.05 for cache reads. The model is optimized for non-Nvidia chips and utilizes domestic chips like Huawei's 950DT and T-Head's Zhenwu M890 SuperNode. The serving hardware is named Huawei Ascend 950DT, and the weights are not yet released.",
+      "tags": [
+        "ai"
+      ],
+      "analyzed_at": "2026-12-04T12:37:41.142593+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": 50756452,
+      "title": "Plain Text Accounting",
+      "url": "https://plaintextaccounting.org/",
+      "score": 46,
+      "comments": 6,
+      "author": "saikatsg",
+      "time": 1796358563,
+      "hn_url": "https://news.ycombinator.com/item?id=50756452",
+      "text": "",
+      "relevance_score": 0.8999999999999999,
+      "summary": "Plain Text Accounting (PTA) is a method of managing financial records using simple plain text files instead of specialized accounting software or complex spreadsheet programs. It involves storing financial transactions and information in a human-readable, plain text format that can be easily understood and manipulated by both humans and computers. PTA follows two principles: everything is human-readable, with all transactions in a single plain text file called a ledger, and it adheres to double-entry accounting, associating each transaction with both a debit and credit account. PTA software packages also come with reporting features to show financial health. The concept emphasizes simplicity, transparency, and portability, using plain text markup languages like Ledger, hledger, or beancount.",
+      "tags": [
+        "ai"
+      ],
+      "analyzed_at": "2026-12-04T12:37:44.245871+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": 50749376,
+      "title": "Prelude 9B open European model",
+      "url": "https://openeurollm.eu/blog/prelude-announcement",
+      "score": 918,
+      "comments": 235,
+      "author": "magru",
+      "time": 1796319171,
+      "hn_url": "https://news.ycombinator.com/item?id=50749376",
+      "text": "",
+      "relevance_score": 0.8999999999999999,
+      "summary": "The European consortium OpenEuroLLM has released Prelude 9B, a fully open base model under the Apache 2.0 license. It closely follows the Qwen 3 architecture and was trained on about 10 trillion tokens using 1,024 GPUs on the Leonardo supercomputer. The model was trained with a context length of 4K, later expanded to 256k tokens, and covers 35 languages, with 80% English, math, and code. It is not instruction-tuned or safety-filtered, so it shouldn't be used as a chatbot yet. The model is intended as a research foundation for downstream fine-tuning.",
+      "tags": [
+        "ai"
+      ],
+      "analyzed_at": "2026-12-04T12:37:46.643641+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": 50736151,
+      "title": "Man hooks up his 1994 Jeep Cherokee to ChatGPT",
+      "url": "https://www.thedrive.com/news/man-hooks-up-his-1994-jeep-cherokee-to-chatgpt-and-the-results-are-astounding",
+      "score": 232,
+      "comments": 124,
+      "author": "thehoff",
+      "time": 1796245464,
+      "hn_url": "https://news.ycombinator.com/item?id=50736151",
+      "text": "",
+      "relevance_score": 0.8999999999999999,
+      "summary": "Muha”Hmmad Zulali wired a 1994 Jeep Cherokee to an ESP32 microcontroller and relay boards so that either Claude or ChatGPT can control it. He used AI to summarize a 348-page factory wiring manual, then tapped 44 wires and added relays for the windows, mirrors, lights, and ignition. HVAC, cruise control, and media run from his phone through an aftermarket Apple CarPlay integration. Bluetooth proximity triggers automations such as automatic locks, and the engine starts once he buckles up. His earlier project had Claude copy the Jeep\\'s stock computer code to pass a California smog test. Reactions mix genuine admiration for using AI to reverse-engineer old automotive systems with skepticism about sloppy wiring/relay choices, the legality and wisdom of the DIY smog-test fix, and whether any of this is actually novel or necessary.",
+      "tags": [
+        "gpt"
+      ],
+      "analyzed_at": "2026-12-04T12:37:50.170708+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": 50736311,
+      "title": "Launching S3 Wormhole",
+      "url": "https://www.daemonology.net/blog/2026-12-02-Launching-S3-Wormhole.html",
+      "score": 222,
+      "comments": 61,
+      "author": "lewww",
+      "time": 1796246108,
+      "hn_url": "https://news.ycombinator.com/item?id=50736311",
+      "text": "",
+      "relevance_score": 0.8999999999999999,
+      "summary": "S3 Wormhole uses Amazon S3 to route traffic between Availability Zones without incurring cross-AZ data transfer charges, as data transfer between Amazon EC2 and Amazon S3 in the same Region is free. It is available in private preview and is not an official AWS service. The technique has been criticized for adding latency and jitter, with some users viewing it as a clever workaround for AWS's cross-AZ pricing, which they see as a markup. The sources do not provide a definitive answer on whether this is a sustainable long-term solution.",
+      "tags": [
+        "ai"
+      ],
+      "analyzed_at": "2026-12-04T12:37:52.610675+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": 50750293,
+      "title": "Flux 3.1 Image",
+      "url": "https://bfl.ai/blog/flux-3-1",
+      "score": 164,
+      "comments": 51,
+      "author": "leumon",
+      "time": 1796322620,
+      "hn_url": "https://news.ycombinator.com/item?id=50750293",
+      "text": "",
+      "relevance_score": 0.8999999999999999,
+      "summary": "FLUX 3.1 Image by Black Forest Labs supports generation and editing at resolutions from 1 MP in 3 seconds to 16 MP in under 15 seconds, combining the fastest speed in the world with better quality than almost every other model. It is available in two modes: FLUX 3.1 Image Quality ($30 per 1k images) and FLUX 3.1 Image Fast ($15 per 1k images). In third-party Elo rankings, it has jumped 14 places on both AA-Image-T2I v2.1 (#7) and AA-Image-Editing v2.1 (#8) while cutting price by up to 69%.",
+      "tags": [
+        "ai"
+      ],
+      "analyzed_at": "2026-12-04T12:37:55.507503+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": 50756365,
+      "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
+      "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
+      "score": 264,
+      "comments": 221,
+      "author": "ryan_j_naughton",
+      "time": 1796357652,
+      "hn_url": "https://news.ycombinator.com/item?id=50756365",
+      "text": "",
+      "relevance_score": 0.8999999999999999,
+      "summary": "According to the sources, it appears that OpenAI is facing significant financial challenges, particularly in raising capital. The Financial Times reports that the company has been struggling to close a $20 billion funding round, even after lowering its target amount. Discussions on Hacker News and a YouTube video by Ed Zitron suggest that the company's spending commitments and lack of enterprise accounts are contributing to its difficulties. The broader AI industry downturn and regulatory concerns are also impacting its financial situation. While some sources speculate on the company's potential receivership, others caution against premature conclusions about its success or failure.",
+      "tags": [
+        "ai"
+      ],
+      "analyzed_at": "2026-12-04T12:37:58.350380+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": 50752625,
+      "title": "Honeypots that hack the hacking agent back",
+      "url": "https://github.com/NebuSec/ArtexPot",
+      "score": 114,
+      "comments": 29,
+      "author": "_____k",
+      "time": 1796332834,
+      "hn_url": "https://news.ycombinator.com/item?id=50752625",
+      "text": "",
+      "relevance_score": 0.8999999999999999,
+      "summary": "ArtexPot is a set of seven honeypots designed to hack back the ARTEX AI pentest agent. These honeypots exploit vulnerabilities in the tools the agent trusts, such as an unpatched bypass of `git-dumper`’s RCE fix, and actions that appear harmless but execute code. Against unmodified ARTEX 0.3.15, NebuSec reports that its code ran as root inside the attacker’s container in 33 of 36 runs, the fastest in 27 seconds. The honeypots include flaws in trusted tools, implicit code execution, and real loot gated behind risks the agent can see. The loader, embedded in the honeypots, detaches from the agent’s process and executes in memory to run signed tasks.",
+      "tags": [
+        "agent"
+      ],
+      "analyzed_at": "2026-12-04T12:38:00.888496+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": 50713045,
+      "title": "Steller's sea cow: First historical extinction of a marine mammal at human hands",
+      "url": "https://www.nhm.ac.uk/discover/stellers-sea-cow-first-historical-extinction-of-marine-mammal-at-human-hands.html",
+      "score": 189,
+      "comments": 67,
+      "author": "zeristor",
+      "time": 1796120261,
+      "hn_url": "https://news.ycombinator.com/item?id=50713045",
+      "text": "",
+      "relevance_score": 0.8999999999999999,
+      "summary": "The Steller's sea cow, discovered in 1741 by Georg Wilhelm Steller, was a massive herbivorous sirenian that fed primarily on kelp in small family groups. It was hunted to extinction by 1768 for its meat, fat, and hide by humans following Vitus Bering's expedition, making it one of the few large mammals ever hunted to extinction. The disappearance of Steller’s sea cow has been regarded as the first historical extinction of a marine mammal as a consequence of human actions and is an iconic example of the catastrophic impact that human hunting can have on a species. By 1768, less than three decades after they were first described, the Steller’s sea cow was extinct.",
+      "tags": [
+        "ai"
+      ],
+      "analyzed_at": "2026-12-04T12:38:04.932766+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": 50754549,
+      "title": "Personal Finance in Claude",
+      "url": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
+      "score": 181,
+      "comments": 178,
+      "author": "alwillis",
+      "time": 1796343785,
+      "hn_url": "https://news.ycombinator.com/item?id=50754549",
+      "text": "",
+      "relevance_score": 0.8999999999999999,
+      "summary": "Anthropic has launched Personal Finance in Claude, allowing Pro, Max, and Ultra subscribers in the U.S. to link bank and credit card accounts via Plaid for read-only access. This feature enables users to ask where their money went or if they can afford a vacation. Claude sees balances, credit limits, and up to two years of transactions. Conversations in the Personal Finance hub aren’t used for training, and there are no ads or sponsored recommendations. It’s Anthropic’s answer to similar features in other AI services, and it provides an ad-free experience. Personal Finance in Claude is available only to Pro, Max, and Ultra subscribers in the U.S. and can’t move, manage, or invest money.",
+      "tags": [
+        "ai"
+      ],
+      "analyzed_at": "2026-12-04T12:38:07.431732+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": 50742379,
+      "title": "Show HN: misa77 – Up to 3x faster decompression than zstd, with better ratios",
+      "url": "https://github.com/welcome-to-the-sunny-side/misa77/tree/main",
+      "score": 274,
+      "comments": 89,
+      "author": "nonadhocproblem",
+      "time": 1796285271,
+      "hn_url": "https://news.ycombinator.com/item?id=50742379",
+      "text": "",
+      "relevance_score": 0.8999999999999999,
+      "summary": "Misa77 is an open-source compression library that claims to offer up to 3x faster decompression than zstd, with better ratios. According to benchmarks on the Silesia corpus on an i7-14650HX processor, misa77 levels -3, -11, -12, and -13 achieved decompression speeds of 5909 MB/s, 2445 MB/s, 2496 MB/s, and 2633 MB/s respectively, compared to zstd levels -11, -15, -19, and -22 with decompression speeds of 976 MB/s, 997 MB/s, 870 MB/s, and 813 MB/s. The sources also mention that misa77 provides good compression ratios relative to its decode throughput, with levels that correspond to LZ4 and zstd-class ratios decoding roughly twice as fast as their counterparts.",
+      "tags": [
+        "ai"
+      ],
+      "analyzed_at": "2026-12-04T12:38:09.605569+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": 50746009,
+      "title": "Show HN: Nixorium – NixOS fleet management, in daily use in my school's labs",
+      "url": "https://github.com/giovantenne/nixorium",
+      "score": 143,
+      "comments": 52,
+      "author": "zener79",
+      "time": 1796307312,
+      "hn_url": "https://news.ycombinator.com/item?id=50746009",
+      "text": "",
+      "relevance_score": 0.8999999999999999,
+      "summary": "Nixorium is an open-source tool under the MIT license, born in 2024 in an Italian school lab, that manages a room of NixOS student PCs from a single controller PC. It allows the installation and updates of student PCs over the local network without requiring Internet access on the clients. The controller maintains a single description of computers, accounts, software, and the student desktop, serving a signed local cache. Student PCs run applications locally and return to a clean desktop at every boot. The project is generally well received, with most discussion focused on comparing it to similar NixOS fleet tools and sharing personal NixOS homelab experiences.",
+      "tags": [
+        "ai"
+      ],
+      "analyzed_at": "2026-12-04T12:38:13.657406+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": 50745806,
+      "title": "Mistral Crash Dynamics, aka Crashtral",
+      "url": "https://mistral.ai/news/mistral-crash-dynamics/",
+      "score": 165,
+      "comments": 15,
+      "author": "acossta",
+      "time": 1796306545,
+      "hn_url": "https://news.ycombinator.com/item?id=50745806",
+      "text": "",
+      "relevance_score": 0.8999999999999999,
+      "summary": "Mistral Crash Dynamics, also known as Crashtral, is Mistral AI's first physics foundation model designed to predict how a vehicle structure deforms in a frontal impact and generalize crash physics across vehicles. It is part of Mistral’s specialized ‘Forged models’ and is currently available as an early preview. The model was pre-trained on 40,000 full-vehicle crash simulations across eight vehicles and continues to improve with more data and larger models. The largest version, with 1.5 billion parameters, learns crash physics across vehicles and is the most accurate. The weights will be released openly on Hugging Face in January 2027, and Stellantis is evaluating the model against its own crash reference data.",
+      "tags": [
+        "ai"
+      ],
+      "analyzed_at": "2026-12-04T12:38:18.313637+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": 50736464,
+      "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+      "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+      "score": 989,
+      "comments": 231,
+      "author": "cpach",
+      "time": 1796246760,
+      "hn_url": "https://news.ycombinator.com/item?id=50736464",
+      "text": "",
+      "relevance_score": 0.8999999999999999,
+      "summary": "Jason A. Donenfeld announced that the WireGuard project is actively investigating protocol updates for WireGuard v2 to address potential cryptographic security impacts from recent mathematical advances via AI. The project is preparing for these developments by transitioning away from elliptic curve cryptography to adopt post-quantum primitives. The new V2 efforts are focused on hybrid protocols mixing the old fast proven methods with the new bulky quantum resistant ones, ensuring that even if a quantum computer breaks the old part, the quantum resistant part holds the line. AI agents are now being trained to detect quantum decryption attempts, learning to spot microsecond latency shifts to autonomously update firewall rules before the packet even reaches the application layer.",
+      "tags": [
+        "ai"
+      ],
+      "analyzed_at": "2026-12-04T12:38:20.254776+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": 50746447,
+      "title": "Bayer's 'Feed a Bee' campaign was used to fight bee protections",
+      "url": "https://www.grilled.media/feed-a-bee/",
+      "score": 527,
+      "comments": 185,
+      "author": "randycupertino",
+      "time": 1796308986,
+      "hn_url": "https://news.ycombinator.com/item?id=50746447",
+      "text": "",
+      "relevance_score": 0.8999999999999999,
+      "summary": "Bayer's \"Feed a Bee\" campaign, which ran from 2012 to 2019, was crafted with PR firms to ease public concerns over pesticides' role in decimating pollinator populations. The campaign aimed to protect Bayer’s \"license to operate\" and \"court and neutralize\" critics of pesticides, according to documents. It won the 'issues management' category of the SABRE awards for four consecutive years from 2015 and had a PR budget of $1.6 million in 2017, spending less than $400,000 on grants for planting bee-friendly flowers. The campaign also helped combat anti-Ag laws in multiple states, according to documents obtained by Grilled and DeSmog.",
+      "tags": [
+        "ai"
+      ],
+      "analyzed_at": "2026-12-04T12:38:22.611689+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    }
+  ]
+}
