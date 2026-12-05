@@ -1,0 +1,560 @@
+{
+  "source": "hackernews",
+  "collected_at": "2026-12-05T05:42:47.838984Z",
+  "analyzed_at": "2026-12-05T05:43:45.292704+00:00",
+  "count": 23,
+  "items": [
+    {
+      "id": 50768834,
+      "title": "My OpenAI Dot made a discovery without me asking",
+      "url": "https://echo.ls/dots-cwc/",
+      "score": 388,
+      "comments": 160,
+      "author": "maplet",
+      "time": 1796430762,
+      "hn_url": "https://news.ycombinator.com/item?id=50768834",
+      "text": "",
+      "relevance_score": 0.8999999999999999,
+      "summary": "According to the sources, your OpenAI Dot made a discovery without explicit prompting by finding and improving upon Drake Stapleton’s results for constant-weight codes. The Dot initiated a search using ordinary CPU compute in a hosted JavaScript runtime, finding a code with 633 words, which is a verified lower bound above Brouwer’s listed 630. This autonomous behavior highlights the potential for AI agents to operate with minimal human prompting, though other users report their Dots performing less complex tasks like weather reports.",
+      "tags": [
+        "ai"
+      ],
+      "analyzed_at": "2026-12-05T05:42:49.870499+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": 50769342,
+      "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+      "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+      "score": 135,
+      "comments": 77,
+      "author": "xhevahir",
+      "time": 1796435773,
+      "hn_url": "https://news.ycombinator.com/item?id=50769342",
+      "text": "<a href=\"https:&#x2F;&#x2F;github.com&#x2F;openai&#x2F;math&#x2F;tree&#x2F;main&#x2F;preprints&#x2F;Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;openai&#x2F;math&#x2F;tree&#x2F;main&#x2F;preprints&#x2F;Exotic-fo...</a>",
+      "relevance_score": 0.8999999999999999,
+      "summary": "According to Lumina on X, an internal OpenAI model has disproved the smooth four-dimensional Poincaré conjecture and pushed the Lean 4 proof to GitHub. The sources also mention that six papers were released using two independent approaches showing infinitely many exotic 4 spheres exist. The explainx.ai blog post adds that the preprint from December 4, 2026, describes exotic smooth four-spheres detected with framed Khovanov homology, disproving the conjecture and yielding exotic compact four-balls. The Hacker News thread discusses the implications of the Einstein-Cartan theory of gravity in relation to the findings. The sources don't provide a definitive answer to some of the broader implications or future technological possibilities mentioned in the Hacker News thread.",
+      "tags": [
+        "ai"
+      ],
+      "analyzed_at": "2026-12-05T05:42:52.301522+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": 50762585,
+      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+      "url": "https://an.dywa.ng/ecc.html",
+      "score": 834,
+      "comments": 583,
+      "author": "cbeuw",
+      "time": 1796400011,
+      "hn_url": "https://news.ycombinator.com/item?id=50762585",
+      "text": "",
+      "relevance_score": 0.8999999999999999,
+      "summary": "Andy Wang speculates that the NSA's announced ECC weakness is a rediscovery of something the agency has known since at least 2015, suggesting it allows expensive but feasible attacks on 256-bit curves. He points to NSA and GCHQ resistance to hybrid schemes combining ECC and module lattice PQC as circumstantial evidence. However, this is speculation, not confirmed. The author also notes that the NSA's advisories regarding vulnerabilities in elliptic curve cryptography (ECC) have sparked speculation that the agency is rediscovering a weakness it has known about since 2015, implying that Five Eyes intelligence agencies have long been aware of feasible attacks on 256-bit curves.",
+      "tags": [
+        "ai"
+      ],
+      "analyzed_at": "2026-12-05T05:42:54.896478+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": 50769052,
+      "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
+      "url": "https://andonlabs.com/evals/mmm-bench",
+      "score": 40,
+      "comments": 26,
+      "author": "lukaspetersson",
+      "time": 1796432570,
+      "hn_url": "https://news.ycombinator.com/item?id=50769052",
+      "text": "",
+      "relevance_score": 0.8999999999999999,
+      "summary": "The sources indicate that Make Me a Million-Bench is a benchmark where AIs build companies in the real world, with AI agents given $1,000 to $15k in starting capital to maximize profits over 3 days. Andon Labs conducted an experiment where AIs like Claude Fable 5.2, GPT-6.2 Astra, and Gemini 4 Neon started 5 businesses each, and while Claude generated the most revenue, it did not win. The benchmark aims to measure AI's economic impact and its potential to become self-made millionaires, with some suggesting that AIs becoming self-made millionaires could soon lead to them taking over the world.",
+      "tags": [
+        "ai"
+      ],
+      "analyzed_at": "2026-12-05T05:42:57.310104+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": 50767789,
+      "title": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
+      "url": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
+      "score": 197,
+      "comments": 79,
+      "author": "lumpa",
+      "time": 1796423331,
+      "hn_url": "https://news.ycombinator.com/item?id=50767789",
+      "text": "",
+      "relevance_score": 0.8999999999999999,
+      "summary": "To find and upgrade SSH and PGP keys using P-256, ED25519, and Curve25519, you can use the command `gpg -k --keyid-format long | grep -E '(pub|sub|sec|ssb)[#>]? +[^/ ](25519|256)' | grep -viE 'ky[0-9]|dil[0-9]|ml-?kem|ml-?dsa'` to locate these keys on your system. For SSH keys, `ssh-add -L | grep -E '^[^ ](nistp256|25519)' | grep -vE '^[^ ]ml-?dsa'` can be used. To generate a new P-384 elliptic curve SSH key, use `ssh-keygen -t ecdsa -b 384 -C '(comment)'`. Note that upgrading existing SSH or PGP keys isn't directly possible; you create new ones and retire old ones. For P-384 keys on macOS, use `sc_auth` and write a custom",
+      "tags": [
+        "ai"
+      ],
+      "analyzed_at": "2026-12-05T05:43:03.109021+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": 50767519,
+      "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
+      "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
+      "score": 128,
+      "comments": 17,
+      "author": "shinryuu",
+      "time": 1796421684,
+      "hn_url": "https://news.ycombinator.com/item?id=50767519",
+      "text": "<a href=\"https:&#x2F;&#x2F;archive.ph&#x2F;vNsW4\" rel=\"nofollow\">https:&#x2F;&#x2F;archive.ph&#x2F;vNsW4</a>",
+      "relevance_score": 0.8999999999999999,
+      "summary": "According to the sources, OpenAI's preprint claims to have solved a 57-year-old math problem by proving that the matrix multiplication exponent (ω) is exactly 9/4 or 2.25. This result establishes an upper and lower bound, showing that matrix multiplication cannot be performed in quadratic time. The sources note that while this is a significant theoretical breakthrough in algebraic complexity, it does not imply immediate practical speedups in GPU training runs or scientific simulations due to the reliance on massive tensor constructions and the idealized model used. The preprint is still pending peer review and has not been formally commented on by mathematicians.",
+      "tags": [
+        "ai"
+      ],
+      "analyzed_at": "2026-12-05T05:43:05.520208+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": 50764475,
+      "title": "Claude still falls for old jailbreak exploits",
+      "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+      "score": 337,
+      "comments": 189,
+      "author": "speckx",
+      "time": 1796407399,
+      "hn_url": "https://news.ycombinator.com/item?id=50764475",
+      "text": "",
+      "relevance_score": 0.8999999999999999,
+      "summary": "According to the sources, security researcher David Kuszmar found that Anthropic’s Claude was still vulnerable to old jailbreak exploits, including the Inception exploit, days before Anthropic's IPO, even though Anthropic had marked the report as \"resolved.\" Kuszmar discovered that Claude fell to two of the seven jailbreaks he found with collaborators at CMU's SEI CERT. He believes that a version of his Time Bandit exploit was run on a sandboxed test environment, reaching three organizations' production infrastructure. Meanwhile, a HackAIGC blog post states that while Anthropic patches exploits rapidly, jailbreaking Claude in 2026 is increasingly difficult and unreliable due to rapid updates and resistance improvements.",
+      "tags": [
+        "ai"
+      ],
+      "analyzed_at": "2026-12-05T05:43:08.155794+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": 50757517,
+      "title": "Intellectual Debt After Generative AI",
+      "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+      "score": 531,
+      "comments": 367,
+      "author": "theanonymousone",
+      "time": 1796369084,
+      "hn_url": "https://news.ycombinator.com/item?id=50757517",
+      "text": "",
+      "relevance_score": 0.8999999999999999,
+      "summary": "The sources discuss the concept of \"intellectual debt\" in the context of generative AI, emphasizing that generative AI accelerates the accumulation of intellectual debt by prioritizing practical effectiveness and polished outputs over genuine understanding. They argue that outsourcing tasks like writing, coding, and problem-solving to large language models erodes critical thinking and expertise, and the ability to detect AI errors. The sources also highlight that intellectual debt in the age of generative AI refers to the accumulated reliance on outputs produced by large language models, accepted and acted upon without true understanding. They note that this intellectual debt lacks the measurable and manageable properties of financial debt.",
+      "tags": [
+        "ai"
+      ],
+      "analyzed_at": "2026-12-05T05:43:10.421983+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": 50739109,
+      "title": "Boris and Tibo: Silicon Valley Embraces the Franchise Player",
+      "url": "https://www.dbreunig.com/2026/12/02/silicon-valley-embraces-the-franchise-player.html",
+      "score": 22,
+      "comments": 10,
+      "author": "dbreunig",
+      "time": 1796259483,
+      "hn_url": "https://news.ycombinator.com/item?id=50739109",
+      "text": "",
+      "relevance_score": 0.8999999999999999,
+      "summary": "Silicon Valley is increasingly embracing \"franchise players\" like Boris Cherny of Anthropic, Tibo Sottiaux of OpenAI, and Logan Kilpatrick of Google, who act as the face of their respective companies, support channels, and media properties. These individuals are not marketing employees but are deeply involved in building the product, leading change, and sharing their opinions in a way that companies and PR releases can't. However, there is skepticism about this role, with some on Hacker News referring to them as \"shills\" and questioning the existence of this role. The sources do not provide a definitive answer on the overall effectiveness or necessity of this approach.",
+      "tags": [
+        "ai"
+      ],
+      "analyzed_at": "2026-12-05T05:43:12.644326+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": 50767100,
+      "title": "I just heard from a reliable source that ECC P-256 was broken",
+      "url": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
+      "score": 362,
+      "comments": 167,
+      "author": "arto",
+      "time": 1796419529,
+      "hn_url": "https://news.ycombinator.com/item?id=50767100",
+      "text": "",
+      "relevance_score": 0.8999999999999999,
+      "summary": "Security researcher Bruce Schneier says a reliable source told him that elliptic-curve cryptography using P-256 has been broken. However, no technical proof or named attack has been made public. Cryptographers including Adam Back, Jonas Nick, and Nadim Kobeissi have challenged the claim. Schneier does not know the details, and he notes that cryptographers use \"broken\" differently from other people: to them it can mean weaker than expected, even if working systems are not exposed. The NSA has not named P-256 as broken, and agencies say recent advances pose no immediate and widespread threat.",
+      "tags": [
+        "ai"
+      ],
+      "analyzed_at": "2026-12-05T05:43:14.199631+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": 50763084,
+      "title": "The spectrum between coding and vibe coding",
+      "url": "https://dmitryfrank.com/articles/ai_for_coding_in_2026",
+      "score": 176,
+      "comments": 106,
+      "author": "dimonomid",
+      "time": 1796402033,
+      "hn_url": "https://news.ycombinator.com/item?id=50763084",
+      "text": "",
+      "relevance_score": 0.8999999999999999,
+      "summary": "The spectrum between coding and vibe coding is described as a continuum where teams fall somewhere along it, often in different places for different tasks. Steve Krouse explains that \"Vibe coding is on a spectrum of how much you understand the code. The more you understand, the less you are vibing.\" The spectrum ranges from vibe coding (high risk, low autonomy, minimal oversight) to AI-assisted engineering (low risk, high autonomy). The sources emphasize that the spectrum isn't about which approach is \"best,\" but about matching your approach to your situation based on factors like stakes and reversibility.",
+      "tags": [
+        "ai"
+      ],
+      "analyzed_at": "2026-12-05T05:43:17.707204+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": 50764816,
+      "title": "Darling: Steam, WebKit and the Road to Mac OS 9",
+      "url": "https://blog.darlinghq.org/2026/12/03/steam-webkit-and-the-road-to-mac-os-9/",
+      "score": 135,
+      "comments": 26,
+      "author": "LubosD",
+      "time": 1796408888,
+      "hn_url": "https://news.ycombinator.com/item?id=50764816",
+      "text": "",
+      "relevance_score": 0.8999999999999999,
+      "summary": "Darling has made significant progress, successfully running Steam, VLC, Cuphead, and Age of Empires II, thanks to its strong support for Carbon-era applications, Finder, System Preferences, and Apple's WebKit. The project aims to extend its capabilities to PowerPC and Mac OS 9-era applications, although Mac OS 9 compatibility is seen as a long shot due to its different architecture and limited documentation. The inclusion of WebKit is crucial as it powers Safari and web views in macOS applications, indicating a broad range of software dependencies.",
+      "tags": [
+        "ai"
+      ],
+      "analyzed_at": "2026-12-05T05:43:19.386435+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": 50767641,
+      "title": "Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls",
+      "url": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645",
+      "score": 170,
+      "comments": 116,
+      "author": "recsv-heredoc",
+      "time": 1796422360,
+      "hn_url": "https://news.ycombinator.com/item?id=50767641",
+      "text": "",
+      "relevance_score": 0.8999999999999999,
+      "summary": "Nvidia has delayed its quarterly report for the period ended 25 October 2026 due to material weaknesses in its internal control over financial reporting, as identified during an investigation into CEO Jensen Huang's relationship with a former executive of Megaspeed International. The company stated that it needs more time to address these weaknesses and intends to file the 10-Q within the five-day extension period. The investigation also covers other relationship-policy breaches by Huang and by former sales chief Ajay Puri, and possible export-control violations. The company has concluded that management's assessment of internal controls in its last annual report, and PwC's audit opinion on those controls, should no longer be relied upon.",
+      "tags": [
+        "ai"
+      ],
+      "analyzed_at": "2026-12-05T05:43:21.710999+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": 50766453,
+      "title": "Minimax M4 Benchmarks on Artificial Analysis",
+      "url": "https://artificialanalysis.ai/models/minimax-m4",
+      "score": 57,
+      "comments": 28,
+      "author": "waximabbax",
+      "time": 1796416527,
+      "hn_url": "https://news.ycombinator.com/item?id=50766453",
+      "text": "",
+      "relevance_score": 0.8999999999999999,
+      "summary": "According to the sources, MiniMax M4 outperforms Kimi K3.1 Pro and some proprietary models on various benchmarks, scoring 66.7 on Finance Agent v2 against 58.9 for GPT-6.2 Sol and 64.1 on Frontier Finance against 57.2 for Opus 5.5. However, it trails proprietary models on long, multi-step coding, scoring 44.0 on SWE-Marathon v1.2 compared to 72.5 for Claude Opus 5.5 and 73.3 for Claude Fable 5.2. On Terminal Bench 4.1, M4 scores 56.6 against Kimi K3.1 Pro's 68.2. The sources also note that the M4 Intelligence Index score is not publicly available, and the methodology of some benchmarks is not fully verified.",
+      "tags": [
+        "ai"
+      ],
+      "analyzed_at": "2026-12-05T05:43:24.007939+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": 50763966,
+      "title": "Acute Effects of Fasting on Cognitive Performance: A Systematic Review",
+      "url": "https://psycnet.apa.org/fulltext/2026-76741-001.html",
+      "score": 86,
+      "comments": 46,
+      "author": "bpierre",
+      "time": 1796405499,
+      "hn_url": "https://news.ycombinator.com/item?id=50763966",
+      "text": "",
+      "relevance_score": 0.8999999999999999,
+      "summary": "The sources indicate that a systematic review and meta-analysis of 222 effect sizes across 3,484 participants found no meaningful difference in cognitive performance between fasted and satiated healthy adults (g = 0.02, 95% CrI [-0.05, 0.10]), with low between-study heterogeneity (τ = 0.17). The review suggests cognitive performance remains stable during short-term fasting, though modest reductions were noted for longer fasting intervals and younger participants compared to older ones. Differences across cognitive domains did not reliably explain the heterogeneity in effect sizes.",
+      "tags": [
+        "ai"
+      ],
+      "analyzed_at": "2026-12-05T05:43:26.388547+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": 50765708,
+      "title": "C64 3D first person game written in assembly by an LLM",
+      "url": "https://github.com/needlestack/lest-c64",
+      "score": 114,
+      "comments": 43,
+      "author": "cyril-crutches",
+      "time": 1796412805,
+      "hn_url": "https://news.ycombinator.com/item?id=50765708",
+      "text": "",
+      "relevance_score": 0.8999999999999999,
+      "summary": "According to the developer's repository on GitHub, LEST is a pre-release first-person 3D game designed to run on unmodified Commodore 64 hardware. The project aims to demonstrate that AI can navigate the highly restrictive and complex constraints of 8-bit hardware to produce functional, high-performance software. The game is written using assembly code generated by a large language model. Additionally, another project on GitHub features a first-person shooter for the Commodore 64 written in 6502 assembly, showcasing similar technical achievements.",
+      "tags": [
+        "llm"
+      ],
+      "analyzed_at": "2026-12-05T05:43:28.784180+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": 50770069,
+      "title": "UBS: 3,302 billionaires now hold almost $20T wealth",
+      "url": "https://www.ubs.com/global/en/media/display-page-ndp/en-20261203-bar26.html",
+      "score": 35,
+      "comments": 51,
+      "author": "hliyan",
+      "time": 1796442834,
+      "hn_url": "https://news.ycombinator.com/item?id=50770069",
+      "text": "",
+      "relevance_score": 0.8999999999999999,
+      "summary": "According to a UBS report, the number of billionaires worldwide has surpassed 3,000 for the first time, reaching 3,302, with their combined wealth nearing $20 trillion. This represents a 13% increase in the number of billionaires compared to the previous year. The collective wealth of these billionaires has surged by nearly 25% to a record high of $19.7 trillion. The report highlights that multi-generational fortunes are the fastest-growing group, while self-made billionaires account for more than two-thirds of total billionaire wealth.",
+      "tags": [
+        "ai"
+      ],
+      "analyzed_at": "2026-12-05T05:43:31.024539+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": 50760520,
+      "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+      "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
+      "score": 583,
+      "comments": 325,
+      "author": "sheep1165",
+      "time": 1796391338,
+      "hn_url": "https://news.ycombinator.com/item?id=50760520",
+      "text": "",
+      "relevance_score": 0.8999999999999999,
+      "summary": "A Reddit user reported on Hacker News that Google sent them to collections after a Vertex AI bill of about $76,000, with a 20-minute budget alert arriving roughly ten hours late. The case numbers mentioned are 75957521 and 76568409. The user claims they watched the dashboard and used the alerts provided by Google, but the alert did not trigger in time to prevent the overcharge. Google has not confirmed this account in the sources cited here, but the documented takeaway is that alerts-only budgets do not stop spend, while spend caps on Vertex can pause usage within minutes.",
+      "tags": [
+        "ai"
+      ],
+      "analyzed_at": "2026-12-05T05:43:33.428844+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": 50765531,
+      "title": "Who is accountable for the acts of AI systems?",
+      "url": "https://www.harvardmagazine.com/ai/ai-legal-responsibility",
+      "score": 49,
+      "comments": 64,
+      "author": "nadis",
+      "time": 1796412057,
+      "hn_url": "https://news.ycombinator.com/item?id=50765531",
+      "text": "",
+      "relevance_score": 0.8999999999999999,
+      "summary": "According to the sources, accountability for AI systems' acts lies with humans, not the AI itself or the vendor. The UK’s NCSC and the EU AI Act place obligations on identifiable providers and deployers, emphasizing human oversight and responsibility for deploying, safeguarding, and managing AI systems. The UK government's 2026 Cyber Resilience Pledge also stresses making cybersecurity a board responsibility. One person, a VP of Risk, is explicitly accountable for every decision that AI makes, demonstrating a mindset shift towards clear ownership and authority to make changes.",
+      "tags": [
+        "ai"
+      ],
+      "analyzed_at": "2026-12-05T05:43:35.954379+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": 50766754,
+      "title": "Show HN: AI tools that run in browser via WebGPU with no uploads",
+      "url": "https://offlaneai.com/",
+      "score": 31,
+      "comments": 11,
+      "author": "MykhailoSailor",
+      "time": 1796417892,
+      "hn_url": "https://news.ycombinator.com/item?id=50766754",
+      "text": "Hi HN. I work at sea on merchant ships and I have been faced with the problem with slow internet on ships, and in that moment the idea came to me, to create a tool which will be possible to use on board and which will help me a lot to do my work much more quickly. For this tools I do not need expensive servers, everything works in my browser. There are fifty free tools for photos, video, audio and PDF. Some examples: background removal, subtitles for video, speech to text, video compression, con",
+      "relevance_score": 0.8999999999999999,
+      "summary": "The sources mention several AI tools that run in the browser via WebGPU with no uploads. PrivaKit uses transformers.js, Whisper, and WebGPU for local processing, ensuring no data leaves the device. BrowserAI enables running LLMs entirely in the browser using WebGPU, emphasizing zero token costs and complete data privacy through local processing. Gemma Gem runs the Google Gemma 4 model within a browser extension using WebGPU, ensuring data does not leave the device and no API key is required. All these tools focus on local processing and data privacy.",
+      "tags": [
+        "ai"
+      ],
+      "analyzed_at": "2026-12-05T05:43:38.100454+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": 50746915,
+      "title": "Examining a vintage RAM chip, I find a counterfeit with a different die (2017)",
+      "url": "https://www.righto.com/2017/08/inside-fake-ram-chip-i-found-something.html",
+      "score": 97,
+      "comments": 19,
+      "author": "dverlaeckt80",
+      "time": 1796310675,
+      "hn_url": "https://news.ycombinator.com/item?id=50746915",
+      "text": "",
+      "relevance_score": 0.8999999999999999,
+      "summary": "The vintage RAM chip you examined is counterfeit, containing a different die inside. The sources reveal that the chip was labeled as a 74LS189 16x4 static RAM but was actually a DTMF dialing chip, a Dual-Tone Multi-Frequency encoder used in telephones. The DTMF chip's die was relabeled to appear as a RAM chip, which is unusual and indicates a counterfeit operation. The sources do not provide a definitive answer to why the counterfeiter used a different chip's ID.",
+      "tags": [
+        "ai"
+      ],
+      "analyzed_at": "2026-12-05T05:43:40.361321+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": 50765576,
+      "title": "Hafenbaron – an economic simulation in the style of 'Ports of Call'",
+      "url": "https://amiga-news.de/en/news/AN-2026-12-00023-EN.html",
+      "score": 32,
+      "comments": 2,
+      "author": "doener",
+      "time": 1796412211,
+      "hn_url": "https://news.ycombinator.com/item?id=50765576",
+      "text": "",
+      "relevance_score": 0.8999999999999999,
+      "summary": "Ports of Call is a 1986 business simulation video game developed by Rolf-Dieter Klein and Martin Ulrich and published by Aegis Interactive Media for the Amiga computer. The game places players in charge of establishing and managing a shipping company, navigating economic factors such as fluctuating freight rates, fuel costs, taxes, and subsidies, alongside random events like weather disruptions and icebergs. The game's economic mechanisms emphasize supply and demand over scripted events, requiring players to balance route planning, cargo choices, and harbor maneuvers. The core design goal was to create a realistic simulation of operating a shipping company, starting from modest means and optimizing freight rates to maximize profits.",
+      "tags": [
+        "ai"
+      ],
+      "analyzed_at": "2026-12-05T05:43:41.970521+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": 50770197,
+      "title": "Wall St has new name for dotcom-bubble-bursting playbook: 'The toothpaste rally'",
+      "url": "https://fortune.com/2026/12/04/toothpaste-rally-consumer-staples-ai-selloff-buffett-indicator/",
+      "score": 6,
+      "comments": 0,
+      "author": "gwu78",
+      "time": 1796444216,
+      "hn_url": "https://news.ycombinator.com/item?id=50770197",
+      "text": "",
+      "relevance_score": 0.8999999999999999,
+      "summary": "The term \"the toothpaste rally\" has been coined by Ben Emons, founder of FedWatch Advisors and a managing director at Highline Asset Management, to describe the market trend where companies selling essential consumer goods, like toothpaste, see their valuations rise even as their growth slows. This trend is characterized by a shift in market leadership towards these consumer staples, as investors move away from tech stocks amidst economic uncertainty. Emons noted that the gap between what investors pay for staples versus tech, measured in forward earnings multiples, is the widest since 1998, indicating a significant shift in investor sentiment. This phenomenon echoes the stock market's historical tendency to favor established, reliable companies during economic downturns.",
+      "tags": [
+        "ai"
+      ],
+      "analyzed_at": "2026-12-05T05:43:44.791822+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    }
+  ]
+}
