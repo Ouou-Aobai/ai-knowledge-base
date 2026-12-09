@@ -1,0 +1,440 @@
+{
+  "source": "hackernews",
+  "collected_at": "2026-12-09T09:08:38.052647Z",
+  "analyzed_at": "2026-12-09T09:12:09.340223+00:00",
+  "count": 18,
+  "items": [
+    {
+      "id": 50810966,
+      "title": "Nano Banana 3",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+      "score": 1041,
+      "comments": 498,
+      "author": "ollin",
+      "time": 1796749435,
+      "hn_url": "https://news.ycombinator.com/item?id=50810966",
+      "text": "",
+      "relevance_score": 0.8999999999999999,
+      "summary": "Nano Banana 3 is Google's newest image generation and editing model, released on December 8, 2026, and available in Recraft Studio. It generates and edits images with output up to 8K, and costs 7 credits per image at the default 1K resolution. It supports transparent backgrounds, editable SVGs, separate layers, clean cutouts, mask edits, and 8K output. It has output sizes of 1K (default), 2K, 4K, and 8K, aspect ratios from 1:1 to 21:9, and can handle up to 14 reference images: up to 10 objects and up to 4 characters. It is not designed for video editing.",
+      "tags": [
+        "ai"
+      ],
+      "analyzed_at": "2026-12-09T09:11:28.714283+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": 50819142,
+      "title": "The Intel 8087 chip: logarithm algorithms",
+      "url": "http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html",
+      "score": 49,
+      "comments": 10,
+      "author": "signa11",
+      "time": 1796797727,
+      "hn_url": "https://news.ycombinator.com/item?id=50819142",
+      "text": "",
+      "relevance_score": 0.8999999999999999,
+      "summary": "The Intel 8087 chip computes logarithms using CORDIC algorithms with constants stored in ROM, specifically the base-2 logs of (1+2^-n) for n ranging from 0 to 15. The logarithm algorithm involves a CORDIC loop and uses these constants to compute the logarithm. The 8087's logarithm instructions are the most complicated and slowest, requiring an approximation due to the transcendental nature of logarithms. The microcode for the logarithm includes FYL2XP1, which computes the log of x+1 by starting with X/(X+1) if X is positive.",
+      "tags": [
+        "ai"
+      ],
+      "analyzed_at": "2026-12-09T09:11:31.380380+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": 50771154,
+      "title": "Chrome switched config signing from P-256 to hybrid post-quantum MLDSA and P-256",
+      "url": "https://twitter.com/paulmillr/status/2129049156719427881",
+      "score": 126,
+      "comments": 20,
+      "author": "tech234a",
+      "time": 1796455602,
+      "hn_url": "https://news.ycombinator.com/item?id=50771154",
+      "text": "",
+      "relevance_score": 0.8999999999999999,
+      "summary": "Chrome switched its configuration signing from P-256 to a hybrid scheme combining post-quantum ML-DSA-44 with P-256. The change introduced three new composite verification keys, each combining ML-DSA-44 with P-256 using Google's Tink cryptography library. Chrome advertises the keys it supports through a new request header, and the server identifies which key was used to sign its response. Once a valid hybrid-signed configuration had been stored, Chrome permanently distrusts the existing P-256 signing key. The transition was completed faster than any other security fix in the preceding year of Chromium's release history.",
+      "tags": [
+        "ml"
+      ],
+      "analyzed_at": "2026-12-09T09:11:33.545496+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": 50813672,
+      "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+      "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+      "score": 341,
+      "comments": 132,
+      "author": "tptacek",
+      "time": 1796759850,
+      "hn_url": "https://news.ycombinator.com/item?id=50813672",
+      "text": "",
+      "relevance_score": 0.8999999999999999,
+      "summary": "Paul Grubbs argues in his essay that restricting LLM usage for cryptography research is bad because it could weaken both security work and independent academic cryptography. He contends that broad restrictions may block legitimate research as cryptanalysis is integral to designing and proving secure systems. Anthropic's new safeguards cover research aimed at finding new ways to break widely used cryptography, but they are not intended to restrict adding encryption to an app, developing non-cryptographic quantum algorithms, or finding bugs in cryptography code. However, Grubbs believes these safeguards could impede efforts to mitigate cryptanalytic discoveries and flag permitted work by mistake.",
+      "tags": [
+        "llm"
+      ],
+      "analyzed_at": "2026-12-09T09:11:35.472177+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": 50809071,
+      "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+      "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+      "score": 864,
+      "comments": 568,
+      "author": "encyclopedism",
+      "time": 1796741333,
+      "hn_url": "https://news.ycombinator.com/item?id=50809071",
+      "text": "",
+      "relevance_score": 0.8999999999999999,
+      "summary": "Donald Knuth gave his 30th annual Christmas lecture at Stanford, titled \"Claude and the Art of Computer Programming.\" The lecture surfaced on YouTube on December 4, 2026, and drew early attention on Hacker News. The video listing and Hacker News thread confirm the lecture's venue as Stanford and its subject as the relationship between Claude and programming, based on the title alone. The talk pairs Knuth with Anthropic's Claude, a notable signal for AI-assisted coding debates. While Knuth has written publicly about experimenting with Claude on mathematical problems, whether the lecture builds on that work is not stated in the source.",
+      "tags": [
+        "ai"
+      ],
+      "analyzed_at": "2026-12-09T09:11:37.658895+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": 50780575,
+      "title": "The 10 Levels of Shader Math",
+      "url": "https://fragcoord.xyz/t/tf1bv2g5",
+      "score": 29,
+      "comments": 4,
+      "author": "azhenley",
+      "time": 1796527229,
+      "hn_url": "https://news.ycombinator.com/item?id=50780575",
+      "text": "",
+      "relevance_score": 0.8999999999999999,
+      "summary": "The sources describe the 10 Levels of Shader Math as outlined by Xor, including: 0. Linear, 1. Steps, 2. Vectors, 3. Geometric, 4. Exponential, 5. Trigonometry, 6. Matrix, 7. Bitwise, 8. Derivatives, and 9. Integration. The sources also mention Xor's consideration of writing a tutorial on all 10 levels and a poll indicating 96.6% interest in reading it. The sources do not provide a definitive answer to any specific question about these levels beyond what is listed.",
+      "tags": [
+        "ai"
+      ],
+      "analyzed_at": "2026-12-09T09:11:39.844492+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": 50810899,
+      "title": "State of AI, 2026",
+      "url": "https://openrouter.ai/state-of-ai/2026",
+      "score": 455,
+      "comments": 151,
+      "author": "vinhnx",
+      "time": 1796749216,
+      "hn_url": "https://news.ycombinator.com/item?id=50810899",
+      "text": "",
+      "relevance_score": 0.8999999999999999,
+      "summary": "The state of AI in 2026 is marked by significant advancements and widespread adoption. The RAAIS Foundation report highlights a three-lab race between Anthropic, OpenAI, and Google, with tools and context playing a crucial role in AI's utility. AI World Journal notes a strategic shift towards broad enterprise deployment and integration into core business workflows, with a forecast of 68% of enterprises having strategic AI deployments by 2026. Stanford's AI Index for 2026 shows US companies leading in AI model releases, China dominating industrial robotics, and a record $581 billion in AI investment in 2025. AI training emissions are skyrocketing, and LLMs are achieving higher accuracy rates.",
+      "tags": [
+        "ai"
+      ],
+      "analyzed_at": "2026-12-09T09:11:42.117460+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": 50818260,
+      "title": "Daemonless.io: Over 160 native FreeBSD OCI containers",
+      "url": "https://daemonless.io/",
+      "score": 47,
+      "comments": 4,
+      "author": "mr_person",
+      "time": 1796789102,
+      "hn_url": "https://news.ycombinator.com/item?id=50818260",
+      "text": "",
+      "relevance_score": 0.8999999999999999,
+      "summary": "Daemonless.io offers over 160 native FreeBSD OCI containers, providing production-grade images, automated builds, and native jail isolation. The platform runs 157+ modern services and appliances with standard OCI tooling, featuring compatibility with Podman, AppJail, and Kubernetes. The image fleet includes media managers, downloaders, and infrastructure software, all built using a unified interface for FreeBSD OCI container images.",
+      "tags": [
+        "ai"
+      ],
+      "analyzed_at": "2026-12-09T09:11:43.968653+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": 50806994,
+      "title": "Local LLM development is here?",
+      "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
+      "score": 361,
+      "comments": 328,
+      "author": "mpweiher",
+      "time": 1796730209,
+      "hn_url": "https://news.ycombinator.com/item?id=50806994",
+      "text": "",
+      "relevance_score": 0.8999999999999999,
+      "summary": "Local LLM development is indeed here and actively supported by various projects and courses. The sources indicate that there are experimental projects like ollama-dev-env that streamline local LLM development using Docker, NVIDIA GPUs, and open-source models. Additionally, there is a course on RiseUpp that teaches how to deploy and interact with LLMs on local machines, and a post from Local Model Lab that promotes running LLMs locally for development in 2025, emphasizing the benefits of local setups for secure code generation and debugging.",
+      "tags": [
+        "llm"
+      ],
+      "analyzed_at": "2026-12-09T09:11:46.302723+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": 50814250,
+      "title": "Cloudflare CLI (cf) 1.0 is now generally available",
+      "url": "https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/",
+      "score": 175,
+      "comments": 51,
+      "author": "qainsights",
+      "time": 1796762377,
+      "hn_url": "https://news.ycombinator.com/item?id=50814250",
+      "text": "",
+      "relevance_score": 0.8999999999999999,
+      "summary": "Cloudflare CLI (cf) 1.0 is now generally available, as announced on the Cloudflare developer changelog and confirmed by Matt 'TK' Taylor on X. The new CLI integrates with the Cloudflare Vite plugin 2.0 and uses the Rust-based Rolldown bundler for faster builds. It supports over 2,900 commands for various Cloudflare operations, including DNS, R2, D1, WAF, Access, and AI Gateway. The configuration file is now TypeScript-based `cloudflare.config.ts`, and the output is defaulted to JSON. For Wrangler users, migration to `cf` is recommended, with specific steps provided for handling configuration changes.",
+      "tags": [
+        "ai"
+      ],
+      "analyzed_at": "2026-12-09T09:11:49.435367+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": 50812260,
+      "title": "I am curious about the anti-AI motivations",
+      "url": "https://twitter.com/ID_AA_Carmack/status/2130364067005251907",
+      "score": 138,
+      "comments": 295,
+      "author": "tosh",
+      "time": 1796754327,
+      "hn_url": "https://news.ycombinator.com/item?id=50812260",
+      "text": "",
+      "relevance_score": 0.8999999999999999,
+      "summary": "The primary driver of anti-AI sentiment is concerns about employment and the impact on art, according to Andrew Curran. The anti-AI movement is driven by fear of obsolescence and distrust, with individuals fearing AI will take their jobs and undermine their self-worth. This resistance is often tribal, with communities defining themselves by human skill seeing AI as an intruder. Anti-AI rhetoric is left-wing coded, appealing to concerns like carbon emissions, democracy, and police brutality, and is supported by labor unions and the progressive wing of the Democrats.",
+      "tags": [
+        "ai"
+      ],
+      "analyzed_at": "2026-12-09T09:11:51.696692+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": 50804628,
+      "title": "The New Autodidacts",
+      "url": "https://yalereview.org/article/charlie-tyson-new-autodidacts",
+      "score": 168,
+      "comments": 66,
+      "author": "samclemens",
+      "time": 1796707990,
+      "hn_url": "https://news.ycombinator.com/item?id=50804628",
+      "text": "",
+      "relevance_score": 0.8999999999999999,
+      "summary": "The sources describe the autodidact movement as a growing community of self-learners dedicated to studying art, literature, philosophy, and culture, facilitated by platforms like YouTube and Substack. Adam Walker discusses the potential evolution of this movement, emphasizing the importance of imitating the academy's ideals of dialogue and inquiry. The newsletter from The Autodidacts highlights the active publication of new posts and the community's engagement in sharing reading lists, notes, and essays. The video transcript mentions the movement's reliance on community-driven efforts and its potential for cultural revival akin to past Renaissance moments.",
+      "tags": [
+        "ai"
+      ],
+      "analyzed_at": "2026-12-09T09:11:54.351854+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": 50811208,
+      "title": "Updates to our Usage Policy and cyber safeguards for cryptanalysis",
+      "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
+      "score": 165,
+      "comments": 166,
+      "author": "meetpateltech",
+      "time": 1796750379,
+      "hn_url": "https://news.ycombinator.com/item?id=50811208",
+      "text": "",
+      "relevance_score": 0.8999999999999999,
+      "summary": "Anthropic has updated its Usage Policy and introduced new cyber safeguards to prevent the use of its Claude AI models to develop new methods to break widely used cryptography or solve the underlying mathematical problems that secure it. These changes focus on preventing the advancement of methods to break widely used cryptography deployed in real-world systems. The new safeguards cover research aimed at finding new ways to break widely used cryptography, such as attacks on today’s standard algorithms, their post-quantum replacements, or the design of secure communication protocols. The changes aren’t intended to restrict adding encryption to an app, developing non-cryptographic quantum algorithms, or finding bugs in cryptography code. The new policy applies to all customers, including those in the Cyber Verification Program.",
+      "tags": [
+        "ai"
+      ],
+      "analyzed_at": "2026-12-09T09:11:57.102432+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": 50816784,
+      "title": "GameStop exits its entire Bitcoin position at below purchase price",
+      "url": "https://www.coindesk.com/business/2026/12/08/gamestop-exits-all-of-its-bitcoin-position-at-nearly-20-below-purchase-price",
+      "score": 261,
+      "comments": 161,
+      "author": "mrkn1",
+      "time": 1796776334,
+      "hn_url": "https://news.ycombinator.com/item?id=50816784",
+      "text": "<a href=\"https:&#x2F;&#x2F;investor.gamestop.com&#x2F;news-releases&#x2F;news-details&#x2F;2026&#x2F;GameStop-Discloses-Third-Quarter-2026-Results&#x2F;default.aspx\" rel=\"nofollow\">https:&#x2F;&#x2F;investor.gamestop.com&#x2F;news-releases&#x2F;news-details&#x2F;202...</a>",
+      "relevance_score": 0.8999999999999999,
+      "summary": "GameStop exited its entire Bitcoin position at an implied average price of $85,200 each, nearly 20% below the $106,157 per coin it paid when it invested $500 million in 2025. The company sold $328.7 million worth of Bitcoin during the quarter ended Oct. 31, 2026, marking a decline of roughly 28% from the price when the purchase was announced in May 2025. The latest filing confirms that GameStop disposed of its remaining Bitcoin during the August-to-October quarter, though it didn't disclose the dates or individual sale prices.",
+      "tags": [
+        "ai"
+      ],
+      "analyzed_at": "2026-12-09T09:11:59.726389+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": 50818487,
+      "title": "SQLite 3.55.0",
+      "url": "https://www.sqlite.org/changes.html",
+      "score": 13,
+      "comments": 1,
+      "author": "Cilan798",
+      "time": 1796791334,
+      "hn_url": "https://news.ycombinator.com/item?id=50818487",
+      "text": "",
+      "relevance_score": 0.8999999999999999,
+      "summary": "SQLite 3.55.0 was released on 2026-12-05 and 2026-12-07. It includes new SQLITE_LIMIT_CTES limit, CLI enhancements like the \"capable(X)\" function and new dot-commands, ALTER TABLE RENAME COLUMN updates, and sqlite3_serialize() returning NULL on I/O errors. It also features JSON SQL functions accepting large integers, PRAGMA integrity_check detecting surplus entries, and sqlite3_rsync escaping remote command lines more thoroughly. Performance optimizations and fixes for obscure AI-discovered bugs are also included. The release works on various platforms and includes amalgamation builds and performance tests.",
+      "tags": [
+        "ai"
+      ],
+      "analyzed_at": "2026-12-09T09:12:02.000625+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": 50811663,
+      "title": "Copilot Fusion",
+      "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+      "score": 200,
+      "comments": 120,
+      "author": "gmays",
+      "time": 1796752255,
+      "hn_url": "https://news.ycombinator.com/item?id=50811663",
+      "text": "",
+      "relevance_score": 0.8999999999999999,
+      "summary": "GitHub Copilot Fusion became generally available on October 28, 2026, across all Copilot plans in Visual Studio Code, the Copilot app, Copilot CLI, and JetBrains IDEs. It offers three effort levels: Fusion Standard for everyday coding, Fusion High for substantial tasks, and Fusion Max for the deepest reasoning and most thorough analysis. Copilot Fusion selects among Single, Cascade, and Critique execution patterns and bills each model used at the standard rate, with paid plans temporarily receiving a 30% discount on model costs. The model pool changes as new models become available and as GitHub evaluates performance.",
+      "tags": [
+        "ai"
+      ],
+      "analyzed_at": "2026-12-09T09:12:04.044926+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": 50765947,
+      "title": "The Long-Haul Legend of Mudflap Girl, the Busty Goddess of the Road (2021)",
+      "url": "https://melmagazine.com/en-us/story/mudflap-girl",
+      "score": 47,
+      "comments": 14,
+      "author": "NaOH",
+      "time": 1796414030,
+      "hn_url": "https://news.ycombinator.com/item?id=50765947",
+      "text": "",
+      "relevance_score": 0.8999999999999999,
+      "summary": "Mudflap Girl is an iconic silhouette of a seated woman with large, perky breasts, first captured in the 1970s in Long Beach, California, and distributed as a trucker decal by Bill Zinda of Wiz Enterprises. She became a recognizable image on the road, shared between truckers and bikers alike. The figure was later immortalized on mudflaps by Stewart Allen, who used his wife Rachel Ann's fenders from a Triumph motorcycle. The Mudflap Girl became an American Trucking sensation, symbolizing individuality and rebelliousness. The sources do not provide a definitive answer to some aspects of her origin and legacy, but they agree on her significant cultural impact.",
+      "tags": [
+        "ai"
+      ],
+      "analyzed_at": "2026-12-09T09:12:06.278973+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": 50802204,
+      "title": "Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures",
+      "url": "https://twitter.com/__alpoge__/status/2130080183470411888",
+      "score": 758,
+      "comments": 720,
+      "author": "magoghm",
+      "time": 1796686446,
+      "hn_url": "https://news.ycombinator.com/item?id=50802204",
+      "text": "<a href=\"https:&#x2F;&#x2F;www.math.uwaterloo.ca&#x2F;~mrubinst&#x2F;alpoge_41_statements&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;www.math.uwaterloo.ca&#x2F;~mrubinst&#x2F;alpoge_41_statements...</a>",
+      "relevance_score": 0.8999999999999999,
+      "summary": "Levent Alpöge, an Anthropic mathematician, claims to have proved the abc conjecture, effective versions of Roth's and Mordell's theorems, Vojta's conjecture, and effective Zilber-Pink, with extensive assistance from Claude. He posted the statements in Lean but has not yet published the proofs. The sources do not provide details on the verification status of these claims.",
+      "tags": [
+        "ai"
+      ],
+      "analyzed_at": "2026-12-09T09:12:08.839133+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    }
+  ]
+}
