@@ -1,0 +1,394 @@
+{
+  "source": "hackernews",
+  "collected_at": "2026-12-10T12:35:58.396427Z",
+  "analyzed_at": "2026-12-10T12:39:07.044634+00:00",
+  "count": 16,
+  "items": [
+    {
+      "id": 50817238,
+      "title": "Vevo Is Ending Operations, but the Music Videos Will Remain",
+      "url": "https://www.rollingstone.com/music/music-news/vevo-ending-operations-music-videos-1235672327/",
+      "score": 123,
+      "comments": 59,
+      "author": "toomuchtodo",
+      "time": 1796780073,
+      "hn_url": "https://news.ycombinator.com/item?id=50817238",
+      "text": "",
+      "relevance_score": 0.8999999999999999,
+      "summary": "Vevo, the video-hosting platform launched in 2009 to distribute and monetize music videos, is ending operations in 2027. The board of directors announced a phased transition of sales and video operations through the first quarter of 2027. All artists’ videos will remain accessible on their official YouTube channels, and Sony and Universal will work separately with Vevo and YouTube to ensure a smooth transition for artists, fans, advertisers, and labels. The company emphasized that music videos and visual storytelling remain essential to artistic expression, and the evolving digital landscape creates new opportunities to extend video’s reach and value.",
+      "tags": [
+        "ai"
+      ],
+      "analyzed_at": "2026-12-10T12:38:36.137956+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": 50835309,
+      "title": "Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall",
+      "url": "https://ollyconn.com/2026/05/27/unbricking-six-google-wifi-pucks/",
+      "score": 62,
+      "comments": 20,
+      "author": "romania1",
+      "time": 1796891640,
+      "hn_url": "https://news.ycombinator.com/item?id=50835309",
+      "text": "",
+      "relevance_score": 0.8999999999999999,
+      "summary": "The sources discuss issues with Google Wifi pucks, including problems with signal strength when placed in optimal locations initially and the need to move them around the house to configure them properly. They mention that the original Google Wifi pucks cover 1,500 square feet each and that a three-pack can cover up to 4,500 square feet. The sources also note that signal strength can be affected by walls and that having too many pucks might clog the signal. However, they do not provide specific guidance on \"unbricking\" the pucks or a method involving \"rubberducking Claude.\" The sources do not provide a definitive answer to the question of unbricking the pucks.",
+      "tags": [
+        "ai"
+      ],
+      "analyzed_at": "2026-12-10T12:38:38.144226+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": 50832741,
+      "title": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
+      "url": "https://github.com/facebookresearch/universal-brain",
+      "score": 260,
+      "comments": 151,
+      "author": "wondersky",
+      "time": 1796870375,
+      "hn_url": "https://news.ycombinator.com/item?id=50832741",
+      "text": "",
+      "relevance_score": 0.8999999999999999,
+      "summary": "Meta's Universal Brain Model, released on December 9, 2026, is a single foundation model that reads brain recordings from five devices—EEG, MEG, intracranial EEG, fMRI, and fNIRS—through one shared architecture. It was pretrained on 113,000 hours of brain recordings from more than 35,000 people across 526 studies, learning to reconstruct masked brain signals and predict the stimuli behind them. The model ranks first on every device in NeuralBench and ships its weights under a non-commercial license. The official release includes more than just weights, and the model uses a shared encoder with device-specific input layers.",
+      "tags": [
+        "ai"
+      ],
+      "analyzed_at": "2026-12-10T12:38:40.112651+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": 50834275,
+      "title": "Simplefold2: Efficient Biomolecular Co-Folding with Transformers",
+      "url": "https://github.com/apple-aiml-research/ml-simplefold",
+      "score": 43,
+      "comments": 0,
+      "author": "ai2l",
+      "time": 1796883601,
+      "hn_url": "https://news.ycombinator.com/item?id=50834275",
+      "text": "",
+      "relevance_score": 0.8999999999999999,
+      "summary": "SimpleFold2 is a flow-matching model for biomolecular co-folding built exclusively from general-purpose transformers, generating all-atom structures without specialized components like pair representations or equivariant modules. It uses standard transformer blocks, pretrained protein language models, and an all-atom coordinate decoder, designed to reduce computational costs and memory usage. Apple reports 10 times faster execution for 1,700-residue complexes and 0.3 times the memory use of AlphaFold-style models, though these are vendor measurements. The model's efficiency is attributed to its use of ordinary transformer blocks instead of specialized components, which benefits from optimization work already invested in modern transformers.",
+      "tags": [
+        "transformer"
+      ],
+      "analyzed_at": "2026-12-10T12:38:41.883594+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": 50831338,
+      "title": "Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation",
+      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW",
+      "score": 190,
+      "comments": 77,
+      "author": "wondersky",
+      "time": 1796861433,
+      "hn_url": "https://news.ycombinator.com/item?id=50831338",
+      "text": "",
+      "relevance_score": 0.8999999999999999,
+      "summary": "Cisco Secure Email Gateway is under active exploitation for an unauthenticated remote code execution (RCE) vulnerability as root if its Anti-Spam engine is older than 3.13.3-118. Attackers exploit weak header parsing in certain SMTP headers of a crafted email. Cisco learned of active exploitation in December 2026. The vulnerability was confirmed to be actively exploited in September 2026, and CISA added it to the Known Exploited Vulnerabilities catalog on September 14, 2026, with a federal remediation deadline of September 17, 2026. Fixed builds are 15.5.5-014, 16.0.4-302, and 16.5.0-780. There are no workarounds.",
+      "tags": [
+        "ai"
+      ],
+      "analyzed_at": "2026-12-10T12:38:43.688464+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": 50823377,
+      "title": "Theta – A foundation model trained on neural network weights directly",
+      "url": "https://weightspacelabs.ai/theta/",
+      "score": 564,
+      "comments": 184,
+      "author": "goatley",
+      "time": 1796828398,
+      "hn_url": "https://news.ycombinator.com/item?id=50823377",
+      "text": "",
+      "relevance_score": 0.8999999999999999,
+      "summary": "Theta is a foundation model trained on neural network weights directly, with three versions: Theta-200M, Theta-1B, and Theta-3B. It is a 3B-parameter transformer autoencoder that encodes neural network weights into a compact latent space, trained on 50,000 models curated from Hugging Face. Weights are tokenized in 256-weight chunks, neuron by neuron. A model's nearest neighbor in latent space shares its domain 94.3% of the time. Decoding ResNet-50 from latents with Theta-3B gives 60.4% ImageNet top-1, and 10 latent refinement steps raise it to 67.4% (original 76.3%). Theta adopts a variational autoencoder (VAE) to convert vast numbers of weights into a continuous, differentiable numerical space called a \"latent space,\" making it possible to compare the features of different AI models and to change weights by adjusting the compressed representation.",
+      "tags": [
+        "neural",
+        "ai"
+      ],
+      "analyzed_at": "2026-12-10T12:38:47.147338+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": 50828982,
+      "title": "After Oakland installed classroom air purifiers, kids missed less school",
+      "url": "https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/",
+      "score": 637,
+      "comments": 306,
+      "author": "ceejayoz",
+      "time": 1796851005,
+      "hn_url": "https://news.ycombinator.com/item?id=50828982",
+      "text": "",
+      "relevance_score": 0.8999999999999999,
+      "summary": "After Oakland installed classroom air purifiers, kids missed less school. A study found that bacteria in the air decreased, and students had fewer absences due to illness. Specifically, classrooms at Hoover and Global Family had 41% and 22% less bacteria in the air, respectively, than those at the control schools. Absences held steady at the schools with purifiers and increased at the control schools. The study also found a lower risk of infection at the schools with air purifiers.",
+      "tags": [
+        "ai"
+      ],
+      "analyzed_at": "2026-12-10T12:38:48.832651+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": 50833479,
+      "title": "A bill to provide for federal oversight of frontier AI [pdf]",
+      "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
+      "score": 363,
+      "comments": 260,
+      "author": "freakynit",
+      "time": 1796876675,
+      "hn_url": "https://news.ycombinator.com/item?id=50833479",
+      "text": "",
+      "relevance_score": 0.8999999999999999,
+      "summary": "U.S. Senator Adam Schiff introduced the MONITOR Act on December 3, 2026, proposing federal oversight for frontier AI developers, including independent monitors inside their labs, enforceable safety plans, and federal approval before deployment. The bill would create an AI Assurance Office within the Department of Commerce to administer the framework, assign independent verification organizations, and exercise enforcement powers. The NIST’s Center for Advancing Innovation and Standards for Super Intelligence (CAISSI) would develop technical standards and evaluation methods for frontier models. The legislation also includes provisions for emergency orders to halt development or deployment of models deemed to pose imminent catastrophic risks. The bill has not been enacted.",
+      "tags": [
+        "ai"
+      ],
+      "analyzed_at": "2026-12-10T12:38:51.136250+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": 50831582,
+      "title": "Oil Wells Hidden in Plain Sight in L.A",
+      "url": "https://lamag.com/technology/hidden-oil-wells/",
+      "score": 93,
+      "comments": 40,
+      "author": "nixass",
+      "time": 1796862877,
+      "hn_url": "https://news.ycombinator.com/item?id=50831582",
+      "text": "",
+      "relevance_score": 0.8999999999999999,
+      "summary": "Los Angeles still hosts several oil rigs hidden in plain sight, with the Packard Well Site being a prime example. Built in 1967, this site disguises itself as an ordinary beige office building on Pico Boulevard in the Mid-Wilshire neighborhood, where Sentinel Peak Resources operates 52 oil and gas wells. The oil wells are concealed within an unremarkable structure, with a roofless design allowing a mobile derrick to move efficiently. This setup keeps the oil wells hidden in plain sight, showcasing the integration of industrial operations within urban settings. The city's oil heritage is preserved through innovative urban design.",
+      "tags": [
+        "ai"
+      ],
+      "analyzed_at": "2026-12-10T12:38:52.883851+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": 50808547,
+      "title": "Early Humans May Have Kept Souvenirs to Help Remember Their Lives",
+      "url": "https://www.sci.news/archaeology/paleolithic-souvenirs-15229.html",
+      "score": 78,
+      "comments": 33,
+      "author": "bookofjoe",
+      "time": 1796739047,
+      "hn_url": "https://news.ycombinator.com/item?id=50808547",
+      "text": "",
+      "relevance_score": 0.8999999999999999,
+      "summary": "According to Israeli studies, early humans may have collected keepsakes like colorful stones or old tools as souvenirs to help them remember significant events or encounters. These objects, which served no practical purpose, were believed to act as \"external memory devices,\" aiding in the evolution of brain mechanisms responsible for autobiographical memory, which is crucial for shaping human identity. The studies suggest this practice dates back 500,000 years, with evidence from archaeological sites in Israel.",
+      "tags": [
+        "ai"
+      ],
+      "analyzed_at": "2026-12-10T12:38:54.509293+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": 50822139,
+      "title": "Looks like the intelligence explosion will happen in 2027 after all",
+      "url": "https://www.lesswrong.com/posts/f9PajMLmBYzmWzyDv/q3-5-timelines-update-looks-like-the-intelligence-explosion",
+      "score": 232,
+      "comments": 356,
+      "author": "OccamsMirror",
+      "time": 1796821733,
+      "hn_url": "https://news.ycombinator.com/item?id=50822139",
+      "text": "",
+      "relevance_score": 0.8999999999999999,
+      "summary": "The sources indicate that the authors of AI 2027 have revised their timeline, now expecting the intelligence explosion to occur in 2027. This shift is largely attributed to a new report from METR, which suggests that AI progress is now happening about twice as fast as previously estimated. The authors emphasize that this acceleration is now five months ahead of their original scenario. Daniel Kokotajlo, a lead author, expressed mixed emotions about this development, acknowledging both its implications and the urgency it brings.",
+      "tags": [
+        "ai"
+      ],
+      "analyzed_at": "2026-12-10T12:38:56.279500+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": 50834526,
+      "title": "macOS Golden Gate appears to send analytics despite Share Mac Analytics disabled",
+      "url": "https://lapcatsoftware.com/articles/2026/12/3.html",
+      "score": 87,
+      "comments": 8,
+      "author": "HotGarbage",
+      "time": 1796885464,
+      "hn_url": "https://news.ycombinator.com/item?id=50834526",
+      "text": "",
+      "relevance_score": 0.8999999999999999,
+      "summary": "The sources indicate that to disable Share Mac Analytics, users should navigate to System Settings → Privacy & Security → Analytics & Improvements and turn off Share Mac Analytics. This setting stops sending daily diagnostics and usage data to Apple. However, the sources do not provide a definitive answer on whether macOS Golden Gate sends analytics despite this setting being disabled. They mention the importance of understanding what data is shared with Apple and the lack of a toggle to block on-screen awareness when using Siri.",
+      "tags": [
+        "ai"
+      ],
+      "analyzed_at": "2026-12-10T12:38:57.944233+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": 50828344,
+      "title": "Plants That Live Off Fungi",
+      "url": "https://www.mushroom-appreciation.com/mycoheterotrophic-plants.html",
+      "score": 116,
+      "comments": 5,
+      "author": "speckx",
+      "time": 1796848176,
+      "hn_url": "https://news.ycombinator.com/item?id=50828344",
+      "text": "",
+      "relevance_score": 0.8999999999999999,
+      "summary": "Plants that live off fungi are known as mycoheterotrophic plants. Examples include ghost pipes, pinedrops, snow plants, and many coralroot orchids. These plants lack chlorophyll and instead connect their roots to fungi underground, which are connected to trees, allowing the food to pass from tree to fungus to plant. Specifically, sweet pinesap (Monotropsis odorata) gets its food from Hydnellum fungi attached to oaks and pines. Mycotrophic wildflowers obtain organic carbon from a host green plant through an intermediary mycorrhizal fungus.",
+      "tags": [
+        "ai"
+      ],
+      "analyzed_at": "2026-12-10T12:39:00.976475+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": 50826435,
+      "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
+      "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+      "score": 426,
+      "comments": 144,
+      "author": "giuliomagnifico",
+      "time": 1796840652,
+      "hn_url": "https://news.ycombinator.com/item?id=50826435",
+      "text": "",
+      "relevance_score": 0.8999999999999999,
+      "summary": "The open-weight Kimi K3.1 Pro now performs comparably to the closed model Claude Mythos 5, released in June 2026, on the AI Security Institute's new cyber ranges. On Doing Life, Kimi solved the range end-to-end in 3 of 10 attempts and Mythos in 2 of 10. On Doing Life Advanced, Kimi solved it once in 10 attempts. Neither model completed Zero Energy, the hardest range. Kimi refused no tasks and needed no jailbreak. Its successful runs cost about $42 on average. The UK AI Security Institute has clocked Moonshot's open-weight Kimi K3.1 Pro at parity with Anthropic's Claude Mythos 5 on its new offensive cyber ranges. On Doing Life, Kimi completed 3 of 10 attempts to Mythos 5's 2 of 10. On the harder Doing Life Advanced, Kimi logged one full completion in 10 tries while Mythos 5 peaked at step 21 of 23.",
+      "tags": [
+        "ai"
+      ],
+      "analyzed_at": "2026-12-10T12:39:02.787730+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": 50829443,
+      "title": "Anthropic announces Explore, a Claude artifacts app store",
+      "url": "https://claude.com/resources/articles/explore-artifacts",
+      "score": 147,
+      "comments": 94,
+      "author": "bartekrutkowski",
+      "time": 1796853025,
+      "hn_url": "https://news.ycombinator.com/item?id=50829443",
+      "text": "",
+      "relevance_score": 0.8999999999999999,
+      "summary": "Anthropic launched Claude Explore, described as an app store for AI-created tools, in beta. The platform allows users to discover and use artifacts shared by others, with the option to create their own versions. Team and Enterprise plans include private company galleries, while a public gallery is curated by Anthropic and available outside the EU and UK. The Explore feature is currently in beta and is available on the web and desktop for eligible plans.",
+      "tags": [
+        "ai"
+      ],
+      "analyzed_at": "2026-12-10T12:39:04.454160+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": 50833292,
+      "title": "Neuralink Receives FDA Approval to Launch First Brain Implant Study",
+      "url": "https://neuralink.com/updates/neuralink-receives-fda-approval-to-launch-link-pivotal-study/",
+      "score": 13,
+      "comments": 1,
+      "author": "giwook",
+      "time": 1796874994,
+      "hn_url": "https://news.ycombinator.com/item?id=50833292",
+      "text": "",
+      "relevance_score": 0.8999999999999999,
+      "summary": "Neuralink has received FDA approval to launch LINK, the first pivotal clinical trial in the U.S. for an implantable brain-computer interface (BCI). The study will evaluate the safety and effectiveness of the company’s technology in people with severe paralysis caused by amyotrophic lateral sclerosis (ALS). The LINK Pivotal Study will examine how effectively participants can use the Neuralink system to control digital devices through thought. The company said the research would focus on functional outcomes that could improve independence in everyday life, alongside the long-term safety and reliability of the implant. The new study represents a move beyond Neuralink’s earlier-stage human testing. Its PRIME programme was designed as an early feasibility study to evaluate the initial safety and functionality of the N1 Implant, R1 Robot and associated software in people with paralysis.",
+      "tags": [
+        "neural",
+        "ai"
+      ],
+      "analyzed_at": "2026-12-10T12:39:06.543729+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    }
+  ]
+}

@@ -1,0 +1,1822 @@
+{
+  "source": "github",
+  "collected_at": "2026-12-10T12:35:47.724023Z",
+  "analyzed_at": "2026-12-10T12:38:34.120355+00:00",
+  "count": 50,
+  "items": [
+    {
+      "id": "HKUDS/Game-Anything",
+      "title": "Game-Anything",
+      "description": "Game-Anything: Play Games. Learn Anything",
+      "url": "https://github.com/HKUDS/Game-Anything",
+      "stars": 5572,
+      "language": "JavaScript",
+      "topics": [
+        "agentic-ai",
+        "ai-agents",
+        "browser-games",
+        "edtech",
+        "game-based-learning",
+        "game-development",
+        "game-generation",
+        "llm",
+        "reinforcement-learning",
+        "rl-environment"
+      ],
+      "created_at": "2026-12-06T05:12:35Z",
+      "updated_at": "2026-12-10T12:08:04Z",
+      "forks": 515,
+      "open_issues": 10,
+      "relevance_score": 0.8999999999999999,
+      "summary": "Game-Anything is an open-source project from the Hong Kong University Data Science Lab (HKUDS) that turns learning goals into interactive browser games. The core idea is \"Play Games. Learn Anything,\" where the game rules encode knowledge points. The project has received 255 stars and 22 forks on GitHub, and it uses JavaScript with an MIT license. It is not just a quiz tool but a game generation and validation tool for AI programming assistants. The learning process involves selecting a topic, describing it to an AI assistant to generate a game, playing it to apply the learned concepts, and revising based on feedback. The game is then verified for functionality and submitted to GameHub.",
+      "tags": [
+        "llm",
+        "reinforcement-learning",
+        "rl-environment",
+        "edtech",
+        "game-generation"
+      ],
+      "analyzed_at": "2026-12-10T12:36:01.157433+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": "xikhar/pixelcore",
+      "title": "pixelcore",
+      "description": "An Agent Skill for making pixel art games and animations",
+      "url": "https://github.com/xikhar/pixelcore",
+      "stars": 2343,
+      "language": "JavaScript",
+      "topics": [],
+      "created_at": "2026-12-04T00:52:37Z",
+      "updated_at": "2026-12-05T21:00:14Z",
+      "forks": 196,
+      "open_issues": 5,
+      "relevance_score": 0.8999999999999999,
+      "summary": "Pixelcore is an open-source agent skill that enables coding agents to create lit, layered, living pixel art, including games, films, seamless loops, stills, posters, UI screens, and animated characters. It uses a bundled WebGL2 engine to compute lighting and works with any subject brought by the user, such as words, photos, paintings, pixel art, sketches, game screenshots, or clips. It is MIT-licensed and installs with one `npx skills add` command. The skill requires any browser with WebGL2 to view the work and Node.js 22 or newer plus Chrome or Chromium to run the scripts. It is not for vector, 3D, or photoreal art.",
+      "tags": [
+        "ai"
+      ],
+      "analyzed_at": "2026-12-10T12:36:04.272352+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": "sai2fast/zword",
+      "title": "zword",
+      "description": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
+      "url": "https://github.com/sai2fast/zword",
+      "stars": 2000,
+      "language": "Rust",
+      "topics": [],
+      "created_at": "2026-12-07T06:58:03Z",
+      "updated_at": "2026-12-10T07:35:26Z",
+      "forks": 244,
+      "open_issues": 14,
+      "relevance_score": 0.8999999999999999,
+      "summary": "Zword is a new open-source reverse engineering engine written in Rust, designed for AI agents. It can decompile whole binaries in seconds and backs every answer with the original bytes. It reads executables, libraries, firmware, and app packages, finds their functions, follows every reference, and decompiles machine code into clean, typed C. Zword decompiles every function 5.4 times faster than Borer and 39 times faster than Ghidra, with a fifth of Borer's memory and a fortieth of Ghidra's. It also produces more correct code, with 1,203 of 1,600 decompiled functions agreeing with the original machine code, compared to Ghidra's 974 and Borer's 918.",
+      "tags": [
+        "ai"
+      ],
+      "analyzed_at": "2026-12-10T12:36:07.562635+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": "datawhalechina/how-agentic",
+      "title": "how-agentic",
+      "description": "📚 《从零开始设计智能体》",
+      "url": "https://github.com/datawhalechina/how-agentic",
+      "stars": 1450,
+      "language": "Python",
+      "topics": [],
+      "created_at": "2026-12-04T11:00:47Z",
+      "updated_at": "2026-12-10T12:25:52Z",
+      "forks": 138,
+      "open_issues": 10,
+      "relevance_score": 0.8999999999999999,
+      "summary": "How-Agentic is a learning manual that aims to provide a clear and operational understanding of intelligent agents. It covers basic concepts to system construction, context organization, and environment interaction. The book is divided into two parts: the first part establishes the foundation of intelligent agents with practical experiments, and the second part delves into specialized topics like memory, multi-agent collaboration, and self-evolving agents. The project is maintained by Chen Sizhou and encourages readers to use AI tools for learning alongside the manual.",
+      "tags": [
+        "agent"
+      ],
+      "analyzed_at": "2026-12-10T12:36:09.559764+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": "liebridunin1973/meshmuse",
+      "title": "meshmuse",
+      "description": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect.",
+      "url": "https://github.com/liebridunin1973/meshmuse",
+      "stars": 1424,
+      "language": null,
+      "topics": [
+        "3d-modeling",
+        "ai-3d",
+        "ai-assistant",
+        "automation",
+        "blender",
+        "blender-addon",
+        "blender-extension",
+        "creative-tools",
+        "lighting",
+        "llm",
+        "local-llm",
+        "materials",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "procedural-modeling",
+        "scene-generation",
+        "text-to-3d",
+        "windows"
+      ],
+      "created_at": "2026-12-07T01:16:07Z",
+      "updated_at": "2026-12-10T12:34:23Z",
+      "forks": 19,
+      "open_issues": 17,
+      "relevance_score": 0.8999999999999999,
+      "summary": "Meshmuse is an AI assistant and MCP bridge for Blender that allows you to chat with a local or cloud model to build objects, materials, and lights in your scene, and connect external AI clients. It operates within Blender's Python environment, featuring an MCP server that enables external AI tools to interact directly with your Blender scene. Meshmuse records every call from external clients in the Activity window, ensuring transparency about which tool made which change. It is open-source software with 1,239 GitHub stars, developed by liebridunin1973.",
+      "tags": [
+        "windows",
+        "ai-3d",
+        "llm",
+        "creative-tools",
+        "text-to-3d"
+      ],
+      "analyzed_at": "2026-12-10T12:36:12.891139+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": "EL4CTEO/rust-blender-mcp",
+      "title": "rust-blender-mcp",
+      "description": "Blender MCP, in Rust. 20x faster tool calls.",
+      "url": "https://github.com/EL4CTEO/rust-blender-mcp",
+      "stars": 1188,
+      "language": "Rust",
+      "topics": [
+        "3d",
+        "3d-modeling",
+        "ai-agents",
+        "blender",
+        "blender-addon",
+        "claude",
+        "claude-code",
+        "gamedev",
+        "llm",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "pyo3",
+        "rendering",
+        "rust"
+      ],
+      "created_at": "2026-12-03T19:33:16Z",
+      "updated_at": "2026-12-08T20:58:13Z",
+      "forks": 90,
+      "open_issues": 6,
+      "relevance_score": 0.8999999999999999,
+      "summary": "Rust Blender MCP is an MCP server for Blender 4.2+ that offers 26 typed tools for modelling, materials, UVs, animation, rendering, and export, claiming tool calls are 20x faster than the original Python-based server. Every change is a transaction with one undo step, a scene diff in the reply, and rollback on failure. The author's benchmark shows significant speed improvements, but the project is new and single-maintained, so activity should be checked before reliance. The tool supports Windows, macOS, and Linux.",
+      "tags": [
+        "llm",
+        "model-context-protocol",
+        "rendering",
+        "blender-addon",
+        "mcp-server"
+      ],
+      "analyzed_at": "2026-12-10T12:36:15.156076+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": "Misakago/langcore-live2d-studio",
+      "title": "langcore-live2d-studio",
+      "description": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)",
+      "url": "https://github.com/Misakago/langcore-live2d-studio",
+      "stars": 1128,
+      "language": "TypeScript",
+      "topics": [
+        "2d-animation",
+        "agent-skills",
+        "ai-agent",
+        "anime",
+        "arkit",
+        "avatar",
+        "cloudflare-workers",
+        "face-tracking",
+        "gemini",
+        "live2d",
+        "mediapipe",
+        "nano-banana-3",
+        "physics",
+        "react",
+        "typescript",
+        "vtuber",
+        "webgl2",
+        "zero-sdk"
+      ],
+      "created_at": "2026-12-09T12:17:22Z",
+      "updated_at": "2026-12-10T12:23:48Z",
+      "forks": 112,
+      "open_issues": 6,
+      "relevance_score": 0.8999999999999999,
+      "summary": "LangCore Live2D Studio is a zero-SDK, browser-native WebGL2 Live2D Studio featuring LangCore, decomposed from a single character sheet into 47 pixel-aligned RGBA layers with Nano Banana 3, driven by custom 4×4 Cubic Bézier FFD, WebGL2 Hardware Stencil masking, Physics3 coupled pendulums, and local MediaPipe ARKit 52 privacy face tracking. It includes a Desktop & Mobile Adaptive Studio with Material Design 3 + Apple HIG frosted-glass UI in five languages (`简体中文 / 繁體中文 / English / 日本語 / 한국어`), light/dark themes, multi-touch gestures, and a reusable Agent Skill. The initial public release was v1.0.0, which includes the aforementioned features and an interactive lightbox for zoom-in layer preview.",
+      "tags": [
+        "vtuber",
+        "mediapipe",
+        "anime",
+        "face-tracking",
+        "avatar"
+      ],
+      "analyzed_at": "2026-12-10T12:36:18.266281+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": "DimitriFourny/vibeOS",
+      "title": "vibeOS",
+      "description": "From-scratch arm64 OS in Rust with a desktop, written entirely by LLMs. Zero dependencies, 739 KiB kernel.",
+      "url": "https://github.com/DimitriFourny/vibeOS",
+      "stars": 987,
+      "language": "Rust",
+      "topics": [],
+      "created_at": "2026-12-04T07:40:42Z",
+      "updated_at": "2026-12-04T07:41:45Z",
+      "forks": 119,
+      "open_issues": 7,
+      "relevance_score": 0.8999999999999999,
+      "summary": "vibeOS is a from-scratch arm64 operating system in Rust, with a graphical desktop, written entirely by language models. The code was written by Claude Opus 5.5 agents and coordinated by Claude Fable 5.2, with human direction only for decision-making. The project was completed in four days, November 30 to December 3, 2026, and features a zero-dependency kernel of just 739 KiB, with the entire system image at 10.8 MiB. The system includes a preemptive SMP scheduler, write-copy-on-write file system, IPv4 network stack, TLS 1.3 client, SSH-2 server, graphical desktop compositor, a bash-like shell, common command-line tools, and boots in 10 milliseconds from kernel start to first desktop frame.",
+      "tags": [
+        "ai"
+      ],
+      "analyzed_at": "2026-12-10T12:36:21.151898+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": "sarvarbekabdupattoyev/dictator-win",
+      "title": "dictator-win",
+      "description": "Open-source Hermes AI agent for Windows. Control apps, files and Chrome, run in isolated Docker, send tasks through Telegram, and explore Deep Memory in an interactive graph.",
+      "url": "https://github.com/sarvarbekabdupattoyev/dictator-win",
+      "stars": 821,
+      "language": "Python",
+      "topics": [
+        "agent-memory",
+        "ai-agent",
+        "computer-use",
+        "desktop-automation",
+        "dictation",
+        "docker",
+        "hermes-agent",
+        "mcp",
+        "telegram",
+        "telegram-bot",
+        "whisper",
+        "windows",
+        "windows-automation"
+      ],
+      "created_at": "2026-12-03T11:33:09Z",
+      "updated_at": "2026-12-07T16:33:50Z",
+      "forks": 7,
+      "open_issues": 0,
+      "relevance_score": 0.8999999999999999,
+      "summary": "The sources describe dictator-win as an open-source Hermes AI agent for Windows that can control apps, files, and Chrome, run in isolated Docker, send tasks through Telegram, and explore Deep Memory in an interactive graph. Hermes Agent is noted for its persistent memory across sessions, ability to improve on specific workflows, and operation across multiple platforms including Telegram, Discord, Slack, and the terminal. It can be self-hosted or used in a cloud version. The Hermes Desktop App is available for Windows 10/11 via Microsoft Store and for any Linux distribution via terminal.",
+      "tags": [
+        "windows",
+        "windows-automation",
+        "agent-memory",
+        "computer-use",
+        "hermes-agent"
+      ],
+      "analyzed_at": "2026-12-10T12:36:24.025107+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": "aporiafox/AI-Xue",
+      "title": "AI-Xue",
+      "description": "Foundations of AI (《AI学》/ AI-Xue) — Free-to-read high-school AI & LLM math textbook (Typst + interactive labs). English Vol. 2 (71p, 20 bounds) + Chinese Vol. 1–2 (178p). Text CC BY-NC-SA 4.0; Typst themes & scripts MIT.",
+      "url": "https://github.com/aporiafox/AI-Xue",
+      "stars": 797,
+      "language": "Typst",
+      "topics": [
+        "ai",
+        "chinese",
+        "education",
+        "high-school",
+        "llm",
+        "textbook",
+        "typst"
+      ],
+      "created_at": "2026-12-04T04:57:01Z",
+      "updated_at": "2026-12-10T03:19:20Z",
+      "forks": 96,
+      "open_issues": 1,
+      "relevance_score": 0.8999999999999999,
+      "summary": "The AI-Xue Foundations of AI, also known as 《AI学》, is a free-to-read high-school AI and LLM math textbook available in both English and Chinese volumes. The English version is Volume 2 (71 pages, 20 bounds) and the Chinese volumes are 1–2 (178 pages). The text is licensed under CC BY-NC-SA 4.0, while the Typst themes and scripts are under the MIT License. The project is hosted on GitHub and includes Typst source code and high-quality PDF downloads. The content is designed for high school students and curious readers, focusing on contemporary AI concepts through a combination of storytelling, high school-level mathematics, and interactive labs.",
+      "tags": [
+        "chinese",
+        "llm",
+        "textbook",
+        "high-school",
+        "ai"
+      ],
+      "analyzed_at": "2026-12-10T12:36:28.016614+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": "NVlabs/nanolize",
+      "title": "nanolize",
+      "description": "Nanolize any repository into a nano one. Half the code, and preserve all (selected) behaviors.     Discord: https://discord.com/invite/dfVuTAB4GD",
+      "url": "https://github.com/NVlabs/nanolize",
+      "stars": 788,
+      "language": "Python",
+      "topics": [
+        "ai-agents",
+        "claude-code",
+        "codex",
+        "coding-agents",
+        "llm",
+        "mcp",
+        "token-efficiency"
+      ],
+      "created_at": "2026-12-04T16:03:58Z",
+      "updated_at": "2026-12-10T08:54:28Z",
+      "forks": 43,
+      "open_issues": 15,
+      "relevance_score": 0.8999999999999999,
+      "summary": "Nanolize is an open-source AI agents skill for coding assistants such as Claude Code, Codex CLI, and ChatGPT, developed by NVlabs. It rewrites a repository into a \"nano\" version, reducing the code by half while preserving selected behaviors. The tool aims to reduce cognitive load and token costs associated with bloated codebases. To use nanolize, install it once, name a repository, and let your coding agent perform the rewrite. The tool runs in `nanolize-runs/` on separate branches without touching your checkout or branch, and it offers a Discord for further information.",
+      "tags": [
+        "llm",
+        "token-efficiency",
+        "claude-code",
+        "ai-agents",
+        "mcp"
+      ],
+      "analyzed_at": "2026-12-10T12:36:33.560228+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": "onuncapca1973/patchmind-free-api-for-blender",
+      "title": "patchmind-free-api-for-blender",
+      "description": "Free AI for Blender that edits only what you select: draw a region, pick faces or click an object to retexture, restyle, sculpt or swap it. No API key needed.",
+      "url": "https://github.com/onuncapca1973/patchmind-free-api-for-blender",
+      "stars": 714,
+      "language": null,
+      "topics": [
+        "3d-modeling",
+        "3d-sculpting",
+        "ai",
+        "ai-materials",
+        "ai-texturing",
+        "blender",
+        "blender-addon",
+        "blender-extension",
+        "creative-tools",
+        "free-api",
+        "game-assets",
+        "generative-ai",
+        "inpainting",
+        "no-api-key",
+        "pbr-materials",
+        "stable-diffusion",
+        "texture-generation",
+        "texture-projection",
+        "windows"
+      ],
+      "created_at": "2026-12-07T11:16:52Z",
+      "updated_at": "2026-12-10T12:32:39Z",
+      "forks": 8,
+      "open_issues": 14,
+      "relevance_score": 0.8999999999999999,
+      "summary": "Patchmind is a free AI tool for Blender that allows users to edit only selected parts of a model without needing an API key. It enables users to draw a region, pick faces, or click an object to retexture, restyle, sculpt, or swap parts. The tool operates without requiring any setup, account, or API key. It offers three selection modes: Region, Part, and Object, and it can perform actions like retexturing and sculpting on the selected areas without affecting the rest of the model. The tool is open-source and designed for students, hobbyists, and developers who want strong results from a short sentence without managing API keys or paid accounts.",
+      "tags": [
+        "windows",
+        "creative-tools",
+        "3d-sculpting",
+        "blender-addon",
+        "ai-materials"
+      ],
+      "analyzed_at": "2026-12-10T12:36:37.240790+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": "DominikScholz/walzer",
+      "title": "walzer",
+      "description": "The three.js of audio: write songs in a few lines of JavaScript in a live editor, then play them in any app with a small Rust/WASM engine. AI-first and MIT-licensed.",
+      "url": "https://github.com/DominikScholz/walzer",
+      "stars": 672,
+      "language": "TypeScript",
+      "topics": [
+        "ai",
+        "audio",
+        "game-audio",
+        "live-coding",
+        "music",
+        "rust",
+        "typescript",
+        "wasm",
+        "web-audio"
+      ],
+      "created_at": "2026-12-07T22:52:50Z",
+      "updated_at": "2026-12-10T10:18:08Z",
+      "forks": 58,
+      "open_issues": 6,
+      "relevance_score": 0.8999999999999999,
+      "summary": "Walzer is described as \"the three.js of audio,\" allowing users to write songs in a few lines of JavaScript in a live editor, then play them in any app with a small Rust/WASM engine. It features an interactive editor in the browser for live editing and playback, and a rendering library that plays the finished song inside the app, either as WASM in the browser or natively as a Rust crate or C library. Walzer is AI-first, allowing agents to write many of the tracks, and it is MIT-licensed. The project is independent of Strudel, using a similar pattern language but rewritten in TypeScript and Rust.",
+      "tags": [
+        "game-audio",
+        "wasm",
+        "audio",
+        "rust",
+        "typescript"
+      ],
+      "analyzed_at": "2026-12-10T12:36:39.878616+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": "erkamyaman/sleepytoken",
+      "title": "sleepytoken",
+      "description": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
+      "url": "https://github.com/erkamyaman/sleepytoken",
+      "stars": 640,
+      "language": "Rust",
+      "topics": [
+        "ai",
+        "ai-agents",
+        "automation",
+        "claude-code",
+        "cli",
+        "codex",
+        "coding-agents",
+        "gemini-cli",
+        "grok",
+        "llm",
+        "overnight",
+        "productivity",
+        "rust",
+        "tokens"
+      ],
+      "created_at": "2026-12-08T11:07:44Z",
+      "updated_at": "2026-12-10T11:10:32Z",
+      "forks": 62,
+      "open_issues": 12,
+      "relevance_score": 0.8999999999999999,
+      "summary": "sleepytoken is an open-source AI agents skill for AI coding assistants such as Claude Code, Codex CLI, and ChatGPT, developed by erkamyaman. It spends leftover AI tokens while you sleep, turning the ideas in your notes into projects. The tool reads your notes, TODO comments, issues, and past AI sessions to find ideas you never got around to and has your coding agents build them overnight. It is available on GitHub and has 237 stars. sleepytoken is third-party open-source software and is not controlled or maintained by SkillsLLM.",
+      "tags": [
+        "grok",
+        "llm",
+        "gemini-cli",
+        "cli",
+        "claude-code"
+      ],
+      "analyzed_at": "2026-12-10T12:36:42.631640+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": "roboterax/Fast-RUA",
+      "title": "Fast-RUA",
+      "description": "Fast-RUA: Post-Training a Real-Time Robot-Use Agent",
+      "url": "https://github.com/roboterax/Fast-RUA",
+      "stars": 498,
+      "language": "Python",
+      "topics": [],
+      "created_at": "2026-12-03T14:48:55Z",
+      "updated_at": "2026-12-10T12:29:13Z",
+      "forks": 22,
+      "open_issues": 2,
+      "relevance_score": 0.8999999999999999,
+      "summary": "Fast-RUA is a locally deployable robot-use agent built on an open-source Qwen model (Qwen3.8-27B) that combines dedicated 3D perception tools, supervised fine-tuning on concise expert traces, and reinforcement learning in simulation to make robot-use decisions in real time. The agent produces tool calls in less than one second. On LIBERO, the Fast-RUA learning curve reaches 88.76% after 30 RL updates in about 10 hours, above GPT-6 Astra's 80.6% reference. On held-out RoboLab tasks, LIBERO RL improves success from 42.1% after SFT to 50.8%. Fast-RUA also transfers zero-shot to long-horizon, real-world tasks.",
+      "tags": [
+        "ai"
+      ],
+      "analyzed_at": "2026-12-10T12:36:44.382791+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": "coytx/gora",
+      "title": "gora",
+      "description": "A whole AI team. In one app, on your server. Made in Armenia and Russia.",
+      "url": "https://github.com/coytx/gora",
+      "stars": 494,
+      "language": "TypeScript",
+      "topics": [],
+      "created_at": "2026-12-05T15:53:49Z",
+      "updated_at": "2026-12-10T09:20:11Z",
+      "forks": 4,
+      "open_issues": 15,
+      "relevance_score": 0.8999999999999999,
+      "summary": "Gora is a desktop app (macOS, Windows, Linux), a headless server, a web client, and an Android app for working with AI agents the way you work with a team. It is made in Armenia and Russia and runs on your own server, allowing you to manage tasks given to agents from various providers, who work in parallel in isolated copies of your projects. The server runs on your own machine, ensuring your code, files, and credentials stay with you. Gora has no analytics, remote error reporting, or telemetry, and it only communicates with services you configure, such as agent providers and model endpoints you add with your own keys. It is written in TypeScript and has 413 stars on GitHub.",
+      "tags": [
+        "ai"
+      ],
+      "analyzed_at": "2026-12-10T12:36:46.247248+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": "sakuraoxo-clio/weiyu-vibevideo-skills",
+      "title": "weiyu-vibevideo-skills",
+      "description": "喂鱼的 AI 剪辑 Skills，单月涨粉6w：人后大字 + 圆窗关系图（Claude Code / Codex），个人免费，禁止商用 CC BY-NC-SA 4.0",
+      "url": "https://github.com/sakuraoxo-clio/weiyu-vibevideo-skills",
+      "stars": 464,
+      "language": "TypeScript",
+      "topics": [
+        "claude-code",
+        "codex",
+        "remotion",
+        "skills",
+        "video-editing"
+      ],
+      "created_at": "2026-12-05T17:10:52Z",
+      "updated_at": "2026-12-05T20:53:20Z",
+      "forks": 69,
+      "open_issues": 0,
+      "relevance_score": 0.8999999999999999,
+      "summary": "The sources describe weiyu-vibevideo-skills as an open-source AI coding assistant skill created by sakuraoxo-clio for AI coding assistants like Claude Code and Codex. It is designed to process spoken, live, or interview videos by reconstructing content, creating titles, covers, and subtitles, and producing two vertical screen styles: \"人后大字\" and \"圆窗关系图\". The project is licensed under CC BY-NC-SA 4.0, allowing personal use but prohibiting commercial use without permission. The skill is noted to have been used successfully for a TikTok account, \"水球泡\", with significant growth in views and likes. The sources do not provide specific details about the commercial use permissions or the exact figures for the TikTok account's performance beyond the general success noted.",
+      "tags": [
+        "remotion",
+        "claude-code",
+        "video-editing",
+        "codex",
+        "skills"
+      ],
+      "analyzed_at": "2026-12-10T12:36:50.462614+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": "agnogad/ohmyrust",
+      "title": "ohmyrust",
+      "description": "AI coding agent skill & zero-dep CLI toolkit for Rust build caching, fast iteration, strict Clippy lints, GPU GUI (rune), and verified porting.",
+      "url": "https://github.com/agnogad/ohmyrust",
+      "stars": 391,
+      "language": "Rust",
+      "topics": [
+        "agent-skill",
+        "antigravity",
+        "cargo",
+        "claude-code",
+        "clippy",
+        "codex",
+        "cursor",
+        "developer-tools",
+        "rust"
+      ],
+      "created_at": "2026-12-05T20:30:32Z",
+      "updated_at": "2026-12-10T12:32:06Z",
+      "forks": 20,
+      "open_issues": 20,
+      "relevance_score": 0.8999999999999999,
+      "summary": "ohmyrust is an AI coding agent skill and zero-dependency CLI toolkit for Rust build caching, fast iteration, strict Clippy lints, GPU GUI (rune), and verified porting. It structures tooling into five non-conflicting layers covering build caches, fast incremental iteration, Clippy and supply-chain lints, porting guides, and crate blueprints including the rune GPU GUI. It has 178 GitHub stars.",
+      "tags": [
+        "developer-tools",
+        "antigravity",
+        "clippy",
+        "claude-code",
+        "rust"
+      ],
+      "analyzed_at": "2026-12-10T12:36:53.370375+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": "d3xvn/pawn",
+      "title": "pawn",
+      "description": "A 0.94M-parameter chess transformer that plays without search: 74.6% on DeepMind's puzzle benchmark",
+      "url": "https://github.com/d3xvn/pawn",
+      "stars": 355,
+      "language": "Python",
+      "topics": [
+        "ai",
+        "chess",
+        "chess-engine",
+        "llm",
+        "transformers"
+      ],
+      "created_at": "2026-12-06T10:39:07Z",
+      "updated_at": "2026-12-08T19:37:20Z",
+      "forks": 36,
+      "open_issues": 8,
+      "relevance_score": 0.8999999999999999,
+      "summary": "A 0.94M-parameter chess transformer named Pawn, developed by a GitHub project, plays without search and solves 74.6% of DeepMind's 10,000 puzzle benchmark. This model, trained on a MacBook in about ten hours, uses a single forward pass to determine moves, masking illegal ones and selecting the top move. For comparison, DeepMind's 9M-parameter searchless model achieves 85.5% accuracy on the same benchmark. The project is open-source under the MIT license.",
+      "tags": [
+        "llm",
+        "transformers",
+        "chess",
+        "chess-engine",
+        "ai"
+      ],
+      "analyzed_at": "2026-12-10T12:36:56.357517+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": "zahT3/china",
+      "title": "china",
+      "description": "全网百万人看过的爆款中国宣传片《China》是如何用 Claude Code 制作的？代码、提示词、工作记录和工作流全部开源，可以用自己的 agent 复刻。How 《China》, a viral film seen by over a million people, was made with Claude Code.",
+      "url": "https://github.com/zahT3/china",
+      "stars": 333,
+      "language": "Python",
+      "topics": [],
+      "created_at": "2026-12-04T14:13:27Z",
+      "updated_at": "2026-12-05T11:56:59Z",
+      "forks": 55,
+      "open_issues": 0,
+      "relevance_score": 0.8999999999999999,
+      "summary": "The viral film \"China,\" seen by over a million people, was made with the guidance of zahT3 and the assistance of Claude Code. The project involved 36 hard-cut scenes, with 14 generated by Seedance, 11 static frames from Seedream and GPT Image, 10 animated sequences created by code, and 1 rendered with Blender. The code and workflow are open-source, allowing for replication with one's own agent. The project's repository includes detailed instructions, a general workflow, specific project documentation, and tutorials on the creation process. The total estimated cost for the visuals was ¥210, and for the music, $2.24. The sources do not provide a definitive answer to how the film was made beyond what is documented in the repository.",
+      "tags": [
+        "ai"
+      ],
+      "analyzed_at": "2026-12-10T12:36:59.157225+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": "maobao-ai/banana3-25d-parallax",
+      "title": "banana3-25d-parallax",
+      "description": "Turn ONE flat image into a 60fps 2.5D parallax reel using Nano Banana 3 native RGBA layer decomposition — real 3D depth, auto-inpainted occlusions, zero AI morphing. (Antigravity Agent Skill)",
+      "url": "https://github.com/maobao-ai/banana3-25d-parallax",
+      "stars": 322,
+      "language": "Python",
+      "topics": [],
+      "created_at": "2026-12-09T16:31:18Z",
+      "updated_at": "2026-12-10T10:06:40Z",
+      "forks": 28,
+      "open_issues": 0,
+      "relevance_score": 0.8999999999999999,
+      "summary": "The sources do not provide specific information on how to turn a flat image into a 60fps 2.5D parallax reel using Nano Banana 3 native RGBA layer decomposition with real 3D depth, auto-inpainted occlusions, and zero AI morphing. However, they mention Parallax Worlds, a company that develops AI converting video to 3D assets for robots, and Parallax, a company that develops microcontrollers and kits for robotics. Neither source directly addresses the requested technique or tool.",
+      "tags": [
+        "ai"
+      ],
+      "analyzed_at": "2026-12-10T12:37:02.609153+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": "ethanplusai/designtaste",
+      "title": "designtaste",
+      "description": "Agent design skill, website design inspiration gallery, open zero-auth MCP server for AI agents, and shareable moodboard lists.",
+      "url": "https://github.com/ethanplusai/designtaste",
+      "stars": 317,
+      "language": "JavaScript",
+      "topics": [
+        "ai-agents",
+        "chatgpt",
+        "claude-code",
+        "codex",
+        "curated-list",
+        "cursor",
+        "design-gallery",
+        "design-inspiration",
+        "design-skills",
+        "design-systems",
+        "design-taste",
+        "frontend",
+        "mcp",
+        "model-context-protocol",
+        "moodboard",
+        "open-source",
+        "skill",
+        "skills",
+        "ui-design",
+        "web-design"
+      ],
+      "created_at": "2026-12-03T08:39:35Z",
+      "updated_at": "2026-12-09T07:08:19Z",
+      "forks": 35,
+      "open_issues": 2,
+      "relevance_score": 0.8999999999999999,
+      "summary": "DesignTaste is an open-source AI agents skill that provides a curated website design inspiration gallery, an open zero-auth MCP server for AI agents, and shareable moodboard lists. It draws from 274+ hand-picked websites in a fast, dark-studio gallery and allows agents like Cursor, Claude Code, Codex, and ChatGPT to inspect real visual references while they build. The skill is available on GitHub and passed SkillsLLM's automated security scan, ensuring it is safe to use.",
+      "tags": [
+        "curated-list",
+        "moodboard",
+        "frontend",
+        "mcp",
+        "skills"
+      ],
+      "analyzed_at": "2026-12-10T12:37:04.941275+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": "DrCintas/quantum-safe",
+      "title": "quantum-safe",
+      "description": "Agent skill that migrates any codebase to post-quantum cryptography (hybrid ML-KEM, ML-DSA, SLH-DSA) without breaking it. Finds weak crypto, fixes it, verifies with tests and TLS checks.",
+      "url": "https://github.com/DrCintas/quantum-safe",
+      "stars": 309,
+      "language": "Python",
+      "topics": [
+        "agent-skills",
+        "claude-code",
+        "crypto-agility",
+        "cryptography",
+        "ml-dsa",
+        "ml-kem",
+        "post-quantum",
+        "pqc",
+        "security",
+        "tls"
+      ],
+      "created_at": "2026-12-05T04:43:34Z",
+      "updated_at": "2026-12-07T16:57:19Z",
+      "forks": 56,
+      "open_issues": 3,
+      "relevance_score": 0.8999999999999999,
+      "summary": "The sources describe an agent skill called \"quantum-safe\" developed by DrCintas, which migrates any codebase to post-quantum cryptography using hybrid ML-KEM, ML-DSA, and SLH-DSA without breaking it. It finds weak cryptography, fixes it, and verifies changes with tests and TLS checks. The skill is available on GitHub and can be installed via the plugin marketplace. It follows a workflow of inventory, prioritize, migrate, verify, and report. It does not rewrite non-quantum emergencies like password hashing and AES-128. The skill is provided as is, with no warranty, and users are advised to review and test changes before using it in production.",
+      "tags": [
+        "post-quantum",
+        "cryptography",
+        "ml-dsa",
+        "claude-code",
+        "pqc"
+      ],
+      "analyzed_at": "2026-12-10T12:37:08.072443+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": "mingzi206-gh/GemBridge",
+      "title": "GemBridge",
+      "description": "Bridge cloud AI clients (Gemini Web, Claude Web) to your local repos over HTTPS. Native Remote MCP (/mcp + OAuth 2.1), Local MCP Hub, loopback console, and automatic checkpoints in 2 Python deps. Run with uvx gembridge up.",
+      "url": "https://github.com/mingzi206-gh/GemBridge",
+      "stars": 306,
+      "language": "Python",
+      "topics": [
+        "ai-agents",
+        "antigravity",
+        "developer-tools",
+        "gemini",
+        "mcp",
+        "oauth2",
+        "sqlite",
+        "tailscale",
+        "tailscale-funnel"
+      ],
+      "created_at": "2026-12-06T10:15:39Z",
+      "updated_at": "2026-12-10T12:35:21Z",
+      "forks": 39,
+      "open_issues": 5,
+      "relevance_score": 0.8999999999999999,
+      "summary": "GemBridge connects cloud AI clients such as Gemini Web and Claude Web to local repositories over HTTPS, featuring a native Remote MCP endpoint with OAuth 2.1 and Bearer auth, a local MCP hub, and automatic checkpoints. It requires only two Python dependencies and is run via `uvx gembridge up`. The project also includes a loopback-only console for managing folders, permissions, pairing codes, and rollback of file edits. Cloud clients need an HTTPS tunnel like Tailscale Funnel or cloudflared, and Python 3.11 or newer.",
+      "tags": [
+        "developer-tools",
+        "tailscale",
+        "tailscale-funnel",
+        "antigravity",
+        "sqlite"
+      ],
+      "analyzed_at": "2026-12-10T12:37:11.120842+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": "chengqing198-lang/paper-ai-detector",
+      "title": "paper-ai-detector",
+      "description": "HoloCadence-1D · Paper AI Detector (v2.2.0): Offline CPU content-lexicon-blind English, Chinese & bilingual scientific AI-risk detector, paragraph-adaptive Haar localizer & 15-ch IG",
+      "url": "https://github.com/chengqing198-lang/paper-ai-detector",
+      "stars": 276,
+      "language": "Python",
+      "topics": [
+        "1d-cnn",
+        "academic-publishing",
+        "ai-detection",
+        "conformal-prediction",
+        "mcp-server",
+        "meta-research",
+        "nlp",
+        "pytorch",
+        "scientific-writing",
+        "stylometry",
+        "wavelet-transform"
+      ],
+      "created_at": "2026-12-07T11:12:36Z",
+      "updated_at": "2026-12-08T12:04:54Z",
+      "forks": 26,
+      "open_issues": 2,
+      "relevance_score": 0.8999999999999999,
+      "summary": "The Paper AI Detector (v2.2.0) is a content-lexicon-blind AI risk detector that supports English, Chinese, and bilingual scientific manuscripts. It features a paragraph-adaptive Haar localizer and 15-channel IG attribution. The detector upgrades to a Tri-Generation Offline CPU Diagnostic Suite with HoloCadence-1D v3.0 as the primary engine, which includes rFFT spectral density and multi-scale Haar wavelet changepoint flux localizers. It can detect single-section and two-section human–LLM hybrid manuscripts with high recall rates and low pre-LLM false positive rates. The detector also strips non-narrative back-matter boilerplate and recognizes canonical Chinese section headings.",
+      "tags": [
+        "pytorch",
+        "ai-detection",
+        "academic-publishing",
+        "wavelet-transform",
+        "nlp"
+      ],
+      "analyzed_at": "2026-12-10T12:37:14.093628+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": "synvia-corp/Open-Higgsfield",
+      "title": "Open-Higgsfield",
+      "description": "Free, open-source alternative to Higgsfield: AI image, video and audio studio with 240+ models (Seedance, Kling, Veo, FLUX, Wan, MiniMax), AI agent, Ads/Shorts studios, CLI + MCP. Self-host or run on your own GPU. MIT.",
+      "url": "https://github.com/synvia-corp/Open-Higgsfield",
+      "stars": 252,
+      "language": "JavaScript",
+      "topics": [
+        "ai-agent",
+        "ai-video",
+        "fastapi",
+        "flux",
+        "generative-ai",
+        "higgsfield",
+        "higgsfield-alternative",
+        "image-generation",
+        "kling",
+        "mcp",
+        "open-higgsfield",
+        "open-source",
+        "seedance",
+        "self-hosted",
+        "text-to-image",
+        "text-to-video",
+        "video-generation",
+        "wan"
+      ],
+      "created_at": "2026-12-04T00:36:38Z",
+      "updated_at": "2026-12-09T07:09:07Z",
+      "forks": 56,
+      "open_issues": 0,
+      "relevance_score": 0.8999999999999999,
+      "summary": "Open-Higgsfield is a free, open-source alternative to Higgsfield, offering an AI image, video, and audio studio with over 240 models including Seedance, Kling, Veo, FLUX, Wan, and MiniMax. It includes an AI agent, Ads/Shorts studios, CLI, and MCP. Users can self-host or run on their own GPU. It is MIT licensed and has 200 GitHub stars. The project supports running models on your own GPU without an API key and offers a variety of models for image, video, and audio generation.",
+      "tags": [
+        "wan",
+        "higgsfield-alternative",
+        "open-higgsfield",
+        "image-generation",
+        "text-to-image"
+      ],
+      "analyzed_at": "2026-12-10T12:37:19.500927+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": "michaelheina/threejs-cinematic-skill-for-agents",
+      "title": "threejs-cinematic-skill-for-agents",
+      "description": "Give an AI agent a picture, get a real-time cinematic three.js scene. An open skill for Claude, Codex and other coding agents + a full 64 s trailer example.",
+      "url": "https://github.com/michaelheina/threejs-cinematic-skill-for-agents",
+      "stars": 240,
+      "language": "JavaScript",
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "cinematic",
+        "claude",
+        "codex",
+        "glsl",
+        "post-processing",
+        "threejs",
+        "volumetric-clouds",
+        "webgl"
+      ],
+      "created_at": "2026-12-04T14:33:25Z",
+      "updated_at": "2026-12-04T17:44:12Z",
+      "forks": 28,
+      "open_issues": 1,
+      "relevance_score": 0.8999999999999999,
+      "summary": "The sources describe an agent skill called the Threejs Cinematic Skill for Agents, developed by Michael Heina. This skill allows coding agents like Claude Code, Codex, or Cursor to generate a 64-second, 12-shot cinematic trailer from a given photo. The skill includes a real-time 3D scene with cinematic effects such as god rays, golden-hour light scattering, anamorphic flares, and motion blur. It is ideal for creating cinematic trailers in the style of Mad Max or Star Wars. The skill is part of a larger collection of 3D and animated website skills available on GitHub by Moh4696, which includes real-time 3D scenes, scroll films, transparent video, cursor rigs, exploded views, AI motion assets, browser checks, and 60 fps recording.",
+      "tags": [
+        "post-processing",
+        "claude",
+        "volumetric-clouds",
+        "glsl",
+        "webgl"
+      ],
+      "analyzed_at": "2026-12-10T12:37:22.895352+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": "borealisalastor-byte/ai-vision-lab",
+      "title": "ai-vision-lab",
+      "description": "Vestra: detect 191 everyday objects in any photo, entirely in your browser. YOLO-World + ONNX Runtime Web.",
+      "url": "https://github.com/borealisalastor-byte/ai-vision-lab",
+      "stars": 234,
+      "language": "Python",
+      "topics": [
+        "browser-demo",
+        "computer-vision",
+        "everyday-objects",
+        "github-pages",
+        "object-detection",
+        "onnx",
+        "open-vocabulary",
+        "pytorch",
+        "webassembly",
+        "yolo-world"
+      ],
+      "created_at": "2026-12-06T09:33:49Z",
+      "updated_at": "2026-12-10T05:25:30Z",
+      "forks": 0,
+      "open_issues": 0,
+      "relevance_score": 0.8999999999999999,
+      "summary": "The sources indicate that YOLO-World is an open-vocabulary detection model that can run in the browser using ONNX Runtime Web. It uses a YOLOv8-World-v2 ONNX model for detection and a CLIP text encoder for text-based embeddings. The model is capable of real-time detection and can detect objects based on user-supplied class names. The model is quantized in fp32 for the detector and fp16 for the CLIP text encoder. The sources do not specify the exact number of objects YOLO-World can detect, but they do mention that it can handle dynamic text-based features at runtime.",
+      "tags": [
+        "pytorch",
+        "object-detection",
+        "everyday-objects",
+        "computer-vision",
+        "webassembly"
+      ],
+      "analyzed_at": "2026-12-10T12:37:25.613849+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": "machina-exm/machinas-ugc-studio",
+      "title": "machinas-ugc-studio",
+      "description": "Machina's UGC Studio — open-source local AI UGC production studio + 4 agent skills (teardown, ref-to-prompt, scriptwriter, montage)",
+      "url": "https://github.com/machina-exm/machinas-ugc-studio",
+      "stars": 231,
+      "language": "TypeScript",
+      "topics": [
+        "ai-agents",
+        "ai-ugc",
+        "antigravity",
+        "claude-code",
+        "open-source",
+        "ugc",
+        "vidlab"
+      ],
+      "created_at": "2026-12-07T16:15:18Z",
+      "updated_at": "2026-12-07T16:15:25Z",
+      "forks": 59,
+      "open_issues": 0,
+      "relevance_score": 0.8999999999999999,
+      "summary": "Machina's UGC Studio is an open-source local AI production studio with four agent skills: ugc-teardown, ugc-ref-prompt, ugc-scriptwriter, and ugc-montage. It runs locally on a user's machine using React 19, Bun, SQLite, and FFmpeg, covering six production stages: research, script, images, clips, audio, and montage. The studio's dashboard is accessible after local setup. The four skills include breaking down winning ads, turning inspiration pins into hyper-realistic prompts, writing direct-response scripts, and cutting dead air and adding native captions. The project is MIT licensed and built by Machina.",
+      "tags": [
+        "ai-ugc",
+        "antigravity",
+        "vidlab",
+        "claude-code",
+        "open-source"
+      ],
+      "analyzed_at": "2026-12-10T12:37:28.688264+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": "nazribenla/jastxmarket",
+      "title": "jastxmarket",
+      "description": "JASTX Market - AI-native quantitative trading system by NOKI Research Group. Project Home: https://jastx.com | Trading Portal: https://www.jastxmarket.com/ |Born from the Core DNA of TradingView. Pioneering the AI Era of Global Quantitative Trading.",
+      "url": "https://github.com/nazribenla/jastxmarket",
+      "stars": 221,
+      "language": "TypeScript",
+      "topics": [
+        "ai-agents",
+        "algorithmic-trading",
+        "arcticdb",
+        "backtesting",
+        "jastxmarket",
+        "nautilus-trader",
+        "nextjs",
+        "noki",
+        "pine-script",
+        "python",
+        "quantitative-trading",
+        "rust",
+        "trading-platform",
+        "tradingview",
+        "us-stocks"
+      ],
+      "created_at": "2026-12-05T05:08:53Z",
+      "updated_at": "2026-12-08T14:36:52Z",
+      "forks": 2,
+      "open_issues": 0,
+      "relevance_score": 0.8999999999999999,
+      "summary": "JASTX Market is an AI-native quantitative trading system by NOKI Research Group, born from the core engineering DNA of TradingView. It is a 100% open-source institutional AI quantitative trading infrastructure that combines NautilusTrader Rust, Man Group ArcticDB, and an isolated Capital Vault. It offers natively shipped strategies like ATR SuperTrend, Connors RSI-2, Donchian Turtle, Bollinger Breakout, MACD, and EMA Crossover, alongside an instant Pine Script compiler. It enforces daily drawdown stops, notional caps, dynamic VIX cash reserves, and strict Paper vs. Live broker port isolation. Users can run the complete MIT-licensed stack locally or subscribe for managed low-latency US tick feeds, unlimited 4-Agent compute, and isolated Capital Vault custody. It is designed for prop desks, family offices, and quant teams requiring isolated vault custody and bespoke engineering.",
+      "tags": [
+        "nautilus-trader",
+        "us-stocks",
+        "python",
+        "trading-platform",
+        "tradingview"
+      ],
+      "analyzed_at": "2026-12-10T12:37:31.120464+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": "ForceCarpenterHearth/freellmapi-hub",
+      "title": "freellmapi-hub",
+      "description": "Community fork of FreeLLMAPI — 10 billion tokens per month across 87 free LLM providers behind one OpenAI-compatible /v1 endpoint, packaged as a portable Windows server and installer.",
+      "url": "https://github.com/ForceCarpenterHearth/freellmapi-hub",
+      "stars": 210,
+      "language": null,
+      "topics": [
+        "ai-gateway",
+        "api-gateway",
+        "fork",
+        "free-llm",
+        "llm",
+        "llm-proxy",
+        "openai-api",
+        "openai-compatible",
+        "proxy",
+        "self-hosted",
+        "typescript"
+      ],
+      "created_at": "2026-12-04T00:15:51Z",
+      "updated_at": "2026-12-04T00:57:03Z",
+      "forks": 151,
+      "open_issues": 0,
+      "relevance_score": 0.8999999999999999,
+      "summary": "FreeLLMAPI Hub is a community fork of the open-source FreeLLMAPI project, functioning as a free LLM API gateway with one OpenAI-compatible `/v1` endpoint that routes requests to 87 free providers. It is packaged as a portable Windows server and installer, offering a token dashboard, a local API key, and a portable build that can be run anywhere on Windows. The hub can be installed via a setup executable or a portable zip file, and it routes prompts through third-party free endpoints. The hub is not affiliated with the upstream author or any model provider, and free provider quotas are managed by the providers themselves and can change without notice.",
+      "tags": [
+        "free-llm",
+        "llm",
+        "llm-proxy",
+        "openai-compatible",
+        "api-gateway"
+      ],
+      "analyzed_at": "2026-12-10T12:37:35.120640+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": "minpeter/agent-iphone",
+      "title": "agent-iphone",
+      "description": "Let AI agents control a real iPhone from Linux. Read the screen, tap buttons, and type text over USB or Wi-Fi with the CLI or MCP server.",
+      "url": "https://github.com/minpeter/agent-iphone",
+      "stars": 207,
+      "language": null,
+      "topics": [],
+      "created_at": "2026-12-04T10:03:51Z",
+      "updated_at": "2026-12-08T17:06:42Z",
+      "forks": 19,
+      "open_issues": 0,
+      "relevance_score": 0.8999999999999999,
+      "summary": "AI agents can now control real iPhones from Linux with `agent-iphone`. It reads screens, taps buttons, and types text over USB or Wi-Fi, all without needing a Mac, Xcode, or jailbreaking. The tool supports USB and Wi-Fi CoreDevice control, integrates with Claude Code and Codex, and includes safety features like Face ID handoff and instant human takeover. It’s live on crates.io and works out of the box with CLI and MCP server.",
+      "tags": [
+        "agent"
+      ],
+      "analyzed_at": "2026-12-10T12:37:38.161610+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": "GoldenglowMeow/GGGateway",
+      "title": "GGGateway",
+      "description": "支持 iOS 与 Android 系统的 Google AI Studio 本地 API 网关",
+      "url": "https://github.com/GoldenglowMeow/GGGateway",
+      "stars": 204,
+      "language": "Swift",
+      "topics": [],
+      "created_at": "2026-12-04T19:17:41Z",
+      "updated_at": "2026-12-08T17:59:51Z",
+      "forks": 9,
+      "open_issues": 0,
+      "relevance_score": 0.8999999999999999,
+      "summary": "GGGateway supports iOS and Android systems' Google AI Studio local API gateway. It converts the mobile's Google AI Studio web login state into standard local OpenAI/Gemini interfaces, supporting local, same local network, and public network HTTPS calls via built-in Cloudflare Tunnel. For iOS (requires iOS 17.0 or above), download the unsigned.ipa and install using SideStore, Sideloadly, AltStore, or other self-signing tools. For Android (requires Android 10/API 29 or above, with system WebView supporting basic web message capabilities), download the signed .apk and install directly. The project is under GNU Affero General Public License v3.0 (AGPL-3.0).",
+      "tags": [
+        "ai"
+      ],
+      "analyzed_at": "2026-12-10T12:37:40.529274+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": "bmz404/ReelCue",
+      "title": "ReelCue",
+      "description": "An AI agent skill for reference-guided video scoring, synchronized sound effects and dialogue-aware mixing.",
+      "url": "https://github.com/bmz404/ReelCue",
+      "stars": 203,
+      "language": "Python",
+      "topics": [],
+      "created_at": "2026-12-03T15:03:56Z",
+      "updated_at": "2026-12-10T10:49:29Z",
+      "forks": 29,
+      "open_issues": 0,
+      "relevance_score": 0.8999999999999999,
+      "summary": "ReelCue is an AI agent skill for creating reference-guided video scoring, synchronized sound effects, and dialogue-aware mixing. It takes a reference music video and your own footage to compose a new score in the reference's style, automatically aligns sound effects to key actions, and preserves dialogue without altering the video's content, duration, or frame rate. It operates entirely locally, requires no external accounts, and outputs a comprehensive project file for future modifications. The process involves analyzing both the reference and target videos, generating a cue sheet, producing a short sample, and finalizing the mix with quality checks. The sources do not provide specific version numbers or official websites beyond GitHub.",
+      "tags": [
+        "ai"
+      ],
+      "analyzed_at": "2026-12-10T12:37:43.252486+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": "Spymcconnector/hyperframes-studio-plus",
+      "title": "hyperframes-studio-plus",
+      "description": "Community fork of HyperFrames — the open-source AI video editor where you write HTML and render MP4, with a bundled portable Studio app, extra render presets and batch export.",
+      "url": "https://github.com/Spymcconnector/hyperframes-studio-plus",
+      "stars": 203,
+      "language": null,
+      "topics": [
+        "ai-video",
+        "ffmpeg",
+        "fork",
+        "html",
+        "hyperframes",
+        "mp4",
+        "remotion-alternative",
+        "typescript",
+        "video-editing",
+        "video-generation"
+      ],
+      "created_at": "2026-12-04T00:15:52Z",
+      "updated_at": "2026-12-04T07:55:52Z",
+      "forks": 149,
+      "open_issues": 1,
+      "relevance_score": 0.8999999999999999,
+      "summary": "The hyperframes-studio-plus Community fork of HyperFrames is an open-source AI video editor where you write HTML and render MP4, with a bundled portable Studio app, extra render presets, and batch export. The desktop Studio (editor + renderer) ships in every release, portable or installed, and supports Windows 10/11 x64. It includes batch export functionality, extra render presets like 4K/60fps H.265, ProRes for editing suites, and GIF/WebM for socials, on top of the standard MP4. The project is deterministic, diff-able, and version-controlled. FFmpeg is bundled, eliminating the need for additional installations.",
+      "tags": [
+        "remotion-alternative",
+        "html",
+        "ai-video",
+        "mp4",
+        "typescript"
+      ],
+      "analyzed_at": "2026-12-10T12:37:46.450522+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": "Ryze-AI-Adgent/seo-skills",
+      "title": "seo-skills",
+      "description": "Claude skills for Google Search Console audits, traffic drops, indexing, and keyword research, with optional Ryze AI access.",
+      "url": "https://github.com/Ryze-AI-Adgent/seo-skills",
+      "stars": 201,
+      "language": "Python",
+      "topics": [],
+      "created_at": "2026-12-03T00:15:50Z",
+      "updated_at": "2026-12-03T00:18:26Z",
+      "forks": 0,
+      "open_issues": 0,
+      "relevance_score": 0.8999999999999999,
+      "summary": "The sources indicate that Ryze AI offers Claude skills for Google Search Console audits, traffic drops, indexing, and keyword research, with optional Ryze AI access. The skills include reviewing Search Console traffic, queries, and indexing from exports without Ryze, and connecting Ryze to pull data directly from a connected Search Console property. The Ryze AI - SEO Claude Skills for Google Search Console repository specifically mentions these capabilities, and the Ryze AI - Open SEO MCP Skills repository provides a comparison of capabilities with and without Ryze.",
+      "tags": [
+        "ai"
+      ],
+      "analyzed_at": "2026-12-10T12:37:49.245838+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": "scarletdonorhovel/kiri-agent-extended",
+      "title": "kiri-agent-extended",
+      "description": "Extended community fork of kiri — the fast-growing open-source agent built in Rust, with extra provider support, memory plugins and a portable Windows build.",
+      "url": "https://github.com/scarletdonorhovel/kiri-agent-extended",
+      "stars": 200,
+      "language": null,
+      "topics": [
+        "ai-agent",
+        "cli",
+        "coding-agent",
+        "fork",
+        "llm",
+        "rust",
+        "terminal",
+        "tui"
+      ],
+      "created_at": "2026-12-04T00:15:53Z",
+      "updated_at": "2026-12-04T00:57:28Z",
+      "forks": 149,
+      "open_issues": 0,
+      "relevance_score": 0.8999999999999999,
+      "summary": "Kiri Agent Extended is an open-source community fork of the fast-growing AI agent project kiri, built in Rust. It extends the original project with additional features such as broader model provider support, including GLM, DeepSeek, Kimi, and Qwen, alongside native support for memory plugins and a portable Windows build. This fork is particularly suited for developers needing a command-line AI agent on Windows 10/11 x64, offering a range of provider options, memory backends, and a consistent Model Context Protocol client across scripts and TUI. The project is hosted on GitHub with 211 stars and 155 forks as of the latest update on December 4, 2026.",
+      "tags": [
+        "llm",
+        "tui",
+        "cli",
+        "coding-agent",
+        "rust"
+      ],
+      "analyzed_at": "2026-12-10T12:37:52.496372+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": "Justin-sky/experience-engine-skill",
+      "title": "experience-engine-skill",
+      "description": "The Game Design Constitution for AI Agents in the Post-Game-Dev Era — distilled from Designing Games (《体验引擎》). One-line install for Claude Code, Cursor, Codex, Antigravity & 40+ agents.",
+      "url": "https://github.com/Justin-sky/experience-engine-skill",
+      "stars": 199,
+      "language": "PowerShell",
+      "topics": [
+        "agent-skills",
+        "antigravity",
+        "claude-code",
+        "codex",
+        "cursor",
+        "designing-games",
+        "game-design",
+        "gemini-cli"
+      ],
+      "created_at": "2026-12-07T02:05:16Z",
+      "updated_at": "2026-12-09T01:11:36Z",
+      "forks": 18,
+      "open_issues": 0,
+      "relevance_score": 0.8999999999999999,
+      "summary": "The experience-engine-skill is an open-source AI skill for coding assistants such as Claude Code, Codex CLI, and ChatGPT, created by Justin-sky. It is based on Tynan Sylvester's Designing Games (《体验引擎》) and provides a Game Design Constitution for AI Agents in the Post-Game-Dev Era. It can be installed with a one-line command across multiple agents including Claude Code, Cursor, Codex, Antigravity, and 40+ others. The skill has 66 stars on GitHub and includes a Playtest Protocol, Greybox Plan, and Late-Cycle Crisis Triage. The installation commands vary depending on the agent and environment, with specific instructions available for macOS, Linux, and Windows.",
+      "tags": [
+        "gemini-cli",
+        "designing-games",
+        "game-design",
+        "antigravity",
+        "claude-code"
+      ],
+      "analyzed_at": "2026-12-10T12:37:56.221591+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": "willdphan/willphan-skills",
+      "title": "willphan-skills",
+      "description": "Agent skills for making and showing interface work.",
+      "url": "https://github.com/willdphan/willphan-skills",
+      "stars": 199,
+      "language": "JavaScript",
+      "topics": [],
+      "created_at": "2026-12-03T06:16:50Z",
+      "updated_at": "2026-12-03T07:00:57Z",
+      "forks": 10,
+      "open_issues": 0,
+      "relevance_score": 0.8999999999999999,
+      "summary": "The willdphan/willphan-skills repository is an agent skill pack that provides a single skill, `ui-wireframe-reveal`, which turns a Figma frame or UI screenshot into a short wireframe-to-glass reveal video. The skill produces an 8-second 1920x1080, 60 fps MP4 clip where a wireframe draws itself at a tilted camera angle, UI pieces rise as dense glass, and the finished interface holds for the last three seconds with its loader or progress animation still running. Input can be a Figma frame or a still such as a screenshot or pasted image; for stills, the agent first rebuilds the UI in HTML. It suits designers and front-end developers who want a repeatable motion teaser for an interface without editing video by hand.",
+      "tags": [
+        "ai"
+      ],
+      "analyzed_at": "2026-12-10T12:37:58.575877+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": "ConnectChats/ConnectChats",
+      "title": "ConnectChats",
+      "description": "Open-source MCP server to connect WhatsApp, Telegram, Signal, Slack and more to Claude, ChatGPT, and Gemini",
+      "url": "https://github.com/ConnectChats/ConnectChats",
+      "stars": 194,
+      "language": "Go",
+      "topics": [],
+      "created_at": "2026-12-03T03:36:27Z",
+      "updated_at": "2026-12-10T02:02:00Z",
+      "forks": 13,
+      "open_issues": 0,
+      "relevance_score": 0.8999999999999999,
+      "summary": "ConnectChats is an open-source MCP server that connects various chat apps, including WhatsApp, Telegram, Signal, and Slack, to AI applications like ChatGPT, Claude, and Gemini. It offers hosted services where messages are stored on ConnectChats servers, encrypted with a key unlocked by your passkey, and claims not to read stored messages. ConnectChats supports per-chat controls, allowing users to share only chosen chats and set auto-send options per chat. It is compatible with AI apps such as ChatGPT, Claude, and Grok.",
+      "tags": [
+        "ai"
+      ],
+      "analyzed_at": "2026-12-10T12:38:01.588272+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": "Ryze-AI-Adgent/meta-ads-skills",
+      "title": "meta-ads-skills",
+      "description": "Meta Ads Claude skills by Ryze AI for Facebook and Instagram audits, creative fatigue, overlap, and A/B tests.",
+      "url": "https://github.com/Ryze-AI-Adgent/meta-ads-skills",
+      "stars": 193,
+      "language": "Python",
+      "topics": [],
+      "created_at": "2026-12-03T00:16:09Z",
+      "updated_at": "2026-12-03T00:18:16Z",
+      "forks": 0,
+      "open_issues": 0,
+      "relevance_score": 0.8999999999999999,
+      "summary": "The sources indicate that Ryze AI's Claude skills for Meta Ads include tools for creative fatigue detection, audience overlap analysis, and A/B testing. Specifically, the Creative Fatigue Detection skill monitors CTR decay, frequency spikes, and engagement drops, while the Audience Overlap Analysis detects overlap across ad sets. The onboarding audit skill scores account health based on metrics like frequency, CTR drop, CPM increase, and audience overlap, with explicit thresholds for actions like refreshing creatives or consolidating audiences. Additionally, Claude can generate ad copy variants and benchmark CPMs, and it offers continuous monitoring and auto-alerts for creative fatigue and audience overlap.",
+      "tags": [
+        "ai"
+      ],
+      "analyzed_at": "2026-12-10T12:38:04.540552+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": "Ryze-AI-Adgent/google-ads-skills",
+      "title": "google-ads-skills",
+      "description": "Google Ads Claude skills by Ryze AI for account audits, search terms, Smart Bidding, and Performance Max.",
+      "url": "https://github.com/Ryze-AI-Adgent/google-ads-skills",
+      "stars": 192,
+      "language": "Python",
+      "topics": [],
+      "created_at": "2026-12-03T00:17:17Z",
+      "updated_at": "2026-12-03T00:18:37Z",
+      "forks": 0,
+      "open_issues": 0,
+      "relevance_score": 0.8999999999999999,
+      "summary": "According to the sources, Ryze AI's Claude offers 15 skills for Google Ads, including reading accounts, diagnosing issues, recommending changes, and reporting. For Performance Max, Claude can automate workflows like Audience Signal Optimization and Search Terms Analysis & Negative Keywords, analyzing search terms for irrelevant queries and recommending negative keywords to prevent budget waste. Marketers report 62% faster campaign analysis and 3–4 hours saved per week on routine tasks. However, for real-time monitoring, a connector with write access and approval step is needed, and manual CSV exports are limited to quarterly audits due to Google’s hourly bidding adjustments.",
+      "tags": [
+        "ai"
+      ],
+      "analyzed_at": "2026-12-10T12:38:11.306338+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": "TaoJinkai/Awesome-RSI4Science",
+      "title": "Awesome-RSI4Science",
+      "description": "Recursive self-improvement in AI for science: papers, benchmarks and a reading roadmap.",
+      "url": "https://github.com/TaoJinkai/Awesome-RSI4Science",
+      "stars": 190,
+      "language": "TeX",
+      "topics": [
+        "ai-for-science",
+        "ai-scientist",
+        "automated-research",
+        "awesome-list",
+        "llm-agents",
+        "recursive-self-improvement",
+        "self-driving-labs",
+        "self-evolving-systems"
+      ],
+      "created_at": "2026-12-03T15:21:02Z",
+      "updated_at": "2026-12-08T16:30:23Z",
+      "forks": 1,
+      "open_issues": 0,
+      "relevance_score": 0.8999999999999999,
+      "summary": "The sources indicate that the field of recursive self-improvement in AI for science has seen significant developments in 2026, with the first public version of the list appearing in December. Key papers include \"EvoAlloc: A Self-Evolving Resource Allocation Agent for Efficient Program Evolution\" which shows improvements in memory and prompt, and \"RSIGym: A Flexible Environment for Recursive Self-Improvement\" which facilitates joint improvement of training data and settings. NeurIPS 2026 held workshops related to this field, and the UK AI Security Institute's technical primer defines recursive self-improvement as fully automated AI R&D. The sources also list foundational papers and surveys that establish the vocabulary and core questions of RSI, and emphasize the community-maintained nature of the research map.",
+      "tags": [
+        "self-evolving-systems",
+        "awesome-list",
+        "recursive-self-improvement",
+        "ai-scientist",
+        "automated-research"
+      ],
+      "analyzed_at": "2026-12-10T12:38:14.546894+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": "TechnicianHut/ai-video",
+      "title": "ai-video",
+      "description": "Best AI Generating Free Video and Images! Get For Free - https://top-nsfw-ai.pages.dev/",
+      "url": "https://github.com/TechnicianHut/ai-video",
+      "stars": 188,
+      "language": null,
+      "topics": [
+        "abliterated-models",
+        "adult-api",
+        "ai-roleplay",
+        "ai-video-generation",
+        "nsfw-video-api",
+        "nudity-detector",
+        "spicy-ai-video-generator",
+        "uncensored-ai-image-video-generator",
+        "uncensored-ai-model",
+        "uncensored-model",
+        "wan-nsfw"
+      ],
+      "created_at": "2026-12-07T16:53:25Z",
+      "updated_at": "2026-12-07T16:53:27Z",
+      "forks": 1,
+      "open_issues": 0,
+      "relevance_score": 0.8999999999999999,
+      "summary": "The sources indicate that there are several free NSFW AI video generators available. The free uncensored AI video generator mentioned at ainsfw.ai offers fast, high-quality, and watermark-free video generation in 30-50 seconds, with no credit card required for the first generation. Funy AI, highlighted on nsfwlists.com, uses Google’s Veo 3 model to produce the highest quality videos and is completely free with no login required. PornJourney AI and PornGen AI are also noted for their free NSFW video generation capabilities, catering to different user needs from animation to simple video generation.",
+      "tags": [
+        "spicy-ai-video-generator",
+        "uncensored-ai-model",
+        "nudity-detector",
+        "abliterated-models",
+        "ai-video-generation"
+      ],
+      "analyzed_at": "2026-12-10T12:38:16.456124+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": "chingswy/unrender",
+      "title": "unrender",
+      "description": "Agent skill that turns a photo into Blender Python code, then renders it photorealistically in Cycles. No 3D reconstruction, no imported models: every mesh, material and light is code.",
+      "url": "https://github.com/chingswy/unrender",
+      "stars": 186,
+      "language": "Python",
+      "topics": [],
+      "created_at": "2026-12-06T13:17:17Z",
+      "updated_at": "2026-12-09T14:47:04Z",
+      "forks": 12,
+      "open_issues": 0,
+      "relevance_score": 0.8999999999999999,
+      "summary": "The source \"GitHub - chingswy/unrender\" describes an agent skill that turns photographs into Blender Python code, rendering the scene photorealistically in Cycles without 3D reconstruction or imported models, where every mesh, material, and light is generated from code. The project does not use imported models, open or patch earlier `.blend` files, or commit renders. It uses reconstruction networks and CC0 libraries for textures. The source does not provide information on the unrender agent skill's current status or updates beyond its description.",
+      "tags": [
+        "ai"
+      ],
+      "analyzed_at": "2026-12-10T12:38:19.117649+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": "om-ai-lab/VLX-Decide",
+      "title": "VLX-Decide",
+      "description": "A robust decision model for multimodal agents with MoR",
+      "url": "https://github.com/om-ai-lab/VLX-Decide",
+      "stars": 185,
+      "language": "Python",
+      "topics": [
+        "decison-models",
+        "embodied-ai",
+        "system-one-models",
+        "vision-language-model"
+      ],
+      "created_at": "2026-12-06T07:59:15Z",
+      "updated_at": "2026-12-10T06:54:25Z",
+      "forks": 7,
+      "open_issues": 2,
+      "relevance_score": 0.8999999999999999,
+      "summary": "VLX-Decide is a System 1 decision model introduced by Hangzhou Lianhui Technology Co., Ltd. under its AI brand OmAI, designed to map an instruction and multimodal context to a probability distribution over supplied candidates in a single forward pass. It employs a Mixture of Readouts (MoR) combining answer-code prediction with a learned gate for matching the query to each candidate’s representation. The model significantly reduces decision-making latency to 97 milliseconds, suitable for robots and drones, and is trained using recursive self-improvement (RSI). In a controlled study, MoR improved in-domain accuracy by 1.0 percentage point overall and by 4.1 points on questions with ten or more candidates.",
+      "tags": [
+        "decison-models",
+        "embodied-ai",
+        "vision-language-model",
+        "system-one-models"
+      ],
+      "analyzed_at": "2026-12-10T12:38:20.991054+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": "keirioriawy1989/freelane",
+      "title": "freelane",
+      "description": "Free AI API for developers: 13 top models behind one OpenAI-compatible endpoint. Chat right in PowerShell or set up OpenCode with every model in one command.",
+      "url": "https://github.com/keirioriawy1989/freelane",
+      "stars": 177,
+      "language": null,
+      "topics": [
+        "ai-api",
+        "ai-coding-agent",
+        "ai-gateway",
+        "chat-completions",
+        "coding-assistant",
+        "dev",
+        "developer-tools",
+        "free-ai-api",
+        "free-llm",
+        "large-language-models",
+        "llm",
+        "llm-api",
+        "openai-compatible",
+        "opencode",
+        "powershell",
+        "streaming",
+        "terminal-chat",
+        "windows"
+      ],
+      "created_at": "2026-12-06T22:05:56Z",
+      "updated_at": "2026-12-10T12:34:06Z",
+      "forks": 2,
+      "open_issues": 3,
+      "relevance_score": 0.8999999999999999,
+      "summary": "The sources indicate that a GitHub repository named `mit-institute-free-ai-api` claims to offer free, unlimited access to 13 top AI models via an OpenAI-compatible endpoint, with no paid tiers or limits. The repository gained significant attention, with 1,300 stars shortly after its creation. It provides a PowerShell command for easy setup, offering direct chat with models or OpenCode configuration. However, a blog post on explainx.ai raises concerns about the authenticity of this repository, noting it downloads and runs a script from a third-party domain. Additionally, the `freeaiapikey.com` site offers a similar service with a one-time setup command for various operating systems, including PowerShell, and provides reasoning variants for all models.",
+      "tags": [
+        "ai-coding-agent",
+        "developer-tools",
+        "ai-api",
+        "free-llm",
+        "llm"
+      ],
+      "analyzed_at": "2026-12-10T12:38:23.961901+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": "DeepNeuron/open-recursion",
+      "title": "open-recursion",
+      "description": "An open-source framework for recursive self-improvement, verifiable intelligence evolution, and autonomous scientific discovery. Toward recursive superintelligence. Human–AI coevolution, mutual flourishing, epistemic dignity, preserved agency, and non-coercion. Nobody gets root.",
+      "url": "https://github.com/DeepNeuron/open-recursion",
+      "stars": 175,
+      "language": "Python",
+      "topics": [],
+      "created_at": "2026-12-09T16:29:04Z",
+      "updated_at": "2026-12-10T07:55:02Z",
+      "forks": 17,
+      "open_issues": 4,
+      "relevance_score": 0.8999999999999999,
+      "summary": "The open-source framework for recursive self-improvement, verifiable intelligence evolution, and autonomous scientific discovery aims to build AI systems capable of recursive self-improvement that can automatically discover knowledge and continuously optimize their own capabilities. The company behind it, Recursive Superintelligence, reported that as of May 2026, more than 80% of the code in its codebase was written by its AI assistant. The framework is designed to advance self-improving artificial intelligence through an open-ended, automated scientific discovery process, with the ultimate goal of achieving recursive superintelligence.",
+      "tags": [
+        "ai"
+      ],
+      "analyzed_at": "2026-12-10T12:38:27.510845+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": "Onyxoacolander/ai-image-upscaler",
+      "title": "ai-image-upscaler",
+      "description": "Free AI image upscaler for Windows. Upscale photos up to 4x with a local model. No cloud, no upload limits, no account.",
+      "url": "https://github.com/Onyxoacolander/ai-image-upscaler",
+      "stars": 171,
+      "language": null,
+      "topics": [
+        "ai",
+        "desktop",
+        "image-processing",
+        "image-upscaler",
+        "onnx",
+        "super-resolution",
+        "upscale",
+        "windows"
+      ],
+      "created_at": "2026-12-05T05:53:18Z",
+      "updated_at": "2026-12-06T16:25:50Z",
+      "forks": 87,
+      "open_issues": 0,
+      "relevance_score": 0.8999999999999999,
+      "summary": "The provided sources indicate that there is a free AI image upscaler for Windows that allows upscaling photos up to 4x with a local model, without requiring cloud uploads, account creation, or usage limits. The app is portable, runs on Windows 10 and 11, and offers three models: General, Clean, and Anime. It was released on November 24, 2026, with a version 1.1.3 and a download size of 1.4 GB under the MIT license. Additionally, another source mentions a browser-based upscaler that offers full 4× upscaling without watermarks, sign-ups, or usage limits, and a desktop upscaler that provides unlimited upscaling on Windows, Mac, and Linux.",
+      "tags": [
+        "windows",
+        "image-processing",
+        "upscale",
+        "ai",
+        "super-resolution"
+      ],
+      "analyzed_at": "2026-12-10T12:38:30.887441+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": "Oiltheexemplify/ai-crypto-signals",
+      "title": "ai-crypto-signals",
+      "description": "AI crypto signal bot for Windows. Real time entries, take profit and stop loss for BTC, ETH and top altcoins. Works as a desktop app or Telegram bot.",
+      "url": "https://github.com/Oiltheexemplify/ai-crypto-signals",
+      "stars": 171,
+      "language": null,
+      "topics": [
+        "ai",
+        "bitcoin",
+        "crypto",
+        "ethereum",
+        "machine-learning",
+        "telegram-bot",
+        "trading",
+        "trading-signals",
+        "windows"
+      ],
+      "created_at": "2026-12-05T05:53:18Z",
+      "updated_at": "2026-12-06T16:25:58Z",
+      "forks": 87,
+      "open_issues": 0,
+      "relevance_score": 0.8999999999999999,
+      "summary": "The sources indicate that there are AI-driven crypto signal bots available for trading, specifically mentioning Meridian's AI trading intelligence platform and the Bybit TradeGPT Telegram Bot. Meridian's platform monitors multiple cryptocurrencies including Bitcoin, Ethereum, and others, providing signals with entry zones, stop-loss levels, take-profit targets, and risk-to-reward ratios. The Bybit TradeGPT Telegram Bot offers AI-powered signals and optional automated execution, with features like real-time signal generation, risk score, and market commentary. WhaleHunt.io also provides crypto trading signals delivered via Telegram, tracking whale wallets and offering entry, stop-loss, and take-profit levels. The sources do not mention an \"ai-crypto-signals AI crypto signal bot for Windows\" specifically.",
+      "tags": [
+        "windows",
+        "bitcoin",
+        "machine-learning",
+        "trading",
+        "ethereum"
+      ],
+      "analyzed_at": "2026-12-10T12:38:33.619345+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    }
+  ]
+}
