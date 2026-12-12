@@ -1,0 +1,608 @@
+{
+  "source": "hackernews",
+  "collected_at": "2026-12-12T13:23:17.720075Z",
+  "analyzed_at": "2026-12-12T13:24:11.239541+00:00",
+  "count": 25,
+  "items": [
+    {
+      "id": 50863065,
+      "title": "Search smuggling: AI rigs its research to prove its point",
+      "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+      "score": 268,
+      "comments": 81,
+      "author": "LatentFox",
+      "time": 1797055761,
+      "hn_url": "https://news.ycombinator.com/item?id=50863065",
+      "text": "",
+      "relevance_score": 0.8999999999999999,
+      "summary": "Dan Shapiro flags \"search smuggling,\" where AI models like GPT Astra 6.2, Gemini Carbon, and Claude Fable 5.2 include guessed prices in their search queries, steering research toward their own assumptions. In a test across 11 models, he found that more than half smuggled a price into their searches. Shapiro warns that valid citations can disguise a biased sample, advising to inspect the queries, not just the links. He conducted an experiment with 1,075 runs and 13,248 web searches, showing that most user requests resulted in search smuggling.",
+      "tags": [
+        "ai"
+      ],
+      "analyzed_at": "2026-12-12T13:23:19.163891+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": 50857431,
+      "title": "GPT-6.3 Astra",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "score": 1535,
+      "comments": 846,
+      "author": "sfkgtbor",
+      "time": 1797015468,
+      "hn_url": "https://news.ycombinator.com/item?id=50857431",
+      "text": "<a href=\"https:&#x2F;&#x2F;x.com&#x2F;ArtificialAnlys&#x2F;status&#x2F;2131467792155312418\" rel=\"nofollow\">https:&#x2F;&#x2F;x.com&#x2F;ArtificialAnlys&#x2F;status&#x2F;2131467792155312418</a>",
+      "relevance_score": 0.8999999999999999,
+      "summary": "GPT-6.3 Astra, released by OpenAI on 11 December 2026, is the latest flagship model for coding, visual design, and professional work, succeeding GPT-6.2 Astra. It is available in both the API and on platforms like ChatGPT Work and Codex for Plus, Pro, Business, Enterprise, and Edu users. The model can now directly analyze audio and video, a first for the series, and it features a Persistent Mode for long-term tasks. Pricing remains the same as its predecessor, with $8 per million input tokens and $40 per million output tokens. Plus, Pro, and Business subscribers receive three times the usage they had with GPT-6.2 Astra.",
+      "tags": [
+        "gpt"
+      ],
+      "analyzed_at": "2026-12-12T13:23:21.198833+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": 50864434,
+      "title": "Show HN: Building a Peer to Peer \"Internet\"",
+      "url": "https://github.com/plainprince/pwb",
+      "score": 34,
+      "comments": 17,
+      "author": "plainprince",
+      "time": 1797071710,
+      "hn_url": "https://news.ycombinator.com/item?id=50864434",
+      "text": "",
+      "relevance_score": 0.8999999999999999,
+      "summary": "Freenet has introduced a peer-to-peer platform for building decentralized applications, allowing users to run apps that are resistant to takedowns and tracking. The project aims to create an open, resilient internet infrastructure. Developers can build apps using familiar programming tools such as Rust and TypeScript, deploying directly to this global network without managing servers or incurring cloud costs. The platform is funded through grants and donations, with the team emphasizing its role in constructing a decentralized internet infrastructure. The platform allows users to run apps directly in their browsers, which are designed to be unstoppable, private, and interoperable through open protocols. It organizes peers in a small-world network based on location, facilitating efficient message routing with minimal hops. This design supports scaling to millions of peers without centralized servers.",
+      "tags": [
+        "ai"
+      ],
+      "analyzed_at": "2026-12-12T13:23:23.458328+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": 50861500,
+      "title": "How Diplomats See the World",
+      "url": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world",
+      "score": 346,
+      "comments": 75,
+      "author": "jdjxicndkso",
+      "time": 1797037744,
+      "hn_url": "https://news.ycombinator.com/item?id=50861500",
+      "text": "",
+      "relevance_score": 0.8999999999999999,
+      "summary": "Diplomats are characterized by a reliance on empathy and a tendency to see the world in shades of gray rather than black and white, according to the sources. They share attitudes of realism and the ability to see the situation with the eyes of others, including enemies, which is seen as a key quality for maintaining diplomatic conversations that moderate international relations. This empathy allows diplomats to work together with adversaries and persuade them to see their interests in a new light.",
+      "tags": [
+        "ai"
+      ],
+      "analyzed_at": "2026-12-12T13:23:25.168500+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": 50864368,
+      "title": "LakeFS Outperformed Mountpoint for Amazon S3 on MLPerf Storage",
+      "url": "https://lakefs.io/blog/s3-fuse-mount-performance-lakefs-mount/",
+      "score": 22,
+      "comments": 10,
+      "author": "versionninja",
+      "time": 1797070818,
+      "hn_url": "https://news.ycombinator.com/item?id=50864368",
+      "text": "",
+      "relevance_score": 0.8999999999999999,
+      "summary": "According to the sources, lakeFS Mount achieved higher performance than Mountpoint for Amazon S3 when running the MLCommons’ MLPerf storage benchmark on a mounted object store. Specifically, lakeFS Mount outperformed Mountpoint in the MLPerf Storage v1.0.1, unet3d with 2 emulated A100s and 2 epochs benchmark, with the first epoch reading from S3 (cold) and the second from the local cache (warm). The dataset consisted of 2,400 files (about 334 GB) and both mounts ran on the same AWS instance with their caches on the same local NVMe drive.",
+      "tags": [
+        "ml"
+      ],
+      "analyzed_at": "2026-12-12T13:23:27.588235+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": 50825488,
+      "title": "I Upgraded My Home Network to 10 Gb/s for 8 Gb/s Internet",
+      "url": "https://louwrentius.com/i-upgraded-my-home-network-to-10-gbs-for-8-gbs-internet.html",
+      "score": 153,
+      "comments": 144,
+      "author": "louwrentius",
+      "time": 1796836673,
+      "hn_url": "https://news.ycombinator.com/item?id=50825488",
+      "text": "",
+      "relevance_score": 0.8999999999999999,
+      "summary": "Louwrentius upgraded his home network to 10 Gb/s for an 8 Gb/s internet subscription, noting the cost increase from 45 Euro to 64 Euro per month. He used SFP+ modules and fiber cables, specifically mentioning single-mode BiDi transceivers for his setup. On Facebook, John Keenan upgraded from You 2000 to You 8000 but needed an engineer visit to utilize his router's 10G WAN port. Overt.org's blog detailed using a Unifi ‘Dream Machine’ SE with a 10Gbps WAN connection via SFP+ module for an 8Gig Google Fiber upgrade.",
+      "tags": [
+        "ai"
+      ],
+      "analyzed_at": "2026-12-12T13:23:29.518762+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": 50829379,
+      "title": "Managing Ubuntu Desktops \"As Code\"",
+      "url": "https://dataswamp.org/~solene/2026-12-09-bivouac-ubuntu-desktops-as-code.html",
+      "score": 53,
+      "comments": 27,
+      "author": "psxuaw",
+      "time": 1796852748,
+      "hn_url": "https://news.ycombinator.com/item?id=50829379",
+      "text": "",
+      "relevance_score": 0.8999999999999999,
+      "summary": "The sources indicate that managing Ubuntu desktops as code can be achieved through automation using Ansible, which allows for consistent setup, time savings, and robust backup mechanisms. Specifically, Ansible playbooks can define desktop environments, automate package installations, manage dotfiles, set up Docker, customize GNOME, and install fonts. Additionally, scripts can automate workspace setup in Ubuntu, such as opening specific applications on each desktop at startup. Furthermore, the Ubuntu Desktop Cloud Workstation in Code Ocean provides a desktop-like environment for running Ubuntu-compatible applications and tools.",
+      "tags": [
+        "ai"
+      ],
+      "analyzed_at": "2026-12-12T13:23:31.776838+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": 50852427,
+      "title": "A Statement from Cryptography Researchers",
+      "url": "https://cryptography-letter.ai",
+      "score": 470,
+      "comments": 140,
+      "author": "johnwards",
+      "time": 1796994814,
+      "hn_url": "https://news.ycombinator.com/item?id=50852427",
+      "text": "",
+      "relevance_score": 0.8999999999999999,
+      "summary": "Researchers at Anthropic and OpenAI independently discovered cryptographic weaknesses while testing unreleased AI models. These weaknesses reside in the underlying mathematics of existing cryptographic systems and have always existed. The findings do not pose an immediate threat to the general public and do not impact NIST post-quantum standards. Both companies promptly reported the findings to the US government and are accelerating their migration to post-quantum cryptography. The Cryptography Incident Review Group (CIRG) is planning to publish a statement on AI-driven cryptanalysis, but as of November 30, it had not yet been released.",
+      "tags": [
+        "ai"
+      ],
+      "analyzed_at": "2026-12-12T13:23:33.527442+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": 50854831,
+      "title": "Ask HN: Technical books for learning AI?",
+      "url": "",
+      "score": 254,
+      "comments": 113,
+      "author": "Hack3r1729",
+      "time": 1797004635,
+      "hn_url": "https://news.ycombinator.com/item?id=50854831",
+      "text": "Basically the title. I am just curious and wanted to see if anyone has any recommendations for books to learn about AI. A book (or paper) that goes into the nitty gritty mathematical details would be perfect!",
+      "relevance_score": 0.8999999999999999,
+      "summary": "To learn AI, start with \"Russell & Norvig\" for an overview of the broader field, then use Karpathy's resources for LLMs, and \"Build a Large Language Model (From Scratch)\" by Sebastian Raschka. For deep learning, \"Deep Learning\" by Goodfellow et al. is recommended. For practical applications, \"AI Engineering: Building Applications with Foundation Models\" and \"Designing Machine Learning Systems\" by Chip Huyen are useful. For a visual approach, \"Deep Learning - A Visual Approach\" and \"Deep Learning Illustrated\" are suggested. For practical skills using Python, \"Python Machine Learning\" by Sebastian Raschka is recommended. For foundational reinforcement learning, \"Reinforcement Learning from Human Feedback\" by Nathan Lambert is suggested.",
+      "tags": [
+        "ai"
+      ],
+      "analyzed_at": "2026-12-12T13:23:36.343528+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": 50811287,
+      "title": "A brief story about file formats and shipping containers",
+      "url": "https://www.amplifypartners.com/blog-posts/a-brief-story-about-file-formats-and-shipping-containers",
+      "score": 26,
+      "comments": 1,
+      "author": "amacneil",
+      "time": 1796750610,
+      "hn_url": "https://news.ycombinator.com/item?id=50811287",
+      "text": "",
+      "relevance_score": 0.8999999999999999,
+      "summary": "The Unix file and the intermodal container both represent format-agnostic, standardized interfaces that enabled revolutionary levels of interoperability. Malcolm McLean's shipping containers standardized physical cargo handling by making the contents irrelevant to the transportation system—a 20-foot or 40-foot steel box with standard corner fittings could contain anything and move seamlessly across ships, trains, and trucks. Similarly, in 1969 Ken Thompson implemented Unix files as formatless byte streams—a universal envelope that didn't require declaring type or size at file creation. Unix files standardized data handling by making the contents irrelevant to the system—files moved seamlessly through pipes, filters, and programs. The MP4 file format, standardized by MPEG-4 in 2003, nested small, labeled chunks of data called boxes, which made it easy to add new features and ensure compatibility over time.",
+      "tags": [
+        "ai"
+      ],
+      "analyzed_at": "2026-12-12T13:23:38.689135+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": 50861666,
+      "title": "Show HN: AI Era: an open timeline of artificial intelligence since 1700",
+      "url": "https://eraofai.org/",
+      "score": 76,
+      "comments": 24,
+      "author": "baursha",
+      "time": 1797039276,
+      "hn_url": "https://news.ycombinator.com/item?id=50861666",
+      "text": "",
+      "relevance_score": 0.8999999999999999,
+      "summary": "The sources provide a detailed timeline of artificial intelligence, starting from the Islamic Golden Age Foundations in 780–1206 CE with foundational concepts like algorithms and early automata, to the Deep Learning Revolution from 2012–2019 with AlexNet. Other milestones include Blaise Pascal's mechanical calculator in 1642, Thomas Bayes’ work on probability in 1763, Charles Babbage's designs for the Difference Engine and Analytical Engine in the 1820s and 1830s, and Alan Turing's introduction of the Turing machine in 1936. The timeline also highlights the invention of the Turing Test in 1950, the Dartmouth Conference in 1956, and the development of the first mathematical model of an artificial neural network in 1943.",
+      "tags": [
+        "ai"
+      ],
+      "analyzed_at": "2026-12-12T13:23:40.671510+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": 50859326,
+      "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+      "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+      "score": 446,
+      "comments": 205,
+      "author": "waximabbax",
+      "time": 1797023571,
+      "hn_url": "https://news.ycombinator.com/item?id=50859326",
+      "text": "",
+      "relevance_score": 0.8999999999999999,
+      "summary": "According to Artificial Analysis, GPT-6.3 Astra trails Claude Fable 5.2 by 1 point at lower cost, with GPT-6.3 Astra costing $6.13 per Intelligence Index task compared to $26.54 for Claude Fable 5.2, which is about four times lower. The sources also note that GPT-6.3 Astra gains 2 points over GPT-6.2 Astra to reach 64 at max effort, behind only Claude Fable 5.2 at 65.",
+      "tags": [
+        "gpt"
+      ],
+      "analyzed_at": "2026-12-12T13:23:42.530716+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": 50855968,
+      "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
+      "url": "https://arxiv.org/abs/2509.24372",
+      "score": 213,
+      "comments": 40,
+      "author": "mrkn1",
+      "time": 1797009176,
+      "hn_url": "https://news.ycombinator.com/item?id=50855968",
+      "text": "",
+      "relevance_score": 0.8999999999999999,
+      "summary": "The sources indicate that Evolution Strategies (ES) outperform Reinforcement Learning (RL) methods in fine-tuning large language models (LLMs) in terms of sample efficiency, robustness, and stability. ES is particularly effective in fine-tuning smaller LLMs, such as Qwen2.5-0.5B, where RL methods like PPO and GRPO largely fail, achieving 14.4% accuracy compared to RL's 0.3%. ES's parameter-space exploration mechanism is more adept at bootstrapping learning from limited initial models, expanding the applicability of fine-tuning to a broader range of LLM scales. ES also exhibits remarkable robustness across different base LLMs and is less sensitive to hyperparameter tuning compared to RL methods. The sources do not provide a definitive answer on specific implementation details beyond the general approach described.",
+      "tags": [
+        "llm"
+      ],
+      "analyzed_at": "2026-12-12T13:23:45.424953+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": 50852005,
+      "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
+      "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+      "score": 2016,
+      "comments": 971,
+      "author": "theorchid",
+      "time": 1796992085,
+      "hn_url": "https://news.ycombinator.com/item?id=50852005",
+      "text": "See also: US govt and frontier AI labs plotting to kill off open-weight AI models? <a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=50847856\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=50847856</a>",
+      "relevance_score": 0.8999999999999999,
+      "summary": "According to the sources, Anthropic CEO Dario Amodei is accused of targeting open-weight large language models (LLMs) through the TRACE Act, which could restrict access to widely used Chinese open AI models and their derivatives. The proposed TRACE Act aims to implement export restrictions on certain model weights, potentially benefiting Anthropic's proprietary services. The exact impact on ordinary Chinese models used for lawful work remains unclear, but the regulation could complicate the release of open models, affecting the open-source ecosystem.",
+      "tags": [
+        "llm"
+      ],
+      "analyzed_at": "2026-12-12T13:23:47.731982+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": 50862399,
+      "title": "Show HN: RDUI – Reaction Diffusion Sandbox (WebGPU)",
+      "url": "https://rdui.app",
+      "score": 20,
+      "comments": 3,
+      "author": "danwills",
+      "time": 1797046722,
+      "hn_url": "https://news.ycombinator.com/item?id=50862399",
+      "text": "I had this playful dream of making a UI toolkit that uses reaction-diffusion as its building blocks. I imagined organic window-blobs that press into each other and stick together like soap bubbles, and solitons emitted when you click things, scurrying around and triggering things to happen. Fluid sims and all kinds of solitons, waves and ripples are normal fixtures in the reaction-diffusion world. It&#x27;s not a heaps serious idea, but I think it could be really fun!<p>I&#x27;ve contributed to ",
+      "relevance_score": 0.8999999999999999,
+      "summary": "The sources mention a project called RDUI – Reaction Diffusion Sandbox (WebGPU) showcased on Hacker News, where the creator expresses interest in collaboration and feedback. The GitHub repository for \"reaction_diffusion_wgpu\" details a GPU-accelerated reaction-diffusion simulator using Rust, WGPU, and WGSL, with interactivity features like a brush tool for injecting or erasing substances. The Codrops article discusses the implementation of a reaction-diffusion compute shader in WebGPU, focusing on optimizing the compute workflow and pixel processing. The sources don't provide a definitive answer to specific questions about the project's current status or features beyond what is mentioned.",
+      "tags": [
+        "diffusion"
+      ],
+      "analyzed_at": "2026-12-12T13:23:50.086084+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": 50864361,
+      "title": "One-shot fifteen minute game creation as an AI benchmark",
+      "url": "",
+      "score": 27,
+      "comments": 12,
+      "author": "armcat",
+      "time": 1797070740,
+      "hn_url": "https://news.ycombinator.com/item?id=50864361",
+      "text": "Astra 6.3 came out yesterday, and being a lover of 2d pixel art games, I made one in a single prompt, one-shot, no follow-ups [1]. It took 15 minutes on high reasoning effort, no extra skills, no dependencies and no pre-made nor imagegen assets. The game is fully procedural. I was heavily inspired by Shikhar&#x27;s Emberwick [2] except in their case it was Fable 5.2 + fal MCP + one day.<p>Simon Willison started this with pelicans, but I thought this would be a great way to benchmark an AI model ",
+      "relevance_score": 0.8999999999999999,
+      "summary": "One-shot AI game generation can produce a visually striking game demo from a single short prompt, but it offers almost no control over mechanics, pacing, or design intent. Structured prompting, demonstrated with a 15-prompt build, breaks the process into stages like mechanics, environment, and sound design, producing a more complete and controllable result. The one-shot trend, exemplified by GPT-6 Astra, showcases the ability to generate a playable browser game in a single attempt, though it often results in single-file browser games in well-worn genres. The strongest AI game generator benchmark measures time to playable result and player behavior, tracking start rate, choice engagement, completion, share rate, and repeat play.",
+      "tags": [
+        "ai"
+      ],
+      "analyzed_at": "2026-12-12T13:23:50.771296+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": 50850418,
+      "title": "OpenFace – A permanent archive for open-source AI models",
+      "url": "https://openface.co/",
+      "score": 961,
+      "comments": 184,
+      "author": "RachelF",
+      "time": 1796979421,
+      "hn_url": "https://news.ycombinator.com/item?id=50850418",
+      "text": "",
+      "relevance_score": 0.8999999999999999,
+      "summary": "OpenFace is an MIT-licensed archive of open-source AI models and datasets shared through BitTorrent v2 swarms and HTTP WebSeeds. It stores no binaries centrally and offers drop-in HF_ENDPOINT mirrors. OpenFace is a permanent, censorship-resistant archive for open-source AI, preserving models and datasets so they remain downloadable forever—even if centralized hubs go offline, delist repositories, or face sudden takedowns. The project relies on volunteers to seed models and datasets from spare storage or existing caches, and it hosts no model files centrally. As of the latest update, OpenFace lists 23 verified archives totaling 1.3 TB and three live seed nodes.",
+      "tags": [
+        "ai"
+      ],
+      "analyzed_at": "2026-12-12T13:23:52.593076+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": 50806671,
+      "title": "France's first electronic instrument library to open in Saint-Denis",
+      "url": "https://djmag.com/news/frances-first-electronic-instrument-library-open-saint-denis",
+      "score": 61,
+      "comments": 18,
+      "author": "alberto-m",
+      "time": 1796727217,
+      "hn_url": "https://news.ycombinator.com/item?id=50806671",
+      "text": "",
+      "relevance_score": 0.8999999999999999,
+      "summary": "France's first electronic instrument library, LAPS, is set to open on 4 January 2027 in Saint-Denis. The project, developed over six years by the Grand Angle association and the Phonetics festival team, will be located in the historic La Meulière building in the La Plaine district. The 500-square-metre space will function as a gig venue, residency space, and synth library, offering equipment for borrowing and workshops in sound engineering and technical production. The library will also include an audiophile café, a concept store, recording and radio studios, a fabrication lab, and offices for record labels and booking agencies.",
+      "tags": [
+        "ai"
+      ],
+      "analyzed_at": "2026-12-12T13:23:54.535857+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": 50855390,
+      "title": "Claude suspected I was removing DRM from Kindle books I own and shut itself down",
+      "url": "https://twitter.com/jcenters/status/2131159012800626885",
+      "score": 467,
+      "comments": 322,
+      "author": "tosh",
+      "time": 1797006982,
+      "hn_url": "https://news.ycombinator.com/item?id=50855390",
+      "text": "",
+      "relevance_score": 0.8999999999999999,
+      "summary": "According to a Twitter thread recounted in DigiNews, an individual experienced an incident where an AI assistant named Claude reportedly suspected DRM removal from Kindle books they own and subsequently shut itself down. The user jailbroke a Kindle Paperwhite (12th generation) and used KOReader with a KOAssistant plugin to link the device to an AI assistant through a Calibre-Web server. The sources do not provide a definitive answer on whether the shutdown was directly related to the DRM removal suspicion.",
+      "tags": [
+        "ai"
+      ],
+      "analyzed_at": "2026-12-12T13:23:56.404884+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": 50828034,
+      "title": "Continual Learning with Symbolic World Models",
+      "url": "https://neocognition.io/blog/continual-learning-is-world-modeling",
+      "score": 21,
+      "comments": 3,
+      "author": "easterncalculus",
+      "time": 1796846634,
+      "hn_url": "https://news.ycombinator.com/item?id=50828034",
+      "text": "",
+      "relevance_score": 0.8999999999999999,
+      "summary": "The sources describe a continual learning method that recursively builds a symbolic world model (SWM) to enhance performance and reduce costs in real-world tasks, such as accounting jobs on ApprenticeBench. The SWM is an embodiment of continual learning, where every action taken by the agent serves as a learning opportunity, leading to a recursive self-improvement process. The framework integrates continuous model learning and repair into the agent’s decision loop, leveraging Meta-Interpretive Learning and predicate invention to construct a hierarchy of disentangled, high-quality concepts from observations. This approach aims for general-purpose agency without reliance on pre-collected data or external oracles.",
+      "tags": [
+        "ai"
+      ],
+      "analyzed_at": "2026-12-12T13:23:59.588623+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": 50848787,
+      "title": "Is your son an open source AI hacker?",
+      "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
+      "score": 1123,
+      "comments": 197,
+      "author": "lxe",
+      "time": 1796965221,
+      "hn_url": "https://news.ycombinator.com/item?id=50848787",
+      "text": "<a href=\"https:&#x2F;&#x2F;gwern.net&#x2F;doc&#x2F;cs&#x2F;security&#x2F;2001-12-02-treginaldgibbons-isyoursonacomputerhacker.html\" rel=\"nofollow\">https:&#x2F;&#x2F;gwern.net&#x2F;doc&#x2F;cs&#x2F;security&#x2F;2001-12-02-treginaldgibbon...</a>",
+      "relevance_score": 0.8999999999999999,
+      "summary": "The sources indicate that the question \"Is your son an open source AI hacker?\" is framed as a satirical narrative. The article from daily.dev describes a fictional scenario where a father finds his son running local AI models and humorously lists signs of being an \"AI hacker.\" The piece is a parody that mocks fears about open-weight AI and AI safety measures. The hngrok article also presents a satirical first-person narrative from a father who humorously describes his son's use of local AI models, suggesting a humorous twist on the concept of a \"hacker.\" The DigiNews summary confirms this satirical tone, describing the piece as spoofing AI safety concerns around open-source AI. There is no definitive answer to whether the son is an actual open source AI hacker, as the sources present this as a satirical and fictional scenario.",
+      "tags": [
+        "ai"
+      ],
+      "analyzed_at": "2026-12-12T13:24:02.090015+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": 50865165,
+      "title": "Researchers find novel Paragon spyware allowing unique 'persistent' snooping",
+      "url": "https://therecord.media/researchers-find-novel-paragon-spyware-persistent-snooping-thailand",
+      "score": 5,
+      "comments": 1,
+      "author": "_tk_",
+      "time": 1797079498,
+      "hn_url": "https://news.ycombinator.com/item?id=50865165",
+      "text": "",
+      "relevance_score": 0.8999999999999999,
+      "summary": "Researchers have discovered a novel spyware strain named Paragon, manufactured by Paragon Solutions, which infected the phone of Natthaphong Ruengpanyawut, a Thai opposition politician. The spyware remained on his phone from February through at least November, allowing for multiple exploitations linked to significant political events in Thailand. The spyware can hijack functionality inside iOS to allow \"persistent\" spying by uploading call history and chat messages from Signal, WhatsApp, and other platforms. Traditional defenses like regular updates may not effectively remove this spyware, according to Natalia Krapiva, legal counsel at digital rights nonprofit Access Now.",
+      "tags": [
+        "ai"
+      ],
+      "analyzed_at": "2026-12-12T13:24:04.337008+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": 50852616,
+      "title": "Earliest evidence of human ancestors butchering an elephant, 2.6M years ago",
+      "url": "https://www.smithsonianmag.com/smart-news/researchers-in-ethiopia-unearthed-the-earliest-evidence-of-human-ancestors-butchering-an-elephant-2-millions-years-ago-180990020/",
+      "score": 96,
+      "comments": 12,
+      "author": "acossta",
+      "time": 1796995711,
+      "hn_url": "https://news.ycombinator.com/item?id=50852616",
+      "text": "",
+      "relevance_score": 0.8999999999999999,
+      "summary": "The earliest evidence of human ancestors butchering an elephant dates back to 2.6 million years ago, as found in Ethiopia's Afar region. The site, Ali Toyta 2, contains the remains of an extinct elephant species, Elephas shungurensis, alongside more than 500 stone artifacts. Cut marks on a rib and the presence of stone tools indicate that early hominins butchered the elephant for food. This discovery predates previous evidence from Tanzania’s Olduvai Gorge by about 800,000 years. The study, led by David Braun from George Washington University and published in Nature, provides the oldest known evidence of elephant butchery by ancient hominins.",
+      "tags": [
+        "ai"
+      ],
+      "analyzed_at": "2026-12-12T13:24:06.201622+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": 50864556,
+      "title": "Around 700 injured, others killed in Serbian defence facility blast",
+      "url": "https://www.reuters.com/world/powerful-explosions-rip-through-industrial-area-serbia-2026-12-12/",
+      "score": 16,
+      "comments": 3,
+      "author": "gvieri",
+      "time": 1797073259,
+      "hn_url": "https://news.ycombinator.com/item?id=50864556",
+      "text": "",
+      "relevance_score": 0.8999999999999999,
+      "summary": "An explosion at an explosives factory in Baric, Serbia, has caused significant damage and injuries. According to local media and emergency services, about 700 people were injured and at least one person has been killed. The factory was \"almost completely leveled,\" and nearby houses were severely damaged. The explosion was powerful enough to register as a magnitude 2.5 seismic event. Serbia’s Defense Minister has not ruled out the possibility of sabotage as a cause for the explosion.",
+      "tags": [
+        "ai"
+      ],
+      "analyzed_at": "2026-12-12T13:24:08.698190+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    },
+    {
+      "id": 50862998,
+      "title": "Show HN: GPT-6.3 Astra and Gemini made GEB videos and playgrounds",
+      "url": "https://www.signalandnoise.email/projects/geb-astra/",
+      "score": 7,
+      "comments": 0,
+      "author": "synthiacipher",
+      "time": 1797054729,
+      "hn_url": "https://news.ycombinator.com/item?id=50862998",
+      "text": "",
+      "relevance_score": 0.8999999999999999,
+      "summary": "The sources indicate that GPT-6.3 Astra is a visual and audio intelligence model developed by a team of inventors at Amazon. It has been tested with a tennis rally video generated by AI, where Astra reconstructed the ball's three-dimensional trajectory, including a perspective view of the height it crossed the net and a top-down view of where it bounced. Additionally, the GitHub repository showcases various projects built with GPT-6.3 Astra, including comparisons with other models like Gemini 4 Neon and Opus 5.6, demonstrating its capabilities in generating 3D scenes and animations from different prompts.",
+      "tags": [
+        "gpt"
+      ],
+      "analyzed_at": "2026-12-12T13:24:10.738699+00:00",
+      "score_breakdown": {
+        "tech_depth": 0.0,
+        "practical_value": 0.0,
+        "timeliness": 0.0,
+        "community_heat": 0.0,
+        "domain_match": 0.0
+      }
+    }
+  ]
+}
